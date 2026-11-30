@@ -2,6 +2,26 @@
 
 本目录保存 GV02-01 项目的数据清洗代码与审计结果。原始课程 FASTA 保存在 `data/raw/course/GvpA.fasta`，清洗过程不会修改它。
 
+## 新增：Soft-QD 候选集合优化（2026-11-30）
+
+从事后评价升级为固定预算的集合选择：900 条已有生成记录统一去重和入口检查后，比较 8 种策略；完成原训练参考方案与后续双参考探索、消融、留出覆盖和未参与优化的序列编辑距离检查。
+
+- [实际结果、输出 FASTA 与复现方法](runs/soft_qd_v1/README.md)
+- [完整报告与严格局限](runs/soft_qd_v1/Soft_QD_候选集合优化报告.md)
+- 全量对比：`evaluation/optimize_soft_qd.py`；新评分候选选择：`evaluation/select_soft_qd.py`。
+- 仅依赖 NumPy，见 `requirements-soft-qd.txt`。这是有限候选池适配，不是完整 SQUAD 复现或功能验证；保留了训练参考方案多样性下降及 RNS 无额外选集收益的负面结果。
+
+## 新增：RNS / ESM2 评价压力测试（2026-11-30）
+
+已完成真实 ESM2 推理、PF00741 扫描、配对扰动、18 组敏感性配置及通用候选评分入口。
+
+- [结果、结论与复现命令](runs/rns_audit_v1/README.md)
+- [完整自动生成报告](runs/rns_audit_v1/RNS_评估优化报告.md)
+- 全量实验：`evaluation/audit_rns.py`；新 FASTA 评分：`evaluation/score_rns.py`。
+- 依赖单独列在 `requirements-rns.txt`，不改变原有训练环境要求。
+
+RNS 是与距离互补的计算诊断，不是功能验证或自动淘汰规则。本次已在 RTX 4060 Laptop 上实际运行；下文早期 smoke test 的环境描述属于历史记录。
+
 ## 当前结论
 
 - 原始记录：856 条

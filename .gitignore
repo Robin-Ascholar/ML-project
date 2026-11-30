@@ -1,0 +1,14 @@
+# Local Python runtime files; experiment NPZ/FASTA/CSV/SVG/PNG remain uploadable.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local environments and credentials; do not hide source/results wholesale.
+.venv/
+venv/
+.env
+.env.*
+!.env.example

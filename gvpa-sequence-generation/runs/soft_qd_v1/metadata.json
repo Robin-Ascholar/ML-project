@@ -1,0 +1,146 @@
+{
+  "source_audit": "/home/Zepi/ML-project/gvpa-sequence-generation/runs/rns_audit_v1",
+  "source_commit": "968be848330b05ce9f993697de2f045577048287",
+  "configuration": {
+    "k": 50,
+    "random_repeats": 30,
+    "random_seeds": [
+      1000,
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009,
+      1010,
+      1011,
+      1012,
+      1013,
+      1014,
+      1015,
+      1016,
+      1017,
+      1018,
+      1019,
+      1020,
+      1021,
+      1022,
+      1023,
+      1024,
+      1025,
+      1026,
+      1027,
+      1028,
+      1029
+    ],
+    "rns_floor": 0.25,
+    "sigma_multiplier": 1.0,
+    "bandwidth_train_neighbour": 5,
+    "sensitivity_k": [
+      25,
+      50,
+      100
+    ],
+    "sensitivity_sigma_multipliers": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "sensitivity_rns_floors": [
+      0.0,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "parameter_choice": "fixed before viewing selections; no test-based tuning"
+  },
+  "exploratory_extension": {
+    "status": "exploratory extension AFTER inspecting train-reference baseline; not confirmatory preregistration",
+    "motivation": "train-reference score improved while sequence edit diversity declined; no-RNS and RNS selections coincided",
+    "train_reference_weight": 0.5,
+    "sensitivity_train_weights": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "quality_tie_repeats": 30,
+    "parameter_choice": "1:1 references fixed before extension results; no test-based tuning"
+  },
+  "pool": {
+    "raw_generated": 900,
+    "unique_generated": 886,
+    "duplicate_records": 14,
+    "eligible": 870,
+    "excluded_unique": 16,
+    "reason_counts_nonexclusive": {
+      "profile_fail": 13,
+      "exact_train_copy": 3
+    },
+    "length_bounds_train_only": [
+      59,
+      91
+    ]
+  },
+  "pool_sizes": {
+    "all_seeds": 870,
+    "sample_seed_42": 292,
+    "sample_seed_7": 295,
+    "sample_seed_123": 290
+  },
+  "sigma_train_only": 0.04488595883421885,
+  "train_median_profile_bitscore": 60.420345306396484,
+  "references": {
+    "train": 139,
+    "valid": 13,
+    "test": 13
+  },
+  "encoder": {
+    "model_id": "facebook/esm2_t6_8M_UR50D",
+    "revision": "c731040fcd8d73dceaa04b0a8e6329b345b0f5df",
+    "weights_sha256": "24c5fa474c48f3b754b86efe752d5f189d2bcd88190fa2270fc92b2ef3034189",
+    "pooling": "last-layer mean, residue tokens only",
+    "normalization": "unit L2; cosine distances",
+    "cache_reused": true,
+    "fingerprint": "c5017d8fa4e58c8d13b6ce877752c120554203285bfcaeba1dfa8499f47f84e5",
+    "original_runtime": {
+      "cache_reused": false,
+      "fingerprint": "c5017d8fa4e58c8d13b6ce877752c120554203285bfcaeba1dfa8499f47f84e5",
+      "device": "cuda",
+      "torch": "2.1.2+cu121",
+      "transformers": "4.30.2",
+      "dtype": "float32"
+    }
+  },
+  "frozen_rns_alert_calibration": {
+    "n_valid": 13,
+    "quantile": 0.95,
+    "comparison": "strictly greater than threshold",
+    "rns_threshold": 0.5799999999999997,
+    "distance_cosine_threshold": 0.016908962408736832,
+    "distance_unit_l2_threshold": 0.1838965057239361,
+    "coverage_guarantee": false
+  },
+  "audit_inputs_sha256": {
+    "records.csv": "1e4e2f9b98a1145bd2d4d2fec13d363f83534082c3ba43cd82074d52ed01da8e",
+    "per_sequence_audit.csv": "9f0b1ad26a24692f820498eb2e45f1129eace14d23b7b00f6138ffe86f1cbb33",
+    "embeddings.npz": "3a37b21c86defe533465d0b55b1f059224e7f9105915a3ff6f86a99932351610",
+    "metadata.json": "11427906a1fa7c946abc99a483e9f0c47e352a3630fc74066f82b48d00b01a6e"
+  },
+  "implementation_sha256": {
+    "evaluation/optimize_soft_qd.py": "5680d9e26fde1e46874e6895eeaa54592cdd5e1ade692fa89da37cfb51e68c71",
+    "evaluation/soft_qd_core.py": "a7a666ceec9c53b6442df7b971b7dd88aa551833fbb864966087fa9c3ecf82ec",
+    "evaluation/rns_figures.py": "96374892a7787ebf4d3164d77377c7e481f2a42e97383cc6387f8d6172308b25",
+    "evaluation/select_soft_qd.py": "1855c780e39406ff3e2b15329d9eb76bf81db4fe4a84f87e40a1ca5e58b01840",
+    "tests/test_soft_qd.py": "d86e0d57c4476b54361dea8d89b59fc010a7ed1facb1778c306bd43befde49f5"
+  },
+  "command": [
+    "gvpa-sequence-generation/evaluation/optimize_soft_qd.py",
+    "--resume"
+  ],
+  "numpy_version": "1.21.0",
+  "elapsed_seconds": 11.605643965999661,
+  "scope": "finite-pool reference-weighted adaptation, not full SQUAD; no functional validation or generator retraining"
+}

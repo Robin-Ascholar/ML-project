@@ -1,0 +1,12 @@
+{
+  "status": "exploratory extension AFTER inspecting train-reference baseline; not confirmatory preregistration",
+  "motivation": "train-reference score improved while sequence edit diversity declined; no-RNS and RNS selections coincided",
+  "train_reference_weight": 0.5,
+  "sensitivity_train_weights": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "quality_tie_repeats": 30,
+  "parameter_choice": "1:1 references fixed before extension results; no test-based tuning"
+}

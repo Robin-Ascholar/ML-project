@@ -1,0 +1,44 @@
+{
+  "input_fasta_sha256": "c5be3292e5c5933c1595d434a00990ff2bdffee88d7620e91db047b6ef31a1fe",
+  "audit_metadata_sha256": "11427906a1fa7c946abc99a483e9f0c47e352a3630fc74066f82b48d00b01a6e",
+  "frozen_bank_embeddings_sha256": "3a37b21c86defe533465d0b55b1f059224e7f9105915a3ff6f86a99932351610",
+  "n_sequences": 13,
+  "primary": {
+    "k": 10,
+    "background_seed": 17,
+    "random_to_natural_ratio": 1
+  },
+  "calibration": {
+    "n_valid": 13,
+    "quantile": 0.95,
+    "comparison": "strictly greater than threshold",
+    "rns_threshold": 0.5799999999999997,
+    "distance_cosine_threshold": 0.016908962408736832,
+    "distance_unit_l2_threshold": 0.1838965057239361,
+    "coverage_guarantee": false
+  },
+  "diagnostic_counts": {
+    "no_alert_at_this_resolution": 12,
+    "distance_and_rns_alert": 1
+  },
+  "embedding_runtime": {
+    "cache_reused": true,
+    "fingerprint": "539b3491ba78d0929f1c4faedc4b8ffd95b6d0bfb0fd890d3e4015c5ef756320",
+    "original_runtime": {
+      "cache_reused": false,
+      "fingerprint": "539b3491ba78d0929f1c4faedc4b8ffd95b6d0bfb0fd890d3e4015c5ef756320",
+      "device": "cuda",
+      "torch": "2.1.2+cu121",
+      "transformers": "4.30.2",
+      "dtype": "float32"
+    }
+  },
+  "profile_scan": {
+    "pyhmmer": "0.11.4",
+    "profile": "PF00741.24",
+    "Z": 100,
+    "evalue_cutoff": 0.001,
+    "filter_mode": "max sensitivity; not identical to historical default-filter CLI"
+  },
+  "interpretation": "Computational diagnostics only. No filtering, functional pass/fail or threshold refitting."
+}

@@ -1,0 +1,15 @@
+{
+  "raw_generated": 900,
+  "unique_generated": 886,
+  "duplicate_records": 14,
+  "eligible": 870,
+  "excluded_unique": 16,
+  "reason_counts_nonexclusive": {
+    "profile_fail": 13,
+    "exact_train_copy": 3
+  },
+  "length_bounds_train_only": [
+    59,
+    91
+  ]
+}
