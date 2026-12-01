@@ -1,0 +1,25 @@
+{
+  "torch": "2.1.2+cu121",
+  "numpy": "1.21.0",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "source_commit": "968be848330b05ce9f993697de2f045577048287",
+  "source_files_sha256": {
+    "gvpa-sequence-generation/data/processed/dataset_v1/train.fasta": "fa6a7020c48efc93f3896adadfb816813860fabe03ebfeeeaaedf5a3a60f59b0",
+    "gvpa-sequence-generation/data/processed/dataset_v1/valid.fasta": "c5be3292e5c5933c1595d434a00990ff2bdffee88d7620e91db047b6ef31a1fe",
+    "gvpa-sequence-generation/data/processed/dataset_v1/test.fasta": "65a84757f9276b9313f79c739a81f543df39100b77575177f784f9e25b8a9b21",
+    "gvpa-sequence-generation/configs/tokenizer.json": "c72c52901570457076812eb5b69cf2b538da80faa38018a9ac5ebf53b1708601"
+  },
+  "command": [
+    "gvpa-sequence-generation/experiments/run_vae_padding_ablation.py",
+    "--stage",
+    "train",
+    "--resume",
+    "--rerun-training"
+  ],
+  "implementation_sha256": {
+    "experiments/run_vae_padding_ablation.py": "48bf52ec3577d50a154ccfef617c2a40deb0bb659d8cc400d96e21415343cc79",
+    "src/models/vae.py": "f8b39eea107a2cd47c61f8b041b4501811fd5594a88b4819e6b7ff2c56b0c204",
+    "src/data/dataset.py": "27989ad5648616a5c3d3ceac4a182ef9a272d1f681cc3247f9dd423d0a26b5c5"
+  }
+}

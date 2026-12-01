@@ -1,0 +1,14 @@
+README.md
+gvpa-sequence-generation/README.md
+gvpa-sequence-generation/docs/vae_padding/
+gvpa-sequence-generation/src/models/vae.py
+gvpa-sequence-generation/experiments/train_vae.py
+gvpa-sequence-generation/experiments/generate_vae.py
+gvpa-sequence-generation/experiments/run_vae_padding_ablation.py
+gvpa-sequence-generation/evaluation/evaluate_vae_padding.py
+gvpa-sequence-generation/evaluation/vae_metrics.py
+gvpa-sequence-generation/evaluation/vae_alignment.cpp
+gvpa-sequence-generation/requirements-vae-padding.txt
+gvpa-sequence-generation/tests/test_vae_padding.py
+gvpa-sequence-generation/tests/test_vae_alignment.py
+gvpa-sequence-generation/runs/vae_padding_v1/

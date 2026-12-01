@@ -1,0 +1,7 @@
+# Verified: Python 3.9.25, torch 2.1.2+cu121, numpy 1.21.0.
+# Install an appropriate PyTorch CPU/CUDA build for your machine first.
+numpy>=1.21,<2
+torch>=2.1,<2.4
+pyhmmer==0.11.4
+# Optional frozen ESM2/RNS evaluation: also use requirements-rns.txt.
+# Optional fast exact NW metrics: system g++; Python fallback is exact but slow.

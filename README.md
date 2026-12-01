@@ -1,6 +1,11 @@
 # ML-project
 A machine-learning project
 
+## VAE 正确性修复与潜变量诊断
+
+- [2026-12-01：padding 修复、六次配对训练与实测结果](gvpa-sequence-generation/runs/vae_padding_v1/README.md)
+- 正确性修复已通过不变性检查；生成的新颖性、多样性和复制率改善，但 RNS 和组成偏差未同步改善。
+
 ## GvpA：可信多样性探索
 
 面向 GV02-01 蓝藻 GvpA 序列生成，新增 RNS 评价压力测试和 Soft-QD 候选集合选择。
