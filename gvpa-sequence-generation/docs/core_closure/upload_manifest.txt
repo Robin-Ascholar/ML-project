@@ -1,0 +1,10 @@
+README.md
+gvpa-sequence-generation/README.md
+gvpa-sequence-generation/requirements-core-closure.txt
+gvpa-sequence-generation/evaluation/final_closure_core.py
+gvpa-sequence-generation/evaluation/evaluate_core_closure.py
+gvpa-sequence-generation/evaluation/report_core_closure.py
+gvpa-sequence-generation/experiments/run_core_closure.py
+gvpa-sequence-generation/tests/test_core_closure.py
+gvpa-sequence-generation/docs/core_closure/
+gvpa-sequence-generation/runs/core_closure_v1/

@@ -1,0 +1,8 @@
+pool,n_raw,n_unique,n_eligible,n_excluded_unique,raw_model_counts_json,fixed_lstm_gan_sequences_sha256
+historical,900,886,870,16,"{""lstm"": 300, ""vae"": 300, ""gan"": 300}",5f62730ebcf43565329182b226243e32be32ecc97bb16e9c24fe201e567b7dd0
+legacy_padded_train42,900,886,870,16,"{""lstm"": 300, ""vae"": 300, ""gan"": 300}",5f62730ebcf43565329182b226243e32be32ecc97bb16e9c24fe201e567b7dd0
+packed_train42,900,888,869,19,"{""lstm"": 300, ""vae"": 300, ""gan"": 300}",5f62730ebcf43565329182b226243e32be32ecc97bb16e9c24fe201e567b7dd0
+legacy_padded_train7,900,846,781,65,"{""lstm"": 300, ""vae"": 300, ""gan"": 300}",5f62730ebcf43565329182b226243e32be32ecc97bb16e9c24fe201e567b7dd0
+packed_train7,900,878,841,37,"{""lstm"": 300, ""vae"": 300, ""gan"": 300}",5f62730ebcf43565329182b226243e32be32ecc97bb16e9c24fe201e567b7dd0
+legacy_padded_train123,900,855,834,21,"{""lstm"": 300, ""vae"": 300, ""gan"": 300}",5f62730ebcf43565329182b226243e32be32ecc97bb16e9c24fe201e567b7dd0
+packed_train123,900,876,857,19,"{""lstm"": 300, ""vae"": 300, ""gan"": 300}",5f62730ebcf43565329182b226243e32be32ecc97bb16e9c24fe201e567b7dd0

@@ -1,0 +1,27 @@
+{
+  "implementation_sha256": "378f16b16982b0bc6a9c50d8a947ccf777d90478b1fac3143d605c3d1330b4d2",
+  "input_sha256": {
+    "unified_group_metrics.csv": "5ca7abb50b1f84e7fe00fc5a2beac5e90025e96843c52816d8afe1c8d127f14c",
+    "per_sequence_metrics.csv": "6e0131c8a62e02bcc15209677e0cd5452b35115a43ad14f7ddd6b546dade4d02",
+    "library_summary.csv": "93fd1eab6fff06f939e12c39202a43c38ed69df6c43f4308052077b390f270d0",
+    "rq3_calibration.json": "ced031901c3958d8a8e8c1082859016430fa10f491f99ab44c2f88dc43c03afe",
+    "evaluation_metadata.json": "5a5e0cb8762abb134638d67fc5ad51052fbeeef4c5f68aeabf9b6dfd8daac527",
+    "gan_filter_summary.csv": "c369c1d898e4e9110acf1f94640d756ec5afe7e05d07d6932438a20abacb3112"
+  },
+  "lstm_checkpoints_sha256": {
+    "lstm/aux_pretrain_seed123/checkpoint.pt": "87e00081c498bd3ed8ea8493a75611fbcd6335c0b77b6cd8565610fe474896b0",
+    "lstm/aux_pretrain_seed42/checkpoint.pt": "e3439c86582c935562a00943b43f16e603e9cc80db583e3b9ae1ea4725f70a9e",
+    "lstm/aux_pretrain_seed7/checkpoint.pt": "8368dc832c583fa7d2062f6edc1a972e12ec595134271aaeefb1b640dc225ebf",
+    "lstm/blue_compute_control_seed123/checkpoint.pt": "b4a695740edd64606524838b99bb1bd8d24962125b697bdcc8d439b6bde5bfd8",
+    "lstm/blue_compute_control_seed42/checkpoint.pt": "833680e216858e6b8cd86b903a4caf434896311019628617707780d8068890de",
+    "lstm/blue_compute_control_seed7/checkpoint.pt": "182566ff427b9832d53e0918b76f554d9b8f17a65ea833eb14839eecfbb02808",
+    "lstm/no_pretrain_seed123/checkpoint.pt": "02abc53928f6d3c40f7724788850fc62916be58d1f72c740fcd64d7cefbe263d",
+    "lstm/no_pretrain_seed42/checkpoint.pt": "00524429817c88c677accf6dd7138f4a79d9dcfc94922953f6c98efcc5e0316b",
+    "lstm/no_pretrain_seed7/checkpoint.pt": "b8b60effa937886f9630e8751dbf32eb6a02f92df960d305c292f3e6b030a7d5"
+  },
+  "posterior_sha256": {
+    "packed_seed42": "ea798c7fe7c896eb7d68b475f2372377f092f818b716580c9b4c98be7cf7343f",
+    "packed_seed7": "fe9a4cc0f5714a0443e416cb0c6f0386bafacacf874d1cd5c0c735c4e81627a0",
+    "packed_seed123": "6dd1b9343c682a0702bfe6c426c673a385ae89e36a629496fbdbb9e6de61b76b"
+  }
+}

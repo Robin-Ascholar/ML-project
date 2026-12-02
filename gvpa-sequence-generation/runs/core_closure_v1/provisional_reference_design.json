@@ -1,0 +1,37 @@
+{
+  "excluded_ids": [
+    "GAB4214070.1",
+    "GAB4386638.1",
+    "WP_298916699.1"
+  ],
+  "retained_split_counts": {
+    "train": 138,
+    "valid": 12,
+    "test": 12
+  },
+  "calibration": {
+    "bandwidth_squared_train_only": 0.010356534490644442,
+    "unit_l2_threshold_valid_q95": 0.18429098480685527,
+    "calibration_ids": [
+      "real::ABG51546.1",
+      "real::ABG51547.1",
+      "real::WP_011429717.1",
+      "real::WP_015224598.1",
+      "real::WP_015229078.1",
+      "real::WP_190804824.1",
+      "real::WP_202218625.1",
+      "real::WP_235277851.1",
+      "real::WP_293087767.1",
+      "real::WP_414362100.1",
+      "real::WP_414395174.1",
+      "real::WP_414404485.1"
+    ],
+    "n_train": 138,
+    "n_valid": 12,
+    "note": "Reference-only sensitivity: empirical threshold from 12 valid parents; no coverage guarantee."
+  },
+  "source_files_sha256": {
+    "gvpa-sequence-generation/data/processed/dataset_v1/metadata.csv": "7280a25951755da3619e6df03ef8697fe445462812b7caebe4bcf0089bff5b57"
+  },
+  "scope": "Only evaluation reference sensitivity; training weights, original dataset and frozen RNS bank unchanged."
+}

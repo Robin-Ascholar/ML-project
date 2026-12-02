@@ -1,0 +1,22 @@
+{
+  "bandwidth_squared_train_only": 0.010360551501890747,
+  "unit_l2_threshold_valid_q95": 0.18093770101938683,
+  "calibration_ids": [
+    "real::ABG51546.1",
+    "real::ABG51547.1",
+    "real::GAB4214070.1",
+    "real::WP_011429717.1",
+    "real::WP_015224598.1",
+    "real::WP_015229078.1",
+    "real::WP_190804824.1",
+    "real::WP_202218625.1",
+    "real::WP_235277851.1",
+    "real::WP_293087767.1",
+    "real::WP_414362100.1",
+    "real::WP_414395174.1",
+    "real::WP_414404485.1"
+  ],
+  "n_train": 139,
+  "n_valid": 13,
+  "note": "Empirical threshold from 13 valid parents; no coverage guarantee; historically inspected data."
+}

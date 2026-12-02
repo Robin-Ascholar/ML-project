@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="710" viewBox="0 0 1120 710">
+<style>text{font-family:Arial,"Microsoft YaHei",sans-serif;fill:#23313e} .small{font-size:12px}</style>
+<rect width="1120" height="710" fill="white"/>
+<text x="28.00" y="32.00" font-size="22" font-weight="bold" fill="#23313e" text-anchor="start">Equal raw budgets: repaired VAE enters candidate-set selection</text>
+<text x="28.00" y="54.00" font-size="12" font-weight="normal" fill="#627382" text-anchor="start">Each pool: LSTM 300 + VAE 300 + GAN 300; choose 50. LSTM/GAN outputs fixed. Strict NW novelty, not edit novelty.</text>
+<text x="35.00" y="110.00" font-size="14" font-weight="bold" fill="#23313e" text-anchor="start">VAE training seed 42</text>
+<text x="35.00" y="150.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">legacy_padded</text>
+<text x="220.00" y="150.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">strict novelty: 0.2400</text>
+<text x="430.00" y="150.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">NW diversity: 0.0894</text>
+<text x="640.00" y="150.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">test coverage: 0.2220</text>
+<text x="850.00" y="150.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">quality proxy: 0.9868</text>
+<text x="35.00" y="198.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">packed</text>
+<text x="220.00" y="198.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">strict novelty: 0.2200</text>
+<text x="430.00" y="198.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">NW diversity: 0.0909</text>
+<text x="640.00" y="198.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">test coverage: 0.2279</text>
+<text x="850.00" y="198.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">quality proxy: 0.9902</text>
+<text x="35.00" y="290.00" font-size="14" font-weight="bold" fill="#23313e" text-anchor="start">VAE training seed 7</text>
+<text x="35.00" y="330.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">legacy_padded</text>
+<text x="220.00" y="330.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">strict novelty: 0.2600</text>
+<text x="430.00" y="330.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">NW diversity: 0.0995</text>
+<text x="640.00" y="330.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">test coverage: 0.2354</text>
+<text x="850.00" y="330.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">quality proxy: 0.9870</text>
+<text x="35.00" y="378.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">packed</text>
+<text x="220.00" y="378.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">strict novelty: 0.2600</text>
+<text x="430.00" y="378.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">NW diversity: 0.0973</text>
+<text x="640.00" y="378.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">test coverage: 0.2368</text>
+<text x="850.00" y="378.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">quality proxy: 0.9856</text>
+<text x="35.00" y="470.00" font-size="14" font-weight="bold" fill="#23313e" text-anchor="start">VAE training seed 123</text>
+<text x="35.00" y="510.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">legacy_padded</text>
+<text x="220.00" y="510.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">strict novelty: 0.1400</text>
+<text x="430.00" y="510.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">NW diversity: 0.0701</text>
+<text x="640.00" y="510.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">test coverage: 0.2022</text>
+<text x="850.00" y="510.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">quality proxy: 0.9873</text>
+<text x="35.00" y="558.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">packed</text>
+<text x="220.00" y="558.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">strict novelty: 0.1800</text>
+<text x="430.00" y="558.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">NW diversity: 0.0759</text>
+<text x="640.00" y="558.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">test coverage: 0.2401</text>
+<text x="850.00" y="558.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">quality proxy: 0.9845</text>
+<text x="35.00" y="685.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">Changes are mixed across metrics/seeds. Test coverage is a kernel score, not a biological success rate.</text>
+</svg>

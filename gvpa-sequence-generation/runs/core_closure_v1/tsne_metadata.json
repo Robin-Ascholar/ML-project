@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "perplexity": 30,
+  "n_iter": 1000,
+  "n_queries": 565,
+  "pca_dimensions": 50,
+  "input": "L2-normalized frozen ESM2 residue mean embeddings",
+  "input_selection": "All 165 natural; historical sampling seed42 for 3 models; repaired VAE train42 sampling42.",
+  "interpretation": "Joint transductive visualization ONLY; never used for calibration, selection or quality claims."
+}
