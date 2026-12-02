@@ -1,0 +1,51 @@
+{
+  "protocol": "closure_20261125_v1",
+  "training_seeds": [
+    42,
+    7,
+    123
+  ],
+  "sampling_seed": 42,
+  "n_generated_per_run": 100,
+  "device": "cuda",
+  "environment": {
+    "python": "3.12.12 | packaged by Anaconda, Inc. | (main, Oct 14 2025, 16:16:33) [GCC 11.2.0]",
+    "torch": "2.8.0+cu128",
+    "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.31",
+    "cuda": "12.8"
+  },
+  "input_sha256": {
+    "src/models/__init__.py": "d826b21e35402d5fb8c48e8380743658c65f8cca04ac55926d7045359385e5ed",
+    "src/models/gan.py": "a8242cf534b7332bdf85c6a7c07f379af803450b13712b5b471a7bcd257b9669",
+    "src/models/lstm.py": "c38c711bac92c0262e904afb1be5e085dabfc0a3ecc47940c83e8d2ce266d109",
+    "src/models/vae.py": "b320aae53dd736a9b7e90372e8d8ed54fcab72493713b53f0b4288248b5f82f3",
+    "src/data/dataset.py": "27989ad5648616a5c3d3ceac4a182ef9a272d1f681cc3247f9dd423d0a26b5c5",
+    "experiments/train_gan.py": "b90bcf7ed59d610fb6ef32618f1660155bd55b54add9ca011a1017503c843043",
+    "experiments/train_lstm.py": "88f05f8f49f9808a81c47f5fc2fd23994dc6cbf65389e457ff250bf4d5645be4",
+    "experiments/train_vae.py": "c07e0cba0a9e9c223d4495c6a009b1d43e1d413dbea4e1fe8dd67342f027fb6b",
+    "experiments/generate_gan.py": "c4693c9cdb695f0b757fe1f19c05d16c75423193751b00470bc2077f0b2bac3a",
+    "experiments/generate_lstm.py": "200310175691317329e96cabf99e57c6ed51f17c7ec9a95c0e72c8edf84c4353",
+    "experiments/generate_vae.py": "9aa0e59375289757c5e8261ae87dd56c9a6e4c5c2f010ebce314c93059fa8025",
+    "configs/tokenizer.json": "c72c52901570457076812eb5b69cf2b538da80faa38018a9ac5ebf53b1708601",
+    "data/processed/dataset_v1/all.fasta": "55d54c5ad900c423884b3d7086af2f6088a64057121f0971e9c500fdfbfd90a8",
+    "data/processed/dataset_v1/all.mafft.fasta": "9c766015dee7f6b8e84a758cbe418bf72becaa11395ff16a40ed37f91bb5386f",
+    "data/processed/dataset_v1/test.fasta": "65a84757f9276b9313f79c739a81f543df39100b77575177f784f9e25b8a9b21",
+    "data/processed/dataset_v1/train.fasta": "fa6a7020c48efc93f3896adadfb816813860fabe03ebfeeeaaedf5a3a60f59b0",
+    "data/processed/dataset_v1/valid.fasta": "c5be3292e5c5933c1595d434a00990ff2bdffee88d7620e91db047b6ef31a1fe",
+    "data/processed/aux_pan_gvpa_v1/pretrain_plus_blue_train.fasta": "bdb321da03e06366de4f0b36d29f7b0d6933f5c950afc51bfd280790f4970b05",
+    "data/processed/aux_pan_gvpa_v1/blue_finetune_train.fasta": "5f51f2f3dce8ec8877e57bcfd8a753f54e1b97a5ac7e409c19f464b0197fd795"
+  },
+  "thresholds": {
+    "identity": 0.95,
+    "bilateral_coverage": 0.8,
+    "pf00741_evalue": 0.001,
+    "embedding_distance": 0.14885225892066956,
+    "max_hydrophobic_run": 7
+  },
+  "notes": [
+    "All three seeds are newly trained with the current identical selection rule within each model.",
+    "LSTM/VAE use best validation checkpoint; GAN uses epoch 150.",
+    "GAN files are raw generations; joint screening reports the additional hydrophobic filter without replenishment.",
+    "The pretraining ablation includes extra pretraining compute and data as a treatment package."
+  ]
+}

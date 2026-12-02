@@ -1,0 +1,41 @@
+# hmmsearch :: search profile(s) against a sequence database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query HMM file:                  runs/closure_20261125/final_analysis/train_core/blue_train_core.hmm
+# target sequence database:        runs/local_cpu_aa_frequency_seed42/generated.fasta
+# per-seq hits tabular output:     runs/closure_20261125/final_analysis/core_profiles/AA-frequency_seedbaseline/hits.tblout
+# per-dom hits tabular output:     runs/closure_20261125/final_analysis/core_profiles/AA-frequency_seedbaseline/domains.domtblout
+# show alignments in output:       no
+# sequence reporting threshold:    E-value <= 0.001
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       Blue_train_core  [M=72]
+Scores for complete sequences (score includes all domains):
+   --- full sequence ---   --- best 1 domain ---    -#dom-
+    E-value  score  bias    E-value  score  bias    exp  N  Sequence Description
+    ------- ------ -----    ------- ------ -----   ---- --  -------- -----------
+
+   [No hits detected that satisfy reporting thresholds]
+
+
+Domain annotation for each sequence:
+
+   [No targets detected that satisfy reporting thresholds]
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (72 nodes)
+Target sequences:                        100  (7209 residues searched)
+Passed MSV filter:                        22  (0.22); expected 2.0 (0.02)
+Passed bias filter:                        2  (0.02); expected 2.0 (0.02)
+Passed Vit filter:                         0  (0); expected 0.1 (0.001)
+Passed Fwd filter:                         0  (0); expected 0.0 (1e-05)
+Initial search space (Z):                100  [actual number of targets]
+Domain search space  (domZ):               0  [number of targets reported over threshold]
+# CPU time: 0.00u 0.00s 00:00:00.00 Elapsed: 00:00:00.00
+# Mc/sec: 1294.40
+//
+[ok]

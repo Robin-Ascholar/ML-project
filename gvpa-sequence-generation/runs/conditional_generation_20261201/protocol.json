@@ -1,0 +1,84 @@
+{
+  "experiment": "optional_6_taxonomic_order_conditioning_v1",
+  "date": "2026-12-01",
+  "conditions": [
+    "Nostocales",
+    "Oscillatoriales"
+  ],
+  "taxonomy_resolution": "order, not species or measured function",
+  "training_seeds": [
+    42,
+    7,
+    123
+  ],
+  "arms": [
+    "conditional",
+    "shuffled_condition",
+    "unconditional"
+  ],
+  "epochs": 100,
+  "batch_size": 32,
+  "lr": 0.0003,
+  "weight_decay": 0.0001,
+  "dropout": 0.3,
+  "checkpoint_selection": "fixed final epoch, no validation/test selection",
+  "initialization": "each seed uses its frozen auxiliary-pretrained checkpoint from closure_20261125",
+  "sampler": "63 examples per epoch, replacement sampling; weights inverse TRUE condition counts; identical data stream for all arms",
+  "shuffle_control": "permute condition IDs independently within each training batch using a dedicated RNG",
+  "neutral_condition_id": 2,
+  "generation": {
+    "n_per_condition": 100,
+    "sampling_seed": 42,
+    "temperature": 1.0,
+    "length": 72,
+    "paired_random_streams": true,
+    "length_is_forced_not_learned": true
+  },
+  "external_auditor": {
+    "features": "train-only char TF-IDF 2/3-mers, no headers",
+    "classifier": "LogisticRegression C=1, class_weight=balanced, liblinear, seed=42",
+    "cv": "4-fold stratified within train for sanity only; similarity leakage possible"
+  },
+  "primary_metrics": [
+    "macro target-condition agreement",
+    "condition switch effect under paired sampling",
+    "PF00741 and target-condition joint rate",
+    "held-out true-vs-swapped-condition NLL"
+  ],
+  "novelty": "all-165 reference, NW +2/-1/-2, identity>=0.95 with bilateral coverage>=0.8 defines near duplicate",
+  "profile": "PF00741 E<=1e-3; fixed Z=100, default HMMER filters",
+  "data_counts": {
+    "train": {
+      "Nostocales": 48,
+      "Oscillatoriales": 15
+    },
+    "valid": {
+      "Nostocales": 0,
+      "Oscillatoriales": 4
+    },
+    "test": {
+      "Nostocales": 3,
+      "Oscillatoriales": 10
+    }
+  },
+  "source_sha256": {
+    "data/processed/dataset_v1/metadata.csv": "7280a25951755da3619e6df03ef8697fe445462812b7caebe4bcf0089bff5b57",
+    "configs/tokenizer.json": "c72c52901570457076812eb5b69cf2b538da80faa38018a9ac5ebf53b1708601",
+    "data/processed/dataset_v1/profiles/PF00741.hmm": "e44f933c618426c2d0465657a64f1890f50feaeaea626ecb0b8dedb734f38c2f",
+    "runs/closure_20261125/lstm_pretrain_seed42/checkpoint.pt": "c9996e9172129a93e786bb351b37b92502e0224ae15e2cbc4472c52300d76d5c",
+    "runs/closure_20261125/lstm_pretrain_seed7/checkpoint.pt": "db051d2848e72b6920fae9f579aa7418b170fd59aacca9fcae311b146c7812fe",
+    "runs/closure_20261125/lstm_pretrain_seed123/checkpoint.pt": "d12cf9cf15bc329b8cd5ed894d668b18f410f5f7a6f1f09a778d16ea831bdb59"
+  },
+  "limits": [
+    "No species-level claim; no functional-attribute labels available.",
+    "The validation split has only Oscillatoriales; do not tune generation using its condition accuracy.",
+    "The fixed auditor was checked on the historical test split during feasibility assessment; not a new blind external test.",
+    "Generator training uses only the 63 labeled train records; the initialization already learned from frozen auxiliary plus blue train.",
+    "The auditor is an independent sequence classifier but still a computational proxy, not biological taxonomy/function proof."
+  ],
+  "implementation_sha256": {
+    "experiments/run_conditional_generation.py": "da4ce367a993c444ff4b7647057264602978c98292236131a0cacc3a60371d24",
+    "experiments/conditional_design.py": "f5db3da9d2ba12d7bcf567b6943be1442c5304cb646420f79f92585c075bef1d",
+    "src/models/conditional_lstm.py": "903343d2841fb5ede5b4c8853acf404c9c35e5103346436f0abbee5dc8eb80f5"
+  }
+}

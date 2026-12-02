@@ -1,0 +1,24 @@
+{
+  "stage": {
+    "name": "train_vae_42",
+    "command": [
+      "/home/robin/anaconda3/envs/sglang/bin/python",
+      "-u",
+      "experiments/train_vae.py",
+      "--seed",
+      "42",
+      "--epochs",
+      "50",
+      "--beta",
+      "0.01",
+      "--output-dir",
+      "runs/closure_20261125/vae_seed42",
+      "--device",
+      "cuda"
+    ],
+    "artifact": "runs/closure_20261125/vae_seed42/checkpoint.pt",
+    "script_sha256": "c07e0cba0a9e9c223d4495c6a009b1d43e1d413dbea4e1fe8dd67342f027fb6b"
+  },
+  "elapsed_seconds": 4.067028522491455,
+  "artifact_sha256": "e9cfb4303da471b20b30b94606981943a2ace0f96c4f0775ab268ee3ee9345f3"
+}

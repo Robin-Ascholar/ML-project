@@ -1,0 +1,7 @@
+{
+  "n_pairs_checked_per_definition": 289,
+  "legacy_and_strict_alignment_match": true,
+  "real_embedding_max_abs_difference": 3.5762786865234375e-07,
+  "real_embedding_tolerance": 0.0001,
+  "reused_embedding_threshold": 0.14885225892066956
+}

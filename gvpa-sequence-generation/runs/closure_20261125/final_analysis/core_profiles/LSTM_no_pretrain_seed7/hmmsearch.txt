@@ -1,0 +1,43 @@
+# hmmsearch :: search profile(s) against a sequence database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query HMM file:                  runs/closure_20261125/final_analysis/train_core/blue_train_core.hmm
+# target sequence database:        runs/closure_20261125/lstm_no_pretrain_seed7/generated.fasta
+# per-seq hits tabular output:     runs/closure_20261125/final_analysis/core_profiles/LSTM_no_pretrain_seed7/hits.tblout
+# per-dom hits tabular output:     runs/closure_20261125/final_analysis/core_profiles/LSTM_no_pretrain_seed7/domains.domtblout
+# show alignments in output:       no
+# sequence reporting threshold:    E-value <= 0.001
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       Blue_train_core  [M=72]
+Scores for complete sequences (score includes all domains):
+   --- full sequence ---   --- best 1 domain ---    -#dom-
+    E-value  score  bias    E-value  score  bias    exp  N  Sequence               Description
+    ------- ------ -----    ------- ------ -----   ---- --  --------               -----------
+    4.8e-05   16.3   0.8    5.6e-05   16.1   0.8    1.1  1  lstm_temp1_seed42_0001  run_id=lstm_temp1_seed42 model=lstm t
+
+
+Domain annotation for each sequence:
+>> lstm_temp1_seed42_0001  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=1
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   16.1   0.8   5.6e-07   5.6e-05       2      48 ..       4      51 ..       3      64 .. 0.78
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (72 nodes)
+Target sequences:                        100  (7916 residues searched)
+Passed MSV filter:                        67  (0.67); expected 2.0 (0.02)
+Passed bias filter:                       14  (0.14); expected 2.0 (0.02)
+Passed Vit filter:                         3  (0.03); expected 0.1 (0.001)
+Passed Fwd filter:                         2  (0.02); expected 0.0 (1e-05)
+Initial search space (Z):                100  [actual number of targets]
+Domain search space  (domZ):               1  [number of targets reported over threshold]
+# CPU time: 0.00u 0.00s 00:00:00.00 Elapsed: 00:00:00.00
+# Mc/sec: 443.01
+//
+[ok]

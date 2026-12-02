@@ -1,0 +1,14 @@
+/home/robin/anaconda3/envs/sglang/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+{"epoch": 1, "train_loss": 0.3098825037479401, "valid_loss": 0.6049454808235168}
+{"epoch": 2, "train_loss": 0.2781257629394531, "valid_loss": 0.5898898243904114}
+{"epoch": 3, "train_loss": 0.2655453264713287, "valid_loss": 0.5920629501342773}
+{"epoch": 4, "train_loss": 0.2608768105506897, "valid_loss": 0.5893308520317078}
+{"epoch": 5, "train_loss": 0.2591454654932022, "valid_loss": 0.5912937521934509}
+{"epoch": 6, "train_loss": 0.2478903830051422, "valid_loss": 0.5951740145683289}
+{"epoch": 7, "train_loss": 0.24808078408241271, "valid_loss": 0.5973380208015442}
+{"epoch": 8, "train_loss": 0.2411397248506546, "valid_loss": 0.5920490026473999}
+{"epoch": 9, "train_loss": 0.24407357573509217, "valid_loss": 0.589555561542511}
+{"epoch": 10, "train_loss": 0.23931685388088225, "valid_loss": 0.5921214818954468}
+{"epoch": 11, "train_loss": 0.23285820782184602, "valid_loss": 0.5938606262207031}
+{"epoch": 12, "train_loss": 0.2272246241569519, "valid_loss": 0.5974853038787842}

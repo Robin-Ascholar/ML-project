@@ -1,0 +1,67 @@
+# hmmsearch :: search profile(s) against a sequence database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query HMM file:                  runs/closure_20261125/final_analysis/train_core/blue_train_core.hmm
+# target sequence database:        runs/closure_20261125/lstm_no_pretrain_seed42/generated.fasta
+# per-seq hits tabular output:     runs/closure_20261125/final_analysis/core_profiles/LSTM_no_pretrain_seed42/hits.tblout
+# per-dom hits tabular output:     runs/closure_20261125/final_analysis/core_profiles/LSTM_no_pretrain_seed42/domains.domtblout
+# show alignments in output:       no
+# sequence reporting threshold:    E-value <= 0.001
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       Blue_train_core  [M=72]
+Scores for complete sequences (score includes all domains):
+   --- full sequence ---   --- best 1 domain ---    -#dom-
+    E-value  score  bias    E-value  score  bias    exp  N  Sequence               Description
+    ------- ------ -----    ------- ------ -----   ---- --  --------               -----------
+    9.8e-06   18.5   0.4    1.2e-05   18.2   0.4    1.2  1  lstm_temp1_seed42_0093  run_id=lstm_temp1_seed42 model=lstm t
+    1.2e-05   18.2   4.6    1.9e-05   17.6   4.5    1.4  1  lstm_temp1_seed42_0074  run_id=lstm_temp1_seed42 model=lstm t
+    3.7e-05   16.7   9.8    3.7e-05   16.7   9.8    1.4  1  lstm_temp1_seed42_0067  run_id=lstm_temp1_seed42 model=lstm t
+    0.00027   13.9   4.2    0.00037   13.5   4.2    1.3  1  lstm_temp1_seed42_0005  run_id=lstm_temp1_seed42 model=lstm t
+    0.00081   12.4   2.6     0.0012   11.8   2.6    1.3  1  lstm_temp1_seed42_0090  run_id=lstm_temp1_seed42 model=lstm t
+
+
+Domain annotation for each sequence:
+>> lstm_temp1_seed42_0093  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=93
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   18.2   0.4   6.2e-07   1.2e-05       7      67 ..      13      76 ..       8      81 .. 0.78
+
+>> lstm_temp1_seed42_0074  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=74
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   17.6   4.5   9.6e-07   1.9e-05       5      49 ..       7      60 ..       3      74 .. 0.70
+
+>> lstm_temp1_seed42_0067  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=67
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   16.7   9.8   1.9e-06   3.7e-05       6      49 ..      16      63 ..       7      80 .. 0.74
+
+>> lstm_temp1_seed42_0005  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=5
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   13.5   4.2   1.9e-05   0.00037       2      55 ..      13      64 ..      12      72 .. 0.69
+
+>> lstm_temp1_seed42_0090  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=90
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   11.8   2.6   6.1e-05    0.0012       5      55 ..       6      49 ..       3      63 .. 0.79
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (72 nodes)
+Target sequences:                        100  (7548 residues searched)
+Passed MSV filter:                        68  (0.68); expected 2.0 (0.02)
+Passed bias filter:                       24  (0.24); expected 2.0 (0.02)
+Passed Vit filter:                         8  (0.08); expected 0.1 (0.001)
+Passed Fwd filter:                         6  (0.06); expected 0.0 (1e-05)
+Initial search space (Z):                100  [actual number of targets]
+Domain search space  (domZ):               5  [number of targets reported over threshold]
+# CPU time: 0.00u 0.00s 00:00:00.00 Elapsed: 00:00:00.00
+# Mc/sec: 187.37
+//
+[ok]

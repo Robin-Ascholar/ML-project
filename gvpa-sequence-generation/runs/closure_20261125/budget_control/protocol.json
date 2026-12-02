@@ -1,0 +1,20 @@
+{
+  "name": "matched_update_data_control_v1",
+  "seeds": [
+    42,
+    7,
+    123
+  ],
+  "pretrain_epochs": 40,
+  "pretrain_updates_per_epoch": 14,
+  "finetune_epochs": 30,
+  "finetune_updates_per_epoch": 5,
+  "early_stopping": false,
+  "checkpoint_selection": "minimum_validation_loss",
+  "blue_unique_sequences": 139,
+  "blue_training_items": 441,
+  "blue_resampling": "three full copies plus evenly spaced remainder, shared across seeds",
+  "blue_fasta_sha256": "5d48ee97f57ed6a23a2168416ce9b4ee34c08e4fd4ec84fcf901dd61c6607771",
+  "aux_fasta_sha256": "bdb321da03e06366de4f0b36d29f7b0d6933f5c950afc51bfd280790f4970b05",
+  "note": "Declared after observing the weak stage-removal control. Does not modify the primary protocol or its results."
+}

@@ -1,0 +1,32 @@
+{
+  "stage": {
+    "name": "ablate_lstm_42",
+    "command": [
+      "/home/robin/anaconda3/envs/sglang/bin/python",
+      "-u",
+      "experiments/train_lstm.py",
+      "--seed",
+      "42",
+      "--dropout",
+      "0.3",
+      "--weight-decay",
+      "0.0001",
+      "--patience",
+      "8",
+      "--epochs",
+      "30",
+      "--lr",
+      "0.0003",
+      "--train",
+      "data/processed/dataset_v1/train.fasta",
+      "--output-dir",
+      "runs/closure_20261125/lstm_no_pretrain_seed42",
+      "--device",
+      "cuda"
+    ],
+    "artifact": "runs/closure_20261125/lstm_no_pretrain_seed42/checkpoint.pt",
+    "script_sha256": "88f05f8f49f9808a81c47f5fc2fd23994dc6cbf65389e457ff250bf4d5645be4"
+  },
+  "elapsed_seconds": 2.8075907230377197,
+  "artifact_sha256": "517ca6906de8d653ff0f3fa603ff9adfbe355200fcc51859627b7e503eb0ae06"
+}

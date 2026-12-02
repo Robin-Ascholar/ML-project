@@ -1,0 +1,89 @@
+{
+  "protocol": "runs/closure_20261125/protocol.json",
+  "runs": [
+    {
+      "model": "LSTM",
+      "training_seed": 42,
+      "sampling_seed": 42,
+      "generated": "runs/closure_20261125/lstm_seed42/generated.fasta",
+      "checkpoint": "runs/closure_20261125/lstm_seed42/checkpoint.pt"
+    },
+    {
+      "model": "LSTM_no_pretrain",
+      "training_seed": 42,
+      "sampling_seed": 42,
+      "generated": "runs/closure_20261125/lstm_no_pretrain_seed42/generated.fasta",
+      "checkpoint": "runs/closure_20261125/lstm_no_pretrain_seed42/checkpoint.pt"
+    },
+    {
+      "model": "VAE",
+      "training_seed": 42,
+      "sampling_seed": 42,
+      "generated": "runs/closure_20261125/vae_seed42/generated.fasta",
+      "checkpoint": "runs/closure_20261125/vae_seed42/checkpoint.pt"
+    },
+    {
+      "model": "GAN",
+      "training_seed": 42,
+      "sampling_seed": 42,
+      "generated": "runs/closure_20261125/gan_seed42/generated.fasta",
+      "checkpoint": "runs/closure_20261125/gan_seed42/checkpoint.pt"
+    },
+    {
+      "model": "LSTM",
+      "training_seed": 7,
+      "sampling_seed": 42,
+      "generated": "runs/closure_20261125/lstm_seed7/generated.fasta",
+      "checkpoint": "runs/closure_20261125/lstm_seed7/checkpoint.pt"
+    },
+    {
+      "model": "LSTM_no_pretrain",
+      "training_seed": 7,
+      "sampling_seed": 42,
+      "generated": "runs/closure_20261125/lstm_no_pretrain_seed7/generated.fasta",
+      "checkpoint": "runs/closure_20261125/lstm_no_pretrain_seed7/checkpoint.pt"
+    },
+    {
+      "model": "VAE",
+      "training_seed": 7,
+      "sampling_seed": 42,
+      "generated": "runs/closure_20261125/vae_seed7/generated.fasta",
+      "checkpoint": "runs/closure_20261125/vae_seed7/checkpoint.pt"
+    },
+    {
+      "model": "GAN",
+      "training_seed": 7,
+      "sampling_seed": 42,
+      "generated": "runs/closure_20261125/gan_seed7/generated.fasta",
+      "checkpoint": "runs/closure_20261125/gan_seed7/checkpoint.pt"
+    },
+    {
+      "model": "LSTM",
+      "training_seed": 123,
+      "sampling_seed": 42,
+      "generated": "runs/closure_20261125/lstm_seed123/generated.fasta",
+      "checkpoint": "runs/closure_20261125/lstm_seed123/checkpoint.pt"
+    },
+    {
+      "model": "LSTM_no_pretrain",
+      "training_seed": 123,
+      "sampling_seed": 42,
+      "generated": "runs/closure_20261125/lstm_no_pretrain_seed123/generated.fasta",
+      "checkpoint": "runs/closure_20261125/lstm_no_pretrain_seed123/checkpoint.pt"
+    },
+    {
+      "model": "VAE",
+      "training_seed": 123,
+      "sampling_seed": 42,
+      "generated": "runs/closure_20261125/vae_seed123/generated.fasta",
+      "checkpoint": "runs/closure_20261125/vae_seed123/checkpoint.pt"
+    },
+    {
+      "model": "GAN",
+      "training_seed": 123,
+      "sampling_seed": 42,
+      "generated": "runs/closure_20261125/gan_seed123/generated.fasta",
+      "checkpoint": "runs/closure_20261125/gan_seed123/checkpoint.pt"
+    }
+  ]
+}

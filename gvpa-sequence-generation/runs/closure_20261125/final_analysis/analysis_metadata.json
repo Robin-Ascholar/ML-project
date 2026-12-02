@@ -1,0 +1,37 @@
+{
+  "protocol": "closure_20261125_v1",
+  "training_seeds": [
+    42,
+    7,
+    123
+  ],
+  "sampling_seed": 42,
+  "esm_model": "facebook/esm2_t6_8M_UR50D",
+  "esm_model_source": "/home/robin/.cache/huggingface/hub/models--facebook--esm2_t6_8M_UR50D/snapshots/c731040fcd8d73dceaa04b0a8e6329b345b0f5df",
+  "embedding_validation": {
+    "n_pairs_checked_per_definition": 289,
+    "legacy_and_strict_alignment_match": true,
+    "real_embedding_max_abs_difference": 3.5762786865234375e-07,
+    "real_embedding_tolerance": 0.0001,
+    "reused_embedding_threshold": 0.14885225892066956
+  },
+  "n_unique_embedded": 1876,
+  "historical_rbf_bandwidth_squared": 0.012914121150970459,
+  "historical_real_split_baseline": {
+    "median": 0.008915126323699951,
+    "q025": 0.004440686106681824,
+    "q975": 0.02055821120738984
+  },
+  "candidate_count_deduplicated": 156,
+  "representative_count": 10,
+  "coverage_reviewed_candidate_count": 139,
+  "real_core_coverage_pass_count": 156,
+  "real_core_coverage_total": 165,
+  "domain_review_note": "Post-observation audit using a new core HMM built only from the 139 realigned training sequences. Single strongest domain iE<=1e-3, target coverage>=0.8, HMM coverage>=0.8. PF00741 is 39 aa and must not be required to cover 80% of full proteins. Not the preregistered primary joint metric.",
+  "reference_split_note": "Novelty reference includes all 165 known sequences. Embedding threshold was calibrated on valid+test in prior analysis; exploratory screening, not fresh independent test performance.",
+  "environment": {
+    "torch": "2.8.0+cu128",
+    "numpy": "2.2.6",
+    "python": "3.12.12 | packaged by Anaconda, Inc. | (main, Oct 14 2025, 16:16:33) [GCC 11.2.0]"
+  }
+}

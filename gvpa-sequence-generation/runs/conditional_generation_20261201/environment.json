@@ -1,0 +1,6 @@
+{
+  "python": "3.12.12 | packaged by Anaconda, Inc. | (main, Oct 14 2025, 16:16:33) [GCC 11.2.0]",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "device": "cuda"
+}

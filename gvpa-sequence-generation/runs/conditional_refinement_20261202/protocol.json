@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-02",
+  "scale": [
+    1.0,
+    2.0
+  ],
+  "sampling_seeds": [
+    42,
+    17,
+    29
+  ],
+  "training_seeds": [
+    42,
+    7,
+    123
+  ],
+  "n_per_condition": 100,
+  "length": 72,
+  "temperature": 1.0,
+  "source": "/home/robin/ML-project/gvpa-sequence-generation/runs/conditional_generation_20261201",
+  "esm_model": "/home/robin/.cache/huggingface/hub/models--facebook--esm2_t6_8M_UR50D/snapshots/c731040fcd8d73dceaa04b0a8e6329b345b0f5df",
+  "formula": "logits = logits_opposite + scale * (logits_target - logits_opposite); both conditioned states follow the SAME generated prefix",
+  "selection": "scale 2 fixed before this refinement; scale 1 retained; no model retraining or test-based tuning",
+  "plm_auditor": "train-only L2 ESM2 mean embeddings, StandardScaler + LogisticRegression C1 balanced liblinear seed42",
+  "validation": "train-only 4fold StratifiedGroupKFold on frozen cluster95; historical valid/test diagnostics only",
+  "reporting": "average conditions then sampling seeds within each train seed; sample SD across THREE train seeds, not nine independent training runs",
+  "source_sha256": {
+    "runs/conditional_generation_20261201/conditional_seed123/checkpoint.pt": "a1c82d2ad85a62019cd6e1c82de3c9cc4e53539b201b25c4061aa159fd552995",
+    "runs/conditional_generation_20261201/conditional_seed42/checkpoint.pt": "bf6c97ff6bcd8c8c88f6b6d53a34927408e2e20ee7bdba985db9195a03dd954f",
+    "runs/conditional_generation_20261201/conditional_seed7/checkpoint.pt": "1d04bf4ccf2cf8898dd109e32db89258eb197f12ba0c87644fd1b4211fdd7316",
+    "runs/conditional_generation_20261201/shuffled_condition_seed123/checkpoint.pt": "4942e379c4d90043aa1f304ac064b58e8e8a649e46552b764489bbadc4c4492d",
+    "runs/conditional_generation_20261201/shuffled_condition_seed42/checkpoint.pt": "d6bebf52856739207f42324cc00c3d8532355a83b8ca50fcba05738cb5b35692",
+    "runs/conditional_generation_20261201/shuffled_condition_seed7/checkpoint.pt": "57447986a98b430784ff6e9acb5babc95ae9b87a515d7aa0ba7365d39b3d8927",
+    "runs/conditional_generation_20261201/unconditional_seed123/checkpoint.pt": "5b4eb2abed370155aa4051c603626e199619fb758528278785923e7f4f091cf0",
+    "runs/conditional_generation_20261201/unconditional_seed42/checkpoint.pt": "6774cd765a75817a05e025d8e2878103b1d51892d09fb4205f3061f21f9eb82d",
+    "runs/conditional_generation_20261201/unconditional_seed7/checkpoint.pt": "61f28055f0ef397a3a4c6a75ad689f244d28a6920c26c023c308f8760f578c2f",
+    "data/processed/dataset_v1/profiles/PF00741.hmm": "e44f933c618426c2d0465657a64f1890f50feaeaea626ecb0b8dedb734f38c2f",
+    "runs/closure_20261125/final_analysis/train_core/blue_train_core.hmm": "dee2c6ed266d535643845ac6523e17cb0217569f7c8e719a1bf0779956dd56b1",
+    "data/processed/dataset_v1/all.fasta": "55d54c5ad900c423884b3d7086af2f6088a64057121f0971e9c500fdfbfd90a8",
+    "data/processed/dataset_v1/metadata.csv": "7280a25951755da3619e6df03ef8697fe445462812b7caebe4bcf0089bff5b57",
+    "runs/conditional_generation_20261201/analysis/condition_auditor.joblib": "fef8cd837e97851ed93313caa9b1bfffa5040f9fba0bfc5375a5441c471d99d6",
+    "experiments/refine_conditional_generation.py": "103ecb6073626922c7e7292ca3383a7a35a2afd49f89bc72b92ec68791545f30"
+  },
+  "esm_files_sha256": {
+    "model.safetensors": "24c5fa474c48f3b754b86efe752d5f189d2bcd88190fa2270fc92b2ef3034189",
+    "tokenizer_config.json": "7e9161ecdb548ec45a41cbc6b24aa4476fdd418461f491c4207baa99419a29ad",
+    "config.json": "facb9355e8252149f6f99dff5fd1e32e890c3c655362b261d0c81cd6b5839c85",
+    "special_tokens_map.json": "3aedcd4211c0d43aec4e607ff60a63255f3174ead795e997350f09a5f8cd9ee1",
+    "vocab.txt": "0b82cc0a7c7cf9e567b1e5892d793285b9fbae822c964ca48696f7db44598e03"
+  }
+}

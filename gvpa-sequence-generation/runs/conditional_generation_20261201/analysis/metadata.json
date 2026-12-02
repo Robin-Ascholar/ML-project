@@ -1,0 +1,94 @@
+{
+  "scope": "taxonomic order conditioning, not exact-species or functional conditioning",
+  "n_generated": 1800,
+  "n_conditional_candidates_unique_within_condition": 97,
+  "auditor_validation": {
+    "train_count": 63,
+    "train_4fold_balanced_accuracy": [
+      0.7916666666666667,
+      0.875,
+      0.9166666666666667,
+      0.9583333333333333
+    ],
+    "train": {
+      "n": 63,
+      "confusion_true_by_pred": [
+        [
+          42,
+          6
+        ],
+        [
+          1,
+          14
+        ]
+      ],
+      "balanced_accuracy": 0.9041666666666667,
+      "accuracy": 0.8888888888888888
+    },
+    "valid": {
+      "n": 4,
+      "confusion_true_by_pred": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "balanced_accuracy": null,
+      "accuracy": 0.75
+    },
+    "test": {
+      "n": 13,
+      "confusion_true_by_pred": [
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+    }
+  },
+  "auditor_independence": "TF-IDF/logistic fitted only on labeled real train, never generated sequences; still shares task data",
+  "input_sha256": {
+    "runs/conditional_generation_20261201/protocol.json": "b94f773b51bfdc4c7b39d4bdc536835ca2d93d67ba1436cbeb47c55d68b2b852",
+    "runs/conditional_generation_20261201/generated_manifest.json": "7f625d7847923719f819533dc2aaa520102b08f8cc6fb5aebb0862a2f159d409",
+    "runs/conditional_generation_20261201/heldout_likelihood.csv": "9d7334773e22a34929f53bc8ddcc94785f985116f36a27ef51afd82394f73e1e"
+  },
+  "analysis_sha256": {
+    "evaluation/analyze_conditional_generation.py": "55e98cd7df6471bcfa350df0395be9f149f7c3ee1f72192bced06fb8430b6426",
+    "evaluation/closure_alignment.py": "5647b3768b56b8b7b25974663ba2f497fe5445bee5386823534581e1c31df74c"
+  },
+  "numpy": "1.26.4",
+  "sklearn": "1.4.2",
+  "joblib": "1.4.2",
+  "reference_fasta_sha256": "55d54c5ad900c423884b3d7086af2f6088a64057121f0971e9c500fdfbfd90a8",
+  "n_candidate_sequences_global_unique": 97,
+  "output_sha256": {
+    "all_generated.fasta": "a9a703fd450496fe9efb606a466676166c093e4da482d718e43c16522f625926",
+    "auditor_real_predictions.csv": "6ac9f49e9fd168ac6cb232492b4d1e2c39d173798c0a45f63372b04ad8be6513",
+    "condition_auditor.joblib": "fef8cd837e97851ed93313caa9b1bfffa5040f9fba0bfc5375a5441c471d99d6",
+    "condition_results.csv": "1e4269e2d2c3a1ba6276711533d607221b019b92898f711b4256a93d258992b8",
+    "conditional_family_target_novel_candidates.csv": "f1b4873dabf3d8fa605b8b3f458628f865ac7a814d3d6268c8d2ea0552d39117",
+    "conditional_family_target_novel_candidates.fasta": "07bb4308c61dd1ba4b6ab8c0b05fd4ef7e3f28945132c25ac0b172585277f83a",
+    "illustrative_pairs.csv": "e0bdc7a19bde7a7dc9f2d3d590876e4c182d68584104e1dbc6647902f4aabdf9",
+    "illustrative_pairs.fasta": "f89671ab2f78390c5e1921fcaf84cdc5abf175a24cf4b00107d0a620ced1e80f",
+    "paired_condition_switches.csv": "3b9780d97bf28992a502b0cc06a034611eb6e77c192dc126f56a47c5dd394533",
+    "per_sequence_metrics.csv": "4c0e9664ece00992f9da7bbcb109a246258cdcfc918c1d141f1a90eb353f879d",
+    "pf00741.tblout": "459740dc431bd806ade770740170803286a06e39f86bec8db2c823fd02621493",
+    "summary.csv": "a6db50debbd23ec80e17e87e615fa6461a3595d2217413fcdda050480c149e29",
+    "train_only_discriminative_kmers.csv": "216c651763b3f33b910372ae71014b5b04c100deb029590b146d333786657c29",
+    "training_seed_results.csv": "6b71d4de05f3bb5b58132d18954df543a9b95f897abca5c4c977c88e7e25f1a6"
+  },
+  "conditions": [
+    "Nostocales",
+    "Oscillatoriales"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "training_and_generation_steps_verified": 45,
+  "run_count": 20,
+  "generated_sequence_count": 2000,
+  "reviewed_unique_candidates": 139,
+  "reviewed_candidates_by_model": {
+    "LSTM": 119,
+    "VAE": 2,
+    "GAN": 18
+  },
+  "source_sha256": {
+    "experiments/run_closure_training.py": "000d063411b44827d331e4fe0cc6a13dcfc7a1324ae960452c971f6d66307e70",
+    "experiments/run_closure_budget_control.py": "04e8315cf431640ae39cef7c0938441c5af86079eaf2b8830b0340d3bb3c9352",
+    "evaluation/analyze_closure.py": "608faf35b4f3a379301e09ce82a83b9ff2439e0069580b701353cca49d10604a",
+    "evaluation/closure_alignment.py": "5647b3768b56b8b7b25974663ba2f497fe5445bee5386823534581e1c31df74c",
+    "evaluation/plot_closure_results.py": "811a60c09b5ae3afda117b861ece2fb179bd672566c0e37562d143d95adc9230",
+    "evaluation/validate_closure.py": "3380ad4e7ed6e6a8b51f79f4322e28c3a49e05111fa31fdf4c69434bb9010c03"
+  }
+}

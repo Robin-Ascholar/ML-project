@@ -1,0 +1,8 @@
+{
+  "torch": "2.8.0+cu128",
+  "numpy": "2.2.6",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "n_generated": 10800,
+  "n_unique_embedded": 3117
+}

@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-02",
+  "n_generated": 10800,
+  "n_candidates_condition_deduplicated": 257,
+  "n_candidates_global_unique": 257,
+  "limitations": [
+    "Two sequence proxies are correlated and not biological truth",
+    "Order, not species or function",
+    "Historical test not blind and only 13 records",
+    "Scale fixed before refinement, not independently validated optimum",
+    "Decoding did not retrain or change original test NLL"
+  ],
+  "input_sha256": {
+    "runs/conditional_refinement_20261202/protocol.json": "206b7e6b2c25b8adf3736b8d2a41c9b5fd17678bf43ff23780c06ec2ad7a0b08",
+    "runs/conditional_refinement_20261202/manifest.json": "73243abff3f4d0a1d3fca8231ff4c45595641ed741e9a75fe818426bfbd59986",
+    "runs/conditional_refinement_20261202/embeddings.npz": "98979a39b03d7d247236f2685df71eef4988064eb10d954939463db73757f74c",
+    "evaluation/analyze_conditional_refinement.py": "6cb56defbc0c24ad3b856b2b2859cbc704a32438ebfddd70a077da41ad589a20"
+  },
+  "numpy": "1.26.4",
+  "sklearn": "1.4.2",
+  "joblib": "1.4.2"
+}

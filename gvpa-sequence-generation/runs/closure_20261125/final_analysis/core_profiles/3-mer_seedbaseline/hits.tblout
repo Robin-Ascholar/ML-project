@@ -1,0 +1,112 @@
+#                                                                      --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name               accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#       ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+local_cpu_kmer3_seed42_0070 -          Blue_train_core      -            8.3e-23   73.2  16.5   2.8e-10   33.1   0.7   3.7   1   1   2   3   3   3   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=70
+local_cpu_kmer3_seed42_0087 -          Blue_train_core      -            1.3e-21   69.4  14.1   1.6e-11   37.1   2.6   3.1   1   1   2   3   3   3   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=87
+local_cpu_kmer3_seed42_0022 -          Blue_train_core      -            1.6e-21   69.1  26.2   3.3e-15   48.9   4.0   4.2   1   1   3   4   4   4   4 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=22
+local_cpu_kmer3_seed42_0097 -          Blue_train_core      -            2.4e-21   68.5  19.8     4e-12   39.0   2.9   4.5   1   1   4   5   5   5   4 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=97
+local_cpu_kmer3_seed42_0013 -          Blue_train_core      -            8.6e-21   66.8  17.2   1.2e-12   40.6   1.5   4.3   1   1   2   3   3   3   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=13
+local_cpu_kmer3_seed42_0015 -          Blue_train_core      -            1.1e-19   63.2  20.9   1.4e-07   24.5   0.9   4.1   1   1   3   4   4   4   4 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=15
+local_cpu_kmer3_seed42_0023 -          Blue_train_core      -            3.9e-19   61.5  14.7   8.1e-10   31.6   2.0   3.6   1   1   2   3   3   3   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=23
+local_cpu_kmer3_seed42_0099 -          Blue_train_core      -            8.4e-19   60.4  14.1   1.5e-16   53.1   7.7   2.9   1   1   1   2   2   2   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=99
+local_cpu_kmer3_seed42_0084 -          Blue_train_core      -            1.9e-18   59.2  15.9   3.7e-10   32.7   2.7   3.9   1   1   2   3   3   3   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=84
+local_cpu_kmer3_seed42_0083 -          Blue_train_core      -            2.3e-18   59.0  18.2   7.8e-10   31.7   0.6   4.8   1   1   4   5   5   5   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=83
+local_cpu_kmer3_seed42_0088 -          Blue_train_core      -            2.6e-18   58.8  11.3     5e-16   51.5   3.3   3.2   2   1   1   3   3   3   1 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=88
+local_cpu_kmer3_seed42_0096 -          Blue_train_core      -            3.7e-18   58.3  17.9   3.6e-17   55.2  11.1   3.0   1   1   1   2   2   2   1 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=96
+local_cpu_kmer3_seed42_0057 -          Blue_train_core      -              4e-18   58.2  17.9   3.4e-10   32.8   3.3   3.9   1   1   3   4   4   4   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=57
+local_cpu_kmer3_seed42_0091 -          Blue_train_core      -            4.3e-18   58.1  29.1   4.4e-08   26.1   0.6   5.9   1   1   5   6   6   6   5 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=91
+local_cpu_kmer3_seed42_0035 -          Blue_train_core      -            5.1e-18   57.9  24.4   5.3e-14   45.0  12.3   4.0   1   1   2   3   3   3   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=35
+local_cpu_kmer3_seed42_0029 -          Blue_train_core      -            1.2e-17   56.7  16.2   2.4e-12   39.7   3.4   3.7   1   1   2   3   3   3   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=29
+local_cpu_kmer3_seed42_0017 -          Blue_train_core      -            1.3e-17   56.6  11.0   7.6e-15   47.7   2.8   2.9   2   1   1   3   3   3   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=17
+local_cpu_kmer3_seed42_0051 -          Blue_train_core      -              4e-17   55.0  20.6   3.9e-08   26.2   0.8   4.8   1   1   3   4   4   4   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=51
+local_cpu_kmer3_seed42_0042 -          Blue_train_core      -            4.9e-17   54.7  14.3   1.4e-10   34.0   9.0   3.1   1   1   1   2   2   2   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=42
+local_cpu_kmer3_seed42_0007 -          Blue_train_core      -              5e-17   54.7  20.9   8.7e-15   47.5   9.1   3.9   1   1   2   3   3   3   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=7
+local_cpu_kmer3_seed42_0039 -          Blue_train_core      -            6.1e-17   54.4  15.0   3.5e-09   29.6   5.8   4.0   1   1   2   3   3   3   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=39
+local_cpu_kmer3_seed42_0046 -          Blue_train_core      -            8.6e-17   53.9  15.6   1.6e-11   37.1   1.9   3.6   1   1   2   3   3   3   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=46
+local_cpu_kmer3_seed42_0064 -          Blue_train_core      -            1.4e-16   53.3  20.4   2.6e-07   23.6   6.6   4.8   1   1   3   4   4   4   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=64
+local_cpu_kmer3_seed42_0016 -          Blue_train_core      -            1.8e-16   52.9  23.7   1.4e-08   27.6   3.9   3.9   2   1   2   4   4   4   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=16
+local_cpu_kmer3_seed42_0011 -          Blue_train_core      -            2.3e-16   52.6  14.1   4.1e-08   26.2   3.5   3.5   1   1   2   3   3   3   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=11
+local_cpu_kmer3_seed42_0093 -          Blue_train_core      -            2.8e-16   52.3  20.2   4.3e-08   26.1   1.1   4.5   2   1   3   5   5   5   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=93
+local_cpu_kmer3_seed42_0019 -          Blue_train_core      -            3.3e-16   52.1  25.3   5.3e-13   41.8  19.9   4.4   1   1   1   2   2   2   1 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=19
+local_cpu_kmer3_seed42_0053 -          Blue_train_core      -            2.4e-15   49.3  23.1   1.6e-10   33.8  12.2   5.0   2   2   0   2   2   2   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=53
+local_cpu_kmer3_seed42_0012 -          Blue_train_core      -            2.5e-15   49.2  15.5   7.5e-07   22.1   1.1   4.2   1   1   3   4   4   4   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=12
+local_cpu_kmer3_seed42_0010 -          Blue_train_core      -              3e-15   49.0  22.2   5.5e-09   29.0   3.2   4.3   1   1   2   3   3   3   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=10
+local_cpu_kmer3_seed42_0049 -          Blue_train_core      -            4.1e-15   48.6  23.2     5e-09   29.1   1.1   5.3   1   1   3   4   4   4   4 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=49
+local_cpu_kmer3_seed42_0089 -          Blue_train_core      -            8.5e-15   47.6  22.3   9.5e-08   25.0   0.9   5.1   1   1   4   5   5   5   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=89
+local_cpu_kmer3_seed42_0001 -          Blue_train_core      -            1.4e-14   46.9  20.3   6.6e-13   41.5   4.7   3.6   1   1   2   3   3   3   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=1
+local_cpu_kmer3_seed42_0050 -          Blue_train_core      -            1.5e-14   46.8  24.3   1.4e-10   34.0   1.1   4.6   1   1   4   5   5   5   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=50
+local_cpu_kmer3_seed42_0063 -          Blue_train_core      -            2.2e-14   46.2  16.6   1.8e-08   27.3   1.4   4.2   2   1   2   4   4   4   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=63
+local_cpu_kmer3_seed42_0082 -          Blue_train_core      -            4.2e-14   45.3  15.7   6.9e-10   31.8   5.1   4.0   1   1   2   3   3   3   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=82
+local_cpu_kmer3_seed42_0008 -          Blue_train_core      -            6.1e-14   44.8  16.5   1.5e-10   34.0   3.3   3.8   1   1   2   3   3   3   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=8
+local_cpu_kmer3_seed42_0043 -          Blue_train_core      -            7.8e-14   44.5  13.1   5.2e-09   29.0   1.6   3.8   1   1   2   3   3   3   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=43
+local_cpu_kmer3_seed42_0076 -          Blue_train_core      -            1.1e-13   44.1  19.9   5.9e-08   25.7   0.9   5.0   1   1   4   5   5   5   4 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=76
+local_cpu_kmer3_seed42_0095 -          Blue_train_core      -            2.8e-13   42.7  26.4     9e-09   28.3   1.3   5.7   1   1   5   6   6   6   4 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=95
+local_cpu_kmer3_seed42_0074 -          Blue_train_core      -            4.8e-13   41.9  25.6   1.4e-06   21.2   1.2   5.3   1   1   4   5   5   5   4 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=74
+local_cpu_kmer3_seed42_0041 -          Blue_train_core      -            5.4e-13   41.8  22.9   2.2e-10   33.4   3.2   4.1   2   2   2   4   4   4   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=41
+local_cpu_kmer3_seed42_0028 -          Blue_train_core      -            6.3e-13   41.6  19.8   5.9e-07   22.4   1.1   4.8   1   1   4   5   5   5   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=28
+local_cpu_kmer3_seed42_0018 -          Blue_train_core      -            7.3e-13   41.4  10.9   5.8e-10   32.1   1.0   3.1   1   1   2   3   3   3   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=18
+local_cpu_kmer3_seed42_0086 -          Blue_train_core      -              8e-13   41.2  14.1   3.3e-11   36.1   0.5   3.9   1   1   1   3   3   3   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=86
+local_cpu_kmer3_seed42_0072 -          Blue_train_core      -            8.2e-13   41.2  24.0   6.6e-07   22.3   5.7   4.4   1   1   3   4   4   4   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=72
+local_cpu_kmer3_seed42_0062 -          Blue_train_core      -            1.3e-12   40.6  11.8   5.8e-07   22.5   3.3   4.2   1   1   3   4   4   4   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=62
+local_cpu_kmer3_seed42_0059 -          Blue_train_core      -            1.8e-12   40.1  23.9   1.7e-07   24.2   1.4   4.4   1   1   3   4   4   4   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=59
+local_cpu_kmer3_seed42_0040 -          Blue_train_core      -            1.9e-12   40.1  22.6   4.9e-05   16.3   0.4   5.2   1   1   4   5   5   5   4 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=40
+local_cpu_kmer3_seed42_0025 -          Blue_train_core      -              2e-12   40.0  19.2   1.9e-07   24.0   1.9   4.5   1   1   3   4   4   4   4 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=25
+local_cpu_kmer3_seed42_0006 -          Blue_train_core      -            2.2e-12   39.8  22.7   1.5e-07   24.4   5.8   4.6   1   1   3   4   4   4   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=6
+local_cpu_kmer3_seed42_0054 -          Blue_train_core      -            3.5e-12   39.2  20.0   2.7e-06   20.3   1.2   4.9   1   1   4   5   5   5   4 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=54
+local_cpu_kmer3_seed42_0078 -          Blue_train_core      -            3.7e-12   39.1  18.4   7.3e-07   22.1   2.0   3.8   1   1   2   3   3   3   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=78
+local_cpu_kmer3_seed42_0092 -          Blue_train_core      -            5.4e-12   38.6  25.6   4.6e-07   22.8   4.2   5.2   1   1   4   5   5   5   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=92
+local_cpu_kmer3_seed42_0037 -          Blue_train_core      -            6.7e-12   38.3  17.6   2.3e-05   17.4   4.6   4.5   1   1   3   4   4   4   4 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=37
+local_cpu_kmer3_seed42_0047 -          Blue_train_core      -            7.8e-12   38.1  21.8   2.1e-06   20.7   1.2   5.6   1   1   2   3   3   3   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=47
+local_cpu_kmer3_seed42_0071 -          Blue_train_core      -            8.7e-12   37.9  15.3   5.2e-07   22.6   0.4   4.6   1   1   2   3   3   3   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=71
+local_cpu_kmer3_seed42_0024 -          Blue_train_core      -            9.5e-12   37.8  13.3   5.4e-10   32.2   8.0   3.2   1   1   1   2   2   2   1 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=24
+local_cpu_kmer3_seed42_0081 -          Blue_train_core      -            1.1e-11   37.6  22.7   1.5e-07   24.3   2.0   4.8   1   1   3   4   4   4   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=81
+local_cpu_kmer3_seed42_0030 -          Blue_train_core      -            1.3e-11   37.4  20.3   1.2e-06   21.4   8.0   4.6   1   1   2   3   3   3   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=30
+local_cpu_kmer3_seed42_0044 -          Blue_train_core      -            2.1e-11   36.7  19.7   1.6e-06   21.0   0.5   4.5   1   1   4   5   5   5   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=44
+local_cpu_kmer3_seed42_0073 -          Blue_train_core      -            2.7e-11   36.3  22.5   7.3e-07   22.1   1.5   4.6   1   1   2   3   3   3   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=73
+local_cpu_kmer3_seed42_0085 -          Blue_train_core      -              5e-11   35.5  21.8   3.1e-07   23.3   9.4   4.8   2   1   1   3   3   3   1 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=85
+local_cpu_kmer3_seed42_0077 -          Blue_train_core      -            1.1e-10   34.4  25.8   1.6e-06   21.1  12.4   4.5   1   1   1   3   3   3   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=77
+local_cpu_kmer3_seed42_0004 -          Blue_train_core      -            1.1e-10   34.3  22.8   3.3e-08   26.5  10.9   4.5   1   1   2   3   3   3   1 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=4
+local_cpu_kmer3_seed42_0060 -          Blue_train_core      -            1.4e-10   34.0  18.3   3.3e-08   26.4   1.7   4.3   1   1   4   5   5   5   1 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=60
+local_cpu_kmer3_seed42_0075 -          Blue_train_core      -            1.6e-10   33.8  23.9   1.6e-05   17.9   0.6   4.8   1   1   4   5   5   5   4 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=75
+local_cpu_kmer3_seed42_0038 -          Blue_train_core      -            2.3e-10   33.4  30.1   2.8e-05   17.1   0.5   5.5   1   1   4   5   5   5   4 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=38
+local_cpu_kmer3_seed42_0094 -          Blue_train_core      -            3.3e-10   32.9  17.6   7.2e-05   15.8   4.4   4.8   1   1   2   3   3   3   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=94
+local_cpu_kmer3_seed42_0045 -          Blue_train_core      -            5.9e-10   32.0  24.6   0.00011   15.2   0.2   5.7   1   1   5   6   6   6   4 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=45
+local_cpu_kmer3_seed42_0000 -          Blue_train_core      -            6.2e-10   32.0  18.5   3.5e-06   20.0   0.3   4.2   1   1   2   3   3   3   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=0
+local_cpu_kmer3_seed42_0026 -          Blue_train_core      -            7.5e-10   31.7  17.1   5.6e-06   19.3   6.3   4.0   1   1   2   3   3   3   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=26
+local_cpu_kmer3_seed42_0005 -          Blue_train_core      -            1.1e-09   31.2  23.7   4.6e-05   16.4   2.7   4.6   1   1   2   3   3   3   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=5
+local_cpu_kmer3_seed42_0027 -          Blue_train_core      -            1.2e-09   31.1  12.0   1.1e-06   21.5   1.1   3.9   2   1   2   4   4   4   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=27
+local_cpu_kmer3_seed42_0009 -          Blue_train_core      -            1.4e-09   30.8  18.4    0.0013   11.7   3.8   5.3   1   1   3   4   4   4   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=9
+local_cpu_kmer3_seed42_0014 -          Blue_train_core      -            2.6e-09   30.0  14.5   0.00097   12.1   0.3   4.1   1   1   3   4   4   4   4 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=14
+local_cpu_kmer3_seed42_0003 -          Blue_train_core      -            5.7e-09   28.9  19.0     6e-06   19.2   1.0   4.0   2   1   2   4   4   4   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=3
+local_cpu_kmer3_seed42_0066 -          Blue_train_core      -              7e-09   28.6  18.9   6.7e-06   19.1   7.2   4.6   1   1   2   3   3   3   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=66
+local_cpu_kmer3_seed42_0052 -          Blue_train_core      -            8.4e-09   28.4  24.9   0.00023   14.1   3.8   5.4   1   1   4   5   5   5   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=52
+local_cpu_kmer3_seed42_0080 -          Blue_train_core      -            1.2e-08   27.8  15.3     8e-06   18.8   2.6   3.8   1   1   2   3   3   3   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=80
+local_cpu_kmer3_seed42_0068 -          Blue_train_core      -            1.4e-08   27.6  19.9   3.1e-05   16.9   6.2   5.0   1   1   3   4   4   4   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=68
+local_cpu_kmer3_seed42_0034 -          Blue_train_core      -            1.7e-08   27.4  19.6   1.4e-06   21.2   0.9   4.5   2   1   2   4   4   4   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=34
+local_cpu_kmer3_seed42_0021 -          Blue_train_core      -            3.7e-08   26.3  29.3   0.00012   15.0  13.2   5.3   1   1   2   3   3   3   1 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=21
+local_cpu_kmer3_seed42_0036 -          Blue_train_core      -              6e-08   25.6  25.2   0.00011   15.2   1.1   5.6   1   1   4   5   5   5   3 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=36
+local_cpu_kmer3_seed42_0079 -          Blue_train_core      -            7.1e-08   25.4  28.7   0.00012   15.0   1.5   6.3   1   1   5   6   6   6   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=79
+local_cpu_kmer3_seed42_0058 -          Blue_train_core      -            1.1e-07   24.7  11.6   4.3e-05   16.5   1.2   3.7   2   2   1   3   3   3   1 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=58
+local_cpu_kmer3_seed42_0032 -          Blue_train_core      -              2e-07   23.9  11.2   5.7e-05   16.1   1.9   3.5   1   1   2   3   3   3   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=32
+local_cpu_kmer3_seed42_0055 -          Blue_train_core      -            2.3e-07   23.8  16.2   8.1e-06   18.8  12.2   4.0   1   1   1   2   2   2   1 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=55
+local_cpu_kmer3_seed42_0056 -          Blue_train_core      -            2.7e-07   23.5  16.0     0.002   11.2   0.5   5.0   2   2   3   5   5   5   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=56
+local_cpu_kmer3_seed42_0067 -          Blue_train_core      -            4.1e-07   22.9  13.4   3.5e-05   16.8   1.7   4.1   1   1   1   2   2   2   1 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=67
+local_cpu_kmer3_seed42_0020 -          Blue_train_core      -            4.4e-07   22.8  15.3   0.00045   13.2   0.9   4.4   2   1   3   5   5   5   2 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=20
+local_cpu_kmer3_seed42_0061 -          Blue_train_core      -            4.6e-07   22.8  30.0   0.00017   14.6  10.3   5.6   2   1   0   3   3   3   1 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=61
+local_cpu_kmer3_seed42_0048 -          Blue_train_core      -            1.8e-06   20.9  17.8    0.0046   10.0   8.0   4.2   1   1   1   2   2   2   1 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=48
+local_cpu_kmer3_seed42_0031 -          Blue_train_core      -            9.4e-06   18.6  25.6    0.0012   11.9   0.5   5.6   1   1   4   5   5   5   1 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=31
+local_cpu_kmer3_seed42_0098 -          Blue_train_core      -            1.4e-05   18.0  13.5   0.00066   12.7   8.4   3.9   2   1   1   3   3   3   1 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=98
+local_cpu_kmer3_seed42_0065 -          Blue_train_core      -            4.4e-05   16.4  16.4     0.016    8.3   5.2   4.1   2   2   1   3   3   3   0 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=65
+local_cpu_kmer3_seed42_0033 -          Blue_train_core      -            6.2e-05   16.0  19.7      0.12    5.4  19.7   4.6   1   1   0   1   1   1   0 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=33
+local_cpu_kmer3_seed42_0069 -          Blue_train_core      -            8.1e-05   15.6  22.9     0.024    7.7   0.1   4.8   1   1   2   3   3   3   0 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=69
+local_cpu_kmer3_seed42_0002 -          Blue_train_core      -            9.6e-05   15.4  22.8    0.0043   10.1   3.9   4.7   1   1   3   4   4   4   1 run_id=local_cpu_kmer3_seed42 model=kmer k=3 seed=42 index=2
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      runs/closure_20261125/final_analysis/train_core/blue_train_core.hmm
+# Target file:     runs/local_cpu_kmer3_seed42/generated.fasta
+# Option settings: /home/robin/anaconda3/pkgs/hmmer-3.4-h7d74f8d_5/bin/hmmsearch --tblout runs/closure_20261125/final_analysis/core_profiles/3-mer_seedbaseline/hits.tblout --domtblout runs/closure_20261125/final_analysis/core_profiles/3-mer_seedbaseline/domains.domtblout --noali -E 0.001 --cpu 2 runs/closure_20261125/final_analysis/train_core/blue_train_core.hmm runs/local_cpu_kmer3_seed42/generated.fasta 
+# Current dir:     /home/robin/ML-project/gvpa-sequence-generation
+# Date:            Wed Nov 25 16:04:32 2026
+# [ok]

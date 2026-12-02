@@ -1,0 +1,26 @@
+{
+  "stage": {
+    "name": "generate_GAN_123",
+    "command": [
+      "/home/robin/anaconda3/envs/sglang/bin/python",
+      "-u",
+      "experiments/generate_gan.py",
+      "--checkpoint",
+      "runs/closure_20261125/gan_seed123/checkpoint.pt",
+      "--output",
+      "runs/closure_20261125/gan_seed123/generated.fasta",
+      "--num-seqs",
+      "100",
+      "--seed",
+      "42",
+      "--temperature",
+      "0.1",
+      "--device",
+      "cuda"
+    ],
+    "artifact": "runs/closure_20261125/gan_seed123/generated.fasta",
+    "script_sha256": "c4693c9cdb695f0b757fe1f19c05d16c75423193751b00470bc2077f0b2bac3a"
+  },
+  "elapsed_seconds": 2.5269298553466797,
+  "artifact_sha256": "b5dd1831c7c8c6a34df3dd70d0ecb66547bee4fb2db6117ea0daedb195512c50"
+}

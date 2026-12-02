@@ -1,0 +1,4 @@
+arm,training_seed,pair_index,nostocales_sequence_id,oscillatoriales_sequence_id,hamming_fraction,prob_Oscillatoriales_change,both_targets_match,both_family_target_pass
+conditional,42,28,conditional_s42_c0_0028,conditional_s42_c1_0028,0.08333333333333333,0.30517447552433874,True,True
+conditional,7,34,conditional_s7_c0_0034,conditional_s7_c1_0034,0.1388888888888889,0.44016259937358126,True,True
+conditional,123,39,conditional_s123_c0_0039,conditional_s123_c1_0039,0.6944444444444444,0.4345291587537793,True,True

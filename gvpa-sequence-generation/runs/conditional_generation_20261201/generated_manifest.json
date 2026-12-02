@@ -1,0 +1,166 @@
+{
+  "runs": [
+    {
+      "arm": "conditional",
+      "training_seed": 42,
+      "condition": "Nostocales",
+      "condition_id": 0,
+      "sampling_seed": 42,
+      "generated": "runs/conditional_generation_20261201/conditional_seed42/generated_Nostocales.fasta",
+      "checkpoint_sha256": "bf6c97ff6bcd8c8c88f6b6d53a34927408e2e20ee7bdba985db9195a03dd954f"
+    },
+    {
+      "arm": "conditional",
+      "training_seed": 42,
+      "condition": "Oscillatoriales",
+      "condition_id": 1,
+      "sampling_seed": 42,
+      "generated": "runs/conditional_generation_20261201/conditional_seed42/generated_Oscillatoriales.fasta",
+      "checkpoint_sha256": "bf6c97ff6bcd8c8c88f6b6d53a34927408e2e20ee7bdba985db9195a03dd954f"
+    },
+    {
+      "arm": "shuffled_condition",
+      "training_seed": 42,
+      "condition": "Nostocales",
+      "condition_id": 0,
+      "sampling_seed": 42,
+      "generated": "runs/conditional_generation_20261201/shuffled_condition_seed42/generated_Nostocales.fasta",
+      "checkpoint_sha256": "d6bebf52856739207f42324cc00c3d8532355a83b8ca50fcba05738cb5b35692"
+    },
+    {
+      "arm": "shuffled_condition",
+      "training_seed": 42,
+      "condition": "Oscillatoriales",
+      "condition_id": 1,
+      "sampling_seed": 42,
+      "generated": "runs/conditional_generation_20261201/shuffled_condition_seed42/generated_Oscillatoriales.fasta",
+      "checkpoint_sha256": "d6bebf52856739207f42324cc00c3d8532355a83b8ca50fcba05738cb5b35692"
+    },
+    {
+      "arm": "unconditional",
+      "training_seed": 42,
+      "condition": "Nostocales",
+      "condition_id": 0,
+      "sampling_seed": 42,
+      "generated": "runs/conditional_generation_20261201/unconditional_seed42/generated_Nostocales.fasta",
+      "checkpoint_sha256": "6774cd765a75817a05e025d8e2878103b1d51892d09fb4205f3061f21f9eb82d"
+    },
+    {
+      "arm": "unconditional",
+      "training_seed": 42,
+      "condition": "Oscillatoriales",
+      "condition_id": 1,
+      "sampling_seed": 42,
+      "generated": "runs/conditional_generation_20261201/unconditional_seed42/generated_Oscillatoriales.fasta",
+      "checkpoint_sha256": "6774cd765a75817a05e025d8e2878103b1d51892d09fb4205f3061f21f9eb82d"
+    },
+    {
+      "arm": "conditional",
+      "training_seed": 7,
+      "condition": "Nostocales",
+      "condition_id": 0,
+      "sampling_seed": 42,
+      "generated": "runs/conditional_generation_20261201/conditional_seed7/generated_Nostocales.fasta",
+      "checkpoint_sha256": "1d04bf4ccf2cf8898dd109e32db89258eb197f12ba0c87644fd1b4211fdd7316"
+    },
+    {
+      "arm": "conditional",
+      "training_seed": 7,
+      "condition": "Oscillatoriales",
+      "condition_id": 1,
+      "sampling_seed": 42,
+      "generated": "runs/conditional_generation_20261201/conditional_seed7/generated_Oscillatoriales.fasta",
+      "checkpoint_sha256": "1d04bf4ccf2cf8898dd109e32db89258eb197f12ba0c87644fd1b4211fdd7316"
+    },
+    {
+      "arm": "shuffled_condition",
+      "training_seed": 7,
+      "condition": "Nostocales",
+      "condition_id": 0,
+      "sampling_seed": 42,
+      "generated": "runs/conditional_generation_20261201/shuffled_condition_seed7/generated_Nostocales.fasta",
+      "checkpoint_sha256": "57447986a98b430784ff6e9acb5babc95ae9b87a515d7aa0ba7365d39b3d8927"
+    },
+    {
+      "arm": "shuffled_condition",
+      "training_seed": 7,
+      "condition": "Oscillatoriales",
+      "condition_id": 1,
+      "sampling_seed": 42,
+      "generated": "runs/conditional_generation_20261201/shuffled_condition_seed7/generated_Oscillatoriales.fasta",
+      "checkpoint_sha256": "57447986a98b430784ff6e9acb5babc95ae9b87a515d7aa0ba7365d39b3d8927"
+    },
+    {
+      "arm": "unconditional",
+      "training_seed": 7,
+      "condition": "Nostocales",
+      "condition_id": 0,
+      "sampling_seed": 42,
+      "generated": "runs/conditional_generation_20261201/unconditional_seed7/generated_Nostocales.fasta",
+      "checkpoint_sha256": "61f28055f0ef397a3a4c6a75ad689f244d28a6920c26c023c308f8760f578c2f"
+    },
+    {
+      "arm": "unconditional",
+      "training_seed": 7,
+      "condition": "Oscillatoriales",
+      "condition_id": 1,
+      "sampling_seed": 42,
+      "generated": "runs/conditional_generation_20261201/unconditional_seed7/generated_Oscillatoriales.fasta",
+      "checkpoint_sha256": "61f28055f0ef397a3a4c6a75ad689f244d28a6920c26c023c308f8760f578c2f"
+    },
+    {
+      "arm": "conditional",
+      "training_seed": 123,
+      "condition": "Nostocales",
+      "condition_id": 0,
+      "sampling_seed": 42,
+      "generated": "runs/conditional_generation_20261201/conditional_seed123/generated_Nostocales.fasta",
+      "checkpoint_sha256": "a1c82d2ad85a62019cd6e1c82de3c9cc4e53539b201b25c4061aa159fd552995"
+    },
+    {
+      "arm": "conditional",
+      "training_seed": 123,
+      "condition": "Oscillatoriales",
+      "condition_id": 1,
+      "sampling_seed": 42,
+      "generated": "runs/conditional_generation_20261201/conditional_seed123/generated_Oscillatoriales.fasta",
+      "checkpoint_sha256": "a1c82d2ad85a62019cd6e1c82de3c9cc4e53539b201b25c4061aa159fd552995"
+    },
+    {
+      "arm": "shuffled_condition",
+      "training_seed": 123,
+      "condition": "Nostocales",
+      "condition_id": 0,
+      "sampling_seed": 42,
+      "generated": "runs/conditional_generation_20261201/shuffled_condition_seed123/generated_Nostocales.fasta",
+      "checkpoint_sha256": "4942e379c4d90043aa1f304ac064b58e8e8a649e46552b764489bbadc4c4492d"
+    },
+    {
+      "arm": "shuffled_condition",
+      "training_seed": 123,
+      "condition": "Oscillatoriales",
+      "condition_id": 1,
+      "sampling_seed": 42,
+      "generated": "runs/conditional_generation_20261201/shuffled_condition_seed123/generated_Oscillatoriales.fasta",
+      "checkpoint_sha256": "4942e379c4d90043aa1f304ac064b58e8e8a649e46552b764489bbadc4c4492d"
+    },
+    {
+      "arm": "unconditional",
+      "training_seed": 123,
+      "condition": "Nostocales",
+      "condition_id": 0,
+      "sampling_seed": 42,
+      "generated": "runs/conditional_generation_20261201/unconditional_seed123/generated_Nostocales.fasta",
+      "checkpoint_sha256": "5b4eb2abed370155aa4051c603626e199619fb758528278785923e7f4f091cf0"
+    },
+    {
+      "arm": "unconditional",
+      "training_seed": 123,
+      "condition": "Oscillatoriales",
+      "condition_id": 1,
+      "sampling_seed": 42,
+      "generated": "runs/conditional_generation_20261201/unconditional_seed123/generated_Oscillatoriales.fasta",
+      "checkpoint_sha256": "5b4eb2abed370155aa4051c603626e199619fb758528278785923e7f4f091cf0"
+    }
+  ]
+}

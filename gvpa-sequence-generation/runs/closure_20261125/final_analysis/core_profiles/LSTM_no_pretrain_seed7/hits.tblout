@@ -1,0 +1,14 @@
+#                                                                 --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name          accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#  ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+lstm_temp1_seed42_0001 -          Blue_train_core      -            4.8e-05   16.3   0.8   5.6e-05   16.1   0.8   1.1   1   0   0   1   1   1   1 run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=1
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      runs/closure_20261125/final_analysis/train_core/blue_train_core.hmm
+# Target file:     runs/closure_20261125/lstm_no_pretrain_seed7/generated.fasta
+# Option settings: /home/robin/anaconda3/pkgs/hmmer-3.4-h7d74f8d_5/bin/hmmsearch --tblout runs/closure_20261125/final_analysis/core_profiles/LSTM_no_pretrain_seed7/hits.tblout --domtblout runs/closure_20261125/final_analysis/core_profiles/LSTM_no_pretrain_seed7/domains.domtblout --noali -E 0.001 --cpu 2 runs/closure_20261125/final_analysis/train_core/blue_train_core.hmm runs/closure_20261125/lstm_no_pretrain_seed7/generated.fasta 
+# Current dir:     /home/robin/ML-project/gvpa-sequence-generation
+# Date:            Wed Nov 25 16:04:26 2026
+# [ok]

@@ -1,0 +1,13 @@
+#                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      runs/closure_20261125/final_analysis/train_core/blue_train_core.hmm
+# Target file:     runs/local_cpu_aa_frequency_seed42/generated.fasta
+# Option settings: /home/robin/anaconda3/pkgs/hmmer-3.4-h7d74f8d_5/bin/hmmsearch --tblout runs/closure_20261125/final_analysis/core_profiles/AA-frequency_seedbaseline/hits.tblout --domtblout runs/closure_20261125/final_analysis/core_profiles/AA-frequency_seedbaseline/domains.domtblout --noali -E 0.001 --cpu 2 runs/closure_20261125/final_analysis/train_core/blue_train_core.hmm runs/local_cpu_aa_frequency_seed42/generated.fasta 
+# Current dir:     /home/robin/ML-project/gvpa-sequence-generation
+# Date:            Wed Nov 25 16:04:31 2026
+# [ok]

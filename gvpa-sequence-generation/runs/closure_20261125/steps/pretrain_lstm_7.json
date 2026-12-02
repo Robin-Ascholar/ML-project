@@ -1,0 +1,32 @@
+{
+  "stage": {
+    "name": "pretrain_lstm_7",
+    "command": [
+      "/home/robin/anaconda3/envs/sglang/bin/python",
+      "-u",
+      "experiments/train_lstm.py",
+      "--seed",
+      "7",
+      "--dropout",
+      "0.3",
+      "--weight-decay",
+      "0.0001",
+      "--patience",
+      "8",
+      "--epochs",
+      "40",
+      "--lr",
+      "0.001",
+      "--train",
+      "data/processed/aux_pan_gvpa_v1/pretrain_plus_blue_train.fasta",
+      "--output-dir",
+      "runs/closure_20261125/lstm_pretrain_seed7",
+      "--device",
+      "cuda"
+    ],
+    "artifact": "runs/closure_20261125/lstm_pretrain_seed7/checkpoint.pt",
+    "script_sha256": "88f05f8f49f9808a81c47f5fc2fd23994dc6cbf65389e457ff250bf4d5645be4"
+  },
+  "elapsed_seconds": 4.892151355743408,
+  "artifact_sha256": "db051d2848e72b6920fae9f579aa7418b170fd59aacca9fcae311b146c7812fe"
+}

@@ -1,0 +1,26 @@
+{
+  "stage": {
+    "name": "train_gan_7",
+    "command": [
+      "/home/robin/anaconda3/envs/sglang/bin/python",
+      "-u",
+      "experiments/train_gan.py",
+      "--seed",
+      "7",
+      "--epochs",
+      "150",
+      "--composition-weight",
+      "20",
+      "--hydrophobic-run-weight",
+      "100",
+      "--output-dir",
+      "runs/closure_20261125/gan_seed7",
+      "--device",
+      "cuda"
+    ],
+    "artifact": "runs/closure_20261125/gan_seed7/checkpoint.pt",
+    "script_sha256": "b90bcf7ed59d610fb6ef32618f1660155bd55b54add9ca011a1017503c843043"
+  },
+  "elapsed_seconds": 27.760393142700195,
+  "artifact_sha256": "500cc725998fd12753678d10150f7d41274b3b28be49a6b3b3c4a9f45abd7f70"
+}

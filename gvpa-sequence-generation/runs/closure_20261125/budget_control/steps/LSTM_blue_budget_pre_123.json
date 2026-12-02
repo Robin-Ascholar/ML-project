@@ -1,0 +1,32 @@
+{
+  "stage": {
+    "name": "LSTM_blue_budget_pre_123",
+    "command": [
+      "/home/robin/anaconda3/envs/sglang/bin/python",
+      "-u",
+      "experiments/train_lstm.py",
+      "--seed",
+      "123",
+      "--dropout",
+      "0.3",
+      "--weight-decay",
+      "0.0001",
+      "--patience",
+      "0",
+      "--device",
+      "cuda",
+      "--epochs",
+      "40",
+      "--lr",
+      "0.001",
+      "--train",
+      "runs/closure_20261125/budget_control/blue_train_resampled_441.fasta",
+      "--output-dir",
+      "runs/closure_20261125/budget_control/LSTM_blue_budget_pre_seed123"
+    ],
+    "artifact": "runs/closure_20261125/budget_control/LSTM_blue_budget_pre_seed123/checkpoint.pt",
+    "script_sha256": "88f05f8f49f9808a81c47f5fc2fd23994dc6cbf65389e457ff250bf4d5645be4"
+  },
+  "elapsed_seconds": 4.0934083461761475,
+  "artifact_sha256": "f7dc2a00d11eb44e6fa240a070d6f81349445710fde1a2fbf6d352a9ac9615dc"
+}

@@ -1,0 +1,30 @@
+{
+  "stage": {
+    "name": "generate_VAE_7",
+    "command": [
+      "/home/robin/anaconda3/envs/sglang/bin/python",
+      "-u",
+      "experiments/generate_vae.py",
+      "--checkpoint",
+      "runs/closure_20261125/vae_seed7/checkpoint.pt",
+      "--output",
+      "runs/closure_20261125/vae_seed7/generated.fasta",
+      "--num-seqs",
+      "100",
+      "--seed",
+      "42",
+      "--length-mode",
+      "empirical",
+      "--latent-scale",
+      "0.75",
+      "--temperature",
+      "0.6",
+      "--device",
+      "cuda"
+    ],
+    "artifact": "runs/closure_20261125/vae_seed7/generated.fasta",
+    "script_sha256": "9aa0e59375289757c5e8261ae87dd56c9a6e4c5c2f010ebce314c93059fa8025"
+  },
+  "elapsed_seconds": 2.4832897186279297,
+  "artifact_sha256": "c70f207da388553b0f517694bc228aefb4ad66595c3ff1554cdf0beedcdc2c2c"
+}

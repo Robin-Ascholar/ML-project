@@ -1,0 +1,51 @@
+{
+  "model": "L2 ESM2 t6_8M mean pooling + StandardScaler + balanced logistic C1",
+  "training_count": 63,
+  "n_cluster95_groups": 1,
+  "group_cv_balanced_accuracy": [],
+  "group_cv_feasible": false,
+  "group_cv_note": "Unavailable when fewer than four groups or folds lack both classes; no random-fold substitute",
+  "heldout_used_for_selection": false,
+  "train": {
+    "n": 63,
+    "balanced_accuracy": 1.0,
+    "confusion_matrix": [
+      [
+        48,
+        0
+      ],
+      [
+        0,
+        15
+      ]
+    ]
+  },
+  "valid": {
+    "n": 4,
+    "balanced_accuracy": null,
+    "confusion_matrix": [
+      [
+        0,
+        0
+      ],
+      [
+        3,
+        1
+      ]
+    ]
+  },
+  "test": {
+    "n": 13,
+    "balanced_accuracy": 0.8333333333333333,
+    "confusion_matrix": [
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        10
+      ]
+    ]
+  }
+}

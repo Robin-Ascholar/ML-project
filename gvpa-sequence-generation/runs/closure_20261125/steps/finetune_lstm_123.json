@@ -1,0 +1,34 @@
+{
+  "stage": {
+    "name": "finetune_lstm_123",
+    "command": [
+      "/home/robin/anaconda3/envs/sglang/bin/python",
+      "-u",
+      "experiments/train_lstm.py",
+      "--seed",
+      "123",
+      "--dropout",
+      "0.3",
+      "--weight-decay",
+      "0.0001",
+      "--patience",
+      "8",
+      "--epochs",
+      "30",
+      "--lr",
+      "0.0003",
+      "--train",
+      "data/processed/dataset_v1/train.fasta",
+      "--init-checkpoint",
+      "runs/closure_20261125/lstm_pretrain_seed123/checkpoint.pt",
+      "--output-dir",
+      "runs/closure_20261125/lstm_seed123",
+      "--device",
+      "cuda"
+    ],
+    "artifact": "runs/closure_20261125/lstm_seed123/checkpoint.pt",
+    "script_sha256": "88f05f8f49f9808a81c47f5fc2fd23994dc6cbf65389e457ff250bf4d5645be4"
+  },
+  "elapsed_seconds": 2.856776237487793,
+  "artifact_sha256": "8ebdea25dac34ba73d64f45b3fb4f7cfecc126af070c6a12ab0fbe8c13985ac4"
+}

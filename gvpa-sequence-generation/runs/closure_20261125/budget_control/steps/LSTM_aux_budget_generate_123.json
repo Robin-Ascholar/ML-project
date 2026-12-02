@@ -1,0 +1,26 @@
+{
+  "stage": {
+    "name": "LSTM_aux_budget_generate_123",
+    "command": [
+      "/home/robin/anaconda3/envs/sglang/bin/python",
+      "-u",
+      "experiments/generate_lstm.py",
+      "--checkpoint",
+      "runs/closure_20261125/budget_control/LSTM_aux_budget_seed123/checkpoint.pt",
+      "--output",
+      "runs/closure_20261125/budget_control/LSTM_aux_budget_seed123/generated.fasta",
+      "--temperature",
+      "1.0",
+      "--seed",
+      "42",
+      "--num-seqs",
+      "100",
+      "--device",
+      "cuda"
+    ],
+    "artifact": "runs/closure_20261125/budget_control/LSTM_aux_budget_seed123/generated.fasta",
+    "script_sha256": "200310175691317329e96cabf99e57c6ed51f17c7ec9a95c0e72c8edf84c4353"
+  },
+  "elapsed_seconds": 2.4610908031463623,
+  "artifact_sha256": "c9ade7099ac955393c6b1ef134c30b9f676cc1a334d0d436679285f250f9874e"
+}

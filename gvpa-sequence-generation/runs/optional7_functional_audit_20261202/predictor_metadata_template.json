@@ -1,0 +1,16 @@
+{
+  "predictor_id": "",
+  "model_artifact_sha256": "",
+  "target_definition": "",
+  "negative_label": "",
+  "positive_label": "",
+  "training_data_description": "",
+  "validation_description": "",
+  "validation_metric_name": "",
+  "validation_metric_value": null,
+  "ood_validation_description": "",
+  "training_overlap_with_evaluation": "unknown",
+  "threshold": 0.5,
+  "is_mock": false,
+  "instruction": "Fill with evidence from a genuinely trained functional predictor. Template itself is NOT provenance. Return sequence_id,sequence_sha256,prob_target CSV; do not infer labels from source headers."
+}

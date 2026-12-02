@@ -1,0 +1,13 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      runs/closure_20261125/final_analysis/train_core/blue_train_core.hmm
+# Target file:     runs/local_cpu_aa_frequency_seed42/generated.fasta
+# Option settings: /home/robin/anaconda3/pkgs/hmmer-3.4-h7d74f8d_5/bin/hmmsearch --tblout runs/closure_20261125/final_analysis/core_profiles/AA-frequency_seedbaseline/hits.tblout --domtblout runs/closure_20261125/final_analysis/core_profiles/AA-frequency_seedbaseline/domains.domtblout --noali -E 0.001 --cpu 2 runs/closure_20261125/final_analysis/train_core/blue_train_core.hmm runs/local_cpu_aa_frequency_seed42/generated.fasta 
+# Current dir:     /home/robin/ML-project/gvpa-sequence-generation
+# Date:            Wed Nov 25 16:04:31 2026
+# [ok]

@@ -1,0 +1,16 @@
+# Preserve byte-level checksums of frozen data and recorded experiment artifacts.
+gvpa-sequence-generation/data/processed/dataset_v1/** -text
+gvpa-sequence-generation/data/processed/aux_pan_gvpa_v1/** -text
+gvpa-sequence-generation/runs/** -text
+
+# csv.writer uses standard CRLF records; CR is not unintended trailing space.
+gvpa-sequence-generation/runs/**/*.csv whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Keep raw HMMER output and generated SVG formatting byte-for-byte, including
+# tool-emitted alignment spaces; whitespace lint remains active on source/docs.
+gvpa-sequence-generation/runs/**/*.tblout -whitespace
+gvpa-sequence-generation/runs/**/*.domtblout -whitespace
+gvpa-sequence-generation/runs/**/*.tbl -whitespace
+gvpa-sequence-generation/runs/**/*.svg -whitespace
+gvpa-sequence-generation/runs/**/*.hmm -whitespace
+gvpa-sequence-generation/runs/**/*.log -whitespace

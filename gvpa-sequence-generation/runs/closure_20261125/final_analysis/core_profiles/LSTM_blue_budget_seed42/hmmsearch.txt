@@ -1,0 +1,649 @@
+# hmmsearch :: search profile(s) against a sequence database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query HMM file:                  runs/closure_20261125/final_analysis/train_core/blue_train_core.hmm
+# target sequence database:        runs/closure_20261125/budget_control/LSTM_blue_budget_seed42/generated.fasta
+# per-seq hits tabular output:     runs/closure_20261125/final_analysis/core_profiles/LSTM_blue_budget_seed42/hits.tblout
+# per-dom hits tabular output:     runs/closure_20261125/final_analysis/core_profiles/LSTM_blue_budget_seed42/domains.domtblout
+# show alignments in output:       no
+# sequence reporting threshold:    E-value <= 0.001
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       Blue_train_core  [M=72]
+Scores for complete sequences (score includes all domains):
+   --- full sequence ---   --- best 1 domain ---    -#dom-
+    E-value  score  bias    E-value  score  bias    exp  N  Sequence               Description
+    ------- ------ -----    ------- ------ -----   ---- --  --------               -----------
+    1.3e-49  159.1  15.2    4.8e-26   83.6   2.2    2.0  2  lstm_temp1_seed42_0093  run_id=lstm_temp1_seed42 model=lstm t
+    1.9e-49  158.5   5.8    2.1e-49  158.4   5.8    1.0  1  lstm_temp1_seed42_0087  run_id=lstm_temp1_seed42 model=lstm t
+    2.5e-49  158.2   6.3    2.8e-49  158.0   6.3    1.0  1  lstm_temp1_seed42_0026  run_id=lstm_temp1_seed42 model=lstm t
+      4e-49  157.5   6.9    4.4e-49  157.4   6.9    1.0  1  lstm_temp1_seed42_0014  run_id=lstm_temp1_seed42 model=lstm t
+    4.7e-49  157.3   7.1    5.1e-49  157.2   7.1    1.0  1  lstm_temp1_seed42_0062  run_id=lstm_temp1_seed42 model=lstm t
+    4.9e-49  157.3   7.0    5.3e-49  157.1   7.0    1.0  1  lstm_temp1_seed42_0044  run_id=lstm_temp1_seed42 model=lstm t
+    5.1e-49  157.2   7.4    5.5e-49  157.1   7.4    1.0  1  lstm_temp1_seed42_0043  run_id=lstm_temp1_seed42 model=lstm t
+    5.7e-49  157.0   6.5    6.2e-49  156.9   6.5    1.0  1  lstm_temp1_seed42_0045  run_id=lstm_temp1_seed42 model=lstm t
+    5.8e-49  157.0   6.8    6.3e-49  156.9   6.8    1.0  1  lstm_temp1_seed42_0057  run_id=lstm_temp1_seed42 model=lstm t
+    6.5e-49  156.9   6.2    7.1e-49  156.7   6.2    1.0  1  lstm_temp1_seed42_0015  run_id=lstm_temp1_seed42 model=lstm t
+      8e-49  156.6   7.7    8.7e-49  156.4   7.7    1.0  1  lstm_temp1_seed42_0060  run_id=lstm_temp1_seed42 model=lstm t
+    9.3e-49  156.4   6.1      1e-48  156.2   6.1    1.0  1  lstm_temp1_seed42_0078  run_id=lstm_temp1_seed42 model=lstm t
+    1.2e-48  156.0   5.4    1.3e-48  155.9   5.4    1.0  1  lstm_temp1_seed42_0019  run_id=lstm_temp1_seed42 model=lstm t
+    1.4e-48  155.8   7.1    1.5e-48  155.7   7.1    1.0  1  lstm_temp1_seed42_0009  run_id=lstm_temp1_seed42 model=lstm t
+    1.6e-48  155.6   6.3    1.7e-48  155.5   6.3    1.0  1  lstm_temp1_seed42_0021  run_id=lstm_temp1_seed42 model=lstm t
+    5.9e-48  153.8   6.8    6.4e-48  153.7   6.8    1.0  1  lstm_temp1_seed42_0053  run_id=lstm_temp1_seed42 model=lstm t
+    6.3e-48  153.7   6.1    6.9e-48  153.6   6.1    1.0  1  lstm_temp1_seed42_0064  run_id=lstm_temp1_seed42 model=lstm t
+    8.8e-48  153.2   6.8    9.6e-48  153.1   6.8    1.0  1  lstm_temp1_seed42_0017  run_id=lstm_temp1_seed42 model=lstm t
+    1.2e-47  152.8   6.4    1.3e-47  152.7   6.4    1.0  1  lstm_temp1_seed42_0073  run_id=lstm_temp1_seed42 model=lstm t
+    1.4e-47  152.6   4.8    1.5e-47  152.5   4.8    1.0  1  lstm_temp1_seed42_0069  run_id=lstm_temp1_seed42 model=lstm t
+    2.1e-47  152.0   6.7    2.3e-47  151.9   6.7    1.0  1  lstm_temp1_seed42_0074  run_id=lstm_temp1_seed42 model=lstm t
+    2.1e-47  152.0   6.3    2.1e-47  152.0   6.3    1.5  2  lstm_temp1_seed42_0010  run_id=lstm_temp1_seed42 model=lstm t
+    2.4e-47  151.8   6.8    2.6e-47  151.7   6.8    1.0  1  lstm_temp1_seed42_0040  run_id=lstm_temp1_seed42 model=lstm t
+    2.8e-47  151.6   6.9    3.1e-47  151.5   6.9    1.0  1  lstm_temp1_seed42_0048  run_id=lstm_temp1_seed42 model=lstm t
+      3e-47  151.5   6.4    3.6e-47  151.3   6.4    1.0  1  lstm_temp1_seed42_0083  run_id=lstm_temp1_seed42 model=lstm t
+    3.1e-47  151.5   5.2    3.4e-47  151.4   5.2    1.0  1  lstm_temp1_seed42_0052  run_id=lstm_temp1_seed42 model=lstm t
+    3.7e-47  151.2   5.9      4e-47  151.1   5.9    1.0  1  lstm_temp1_seed42_0082  run_id=lstm_temp1_seed42 model=lstm t
+    4.2e-47  151.1   6.4    4.6e-47  150.9   6.4    1.0  1  lstm_temp1_seed42_0050  run_id=lstm_temp1_seed42 model=lstm t
+    5.4e-47  150.7   5.5      6e-47  150.6   5.5    1.0  1  lstm_temp1_seed42_0007  run_id=lstm_temp1_seed42 model=lstm t
+      6e-47  150.6   5.2    6.5e-47  150.5   5.2    1.0  1  lstm_temp1_seed42_0013  run_id=lstm_temp1_seed42 model=lstm t
+    7.9e-47  150.2   6.6    8.6e-47  150.1   6.6    1.0  1  lstm_temp1_seed42_0041  run_id=lstm_temp1_seed42 model=lstm t
+    1.1e-46  149.7   7.5    1.2e-46  149.6   7.5    1.0  1  lstm_temp1_seed42_0068  run_id=lstm_temp1_seed42 model=lstm t
+    2.1e-46  148.8   4.9    2.2e-46  148.7   4.9    1.0  1  lstm_temp1_seed42_0096  run_id=lstm_temp1_seed42 model=lstm t
+    2.3e-46  148.7   6.9    2.5e-46  148.6   6.9    1.0  1  lstm_temp1_seed42_0000  run_id=lstm_temp1_seed42 model=lstm t
+    6.8e-46  147.2   3.2    7.7e-46  147.0   3.2    1.0  1  lstm_temp1_seed42_0063  run_id=lstm_temp1_seed42 model=lstm t
+    8.1e-46  146.9   5.5    8.7e-46  146.8   5.5    1.0  1  lstm_temp1_seed42_0023  run_id=lstm_temp1_seed42 model=lstm t
+    1.1e-45  146.5   7.0    1.2e-45  146.4   7.0    1.0  1  lstm_temp1_seed42_0046  run_id=lstm_temp1_seed42 model=lstm t
+    1.2e-45  146.4   6.6    1.3e-45  146.3   6.6    1.0  1  lstm_temp1_seed42_0097  run_id=lstm_temp1_seed42 model=lstm t
+    1.8e-45  145.8   6.9      2e-45  145.7   6.9    1.0  1  lstm_temp1_seed42_0005  run_id=lstm_temp1_seed42 model=lstm t
+      2e-45  145.7   6.4    2.2e-45  145.6   6.4    1.0  1  lstm_temp1_seed42_0011  run_id=lstm_temp1_seed42 model=lstm t
+    2.6e-45  145.3   5.9    2.8e-45  145.2   5.9    1.0  1  lstm_temp1_seed42_0080  run_id=lstm_temp1_seed42 model=lstm t
+    3.1e-45  145.1   7.0    3.5e-45  144.9   7.0    1.0  1  lstm_temp1_seed42_0099  run_id=lstm_temp1_seed42 model=lstm t
+    3.5e-45  144.9   6.2    3.9e-45  144.8   6.2    1.0  1  lstm_temp1_seed42_0042  run_id=lstm_temp1_seed42 model=lstm t
+    3.5e-45  144.9   7.6    3.8e-45  144.8   7.6    1.0  1  lstm_temp1_seed42_0003  run_id=lstm_temp1_seed42 model=lstm t
+    4.4e-45  144.6   7.2    4.8e-45  144.5   7.2    1.0  1  lstm_temp1_seed42_0079  run_id=lstm_temp1_seed42 model=lstm t
+      6e-45  144.2   5.6    6.6e-45  144.0   5.6    1.0  1  lstm_temp1_seed42_0004  run_id=lstm_temp1_seed42 model=lstm t
+    7.4e-45  143.9   5.2    8.1e-45  143.7   5.2    1.0  1  lstm_temp1_seed42_0058  run_id=lstm_temp1_seed42 model=lstm t
+    1.1e-44  143.3   6.4    1.2e-44  143.2   6.4    1.0  1  lstm_temp1_seed42_0032  run_id=lstm_temp1_seed42 model=lstm t
+    2.4e-44  142.2   5.5    2.6e-44  142.1   5.5    1.0  1  lstm_temp1_seed42_0066  run_id=lstm_temp1_seed42 model=lstm t
+    2.4e-44  142.2   5.0    2.8e-44  142.0   5.0    1.0  1  lstm_temp1_seed42_0067  run_id=lstm_temp1_seed42 model=lstm t
+    2.7e-44  142.1   6.0      3e-44  141.9   6.0    1.0  1  lstm_temp1_seed42_0055  run_id=lstm_temp1_seed42 model=lstm t
+    4.1e-44  141.5   7.4    4.5e-44  141.4   7.4    1.0  1  lstm_temp1_seed42_0051  run_id=lstm_temp1_seed42 model=lstm t
+    4.9e-44  141.2   5.0    5.2e-44  141.1   5.0    1.0  1  lstm_temp1_seed42_0056  run_id=lstm_temp1_seed42 model=lstm t
+    6.6e-44  140.8   8.4    7.1e-44  140.7   8.4    1.0  1  lstm_temp1_seed42_0054  run_id=lstm_temp1_seed42 model=lstm t
+    7.2e-44  140.7   6.6      8e-44  140.6   6.6    1.0  1  lstm_temp1_seed42_0072  run_id=lstm_temp1_seed42 model=lstm t
+    9.6e-44  140.3  17.2    1.9e-28   91.3   6.9    2.0  2  lstm_temp1_seed42_0077  run_id=lstm_temp1_seed42 model=lstm t
+    1.4e-43  139.8   6.1    1.5e-43  139.6   6.1    1.0  1  lstm_temp1_seed42_0036  run_id=lstm_temp1_seed42 model=lstm t
+    2.2e-43  139.2   4.9    2.4e-43  139.0   4.9    1.0  1  lstm_temp1_seed42_0030  run_id=lstm_temp1_seed42 model=lstm t
+    2.5e-43  138.9   6.1    2.9e-43  138.8   6.1    1.0  1  lstm_temp1_seed42_0059  run_id=lstm_temp1_seed42 model=lstm t
+    3.1e-43  138.7   7.9    3.4e-43  138.5   7.9    1.0  1  lstm_temp1_seed42_0081  run_id=lstm_temp1_seed42 model=lstm t
+    4.2e-43  138.3   6.6    4.8e-43  138.1   6.6    1.0  1  lstm_temp1_seed42_0033  run_id=lstm_temp1_seed42 model=lstm t
+    4.6e-43  138.1  14.1    1.1e-23   76.0   3.7    2.0  2  lstm_temp1_seed42_0076  run_id=lstm_temp1_seed42 model=lstm t
+    5.3e-43  137.9   7.8    5.9e-43  137.8   7.8    1.0  1  lstm_temp1_seed42_0065  run_id=lstm_temp1_seed42 model=lstm t
+    5.4e-43  137.9   7.6    5.9e-43  137.8   7.6    1.0  1  lstm_temp1_seed42_0090  run_id=lstm_temp1_seed42 model=lstm t
+    9.5e-43  137.1   5.6      1e-42  137.0   5.6    1.0  1  lstm_temp1_seed42_0089  run_id=lstm_temp1_seed42 model=lstm t
+    2.5e-42  135.8   7.5    2.8e-42  135.6   7.5    1.0  1  lstm_temp1_seed42_0091  run_id=lstm_temp1_seed42 model=lstm t
+      3e-42  135.5   6.7    3.3e-42  135.4   6.7    1.0  1  lstm_temp1_seed42_0084  run_id=lstm_temp1_seed42 model=lstm t
+    6.1e-42  134.5   4.2    6.7e-42  134.4   4.2    1.0  1  lstm_temp1_seed42_0049  run_id=lstm_temp1_seed42 model=lstm t
+    9.1e-42  134.0   5.6    1.2e-41  133.6   5.6    1.1  1  lstm_temp1_seed42_0016  run_id=lstm_temp1_seed42 model=lstm t
+      1e-41  133.8   5.0    1.1e-41  133.7   5.0    1.0  1  lstm_temp1_seed42_0037  run_id=lstm_temp1_seed42 model=lstm t
+    1.4e-41  133.3   7.4    1.6e-41  133.2   7.4    1.0  1  lstm_temp1_seed42_0085  run_id=lstm_temp1_seed42 model=lstm t
+    1.9e-41  132.9   6.9    2.1e-41  132.8   6.9    1.0  1  lstm_temp1_seed42_0012  run_id=lstm_temp1_seed42 model=lstm t
+    2.9e-41  132.3   5.9    3.3e-41  132.2   5.9    1.0  1  lstm_temp1_seed42_0039  run_id=lstm_temp1_seed42 model=lstm t
+    8.9e-41  130.8   6.1    9.8e-41  130.7   6.1    1.0  1  lstm_temp1_seed42_0008  run_id=lstm_temp1_seed42 model=lstm t
+    1.1e-40  130.5  14.9    5.9e-38  121.8   6.1    3.0  3  lstm_temp1_seed42_0022  run_id=lstm_temp1_seed42 model=lstm t
+    5.6e-40  128.2   7.9      6e-40  128.1   7.9    1.0  1  lstm_temp1_seed42_0098  run_id=lstm_temp1_seed42 model=lstm t
+    2.1e-39  126.4   5.7    2.3e-39  126.3   5.7    1.0  1  lstm_temp1_seed42_0092  run_id=lstm_temp1_seed42 model=lstm t
+    4.8e-39  125.2  15.5    9.4e-22   69.8   6.6    2.0  2  lstm_temp1_seed42_0025  run_id=lstm_temp1_seed42 model=lstm t
+      1e-37  121.0   5.9    1.1e-37  120.8   5.9    1.0  1  lstm_temp1_seed42_0001  run_id=lstm_temp1_seed42 model=lstm t
+    1.4e-37  120.6   6.6    1.5e-37  120.4   6.6    1.0  1  lstm_temp1_seed42_0002  run_id=lstm_temp1_seed42 model=lstm t
+    6.8e-36  115.1   9.9    3.8e-35  112.8   9.9    1.8  1  lstm_temp1_seed42_0027  run_id=lstm_temp1_seed42 model=lstm t
+    3.7e-35  112.8  13.6    1.8e-34  110.6  10.9    2.0  2  lstm_temp1_seed42_0075  run_id=lstm_temp1_seed42 model=lstm t
+      5e-35  112.4   5.4    5.5e-35  112.2   5.4    1.0  1  lstm_temp1_seed42_0070  run_id=lstm_temp1_seed42 model=lstm t
+    5.7e-35  112.2   6.5    6.5e-35  112.0   6.5    1.1  1  lstm_temp1_seed42_0047  run_id=lstm_temp1_seed42 model=lstm t
+    1.5e-34  110.9   5.0      2e-34  110.4   5.0    1.2  1  lstm_temp1_seed42_0006  run_id=lstm_temp1_seed42 model=lstm t
+    1.7e-34  110.7   6.0    1.9e-34  110.5   6.0    1.0  1  lstm_temp1_seed42_0035  run_id=lstm_temp1_seed42 model=lstm t
+    1.3e-33  107.8   4.4    1.4e-33  107.8   4.4    1.0  1  lstm_temp1_seed42_0095  run_id=lstm_temp1_seed42 model=lstm t
+    4.4e-33  106.2   6.8    4.8e-33  106.0   6.8    1.0  1  lstm_temp1_seed42_0038  run_id=lstm_temp1_seed42 model=lstm t
+    3.1e-32  103.4   5.8    3.3e-32  103.4   5.8    1.0  1  lstm_temp1_seed42_0024  run_id=lstm_temp1_seed42 model=lstm t
+    6.8e-32  102.3   6.2    7.5e-32  102.2   6.2    1.0  1  lstm_temp1_seed42_0029  run_id=lstm_temp1_seed42 model=lstm t
+    2.2e-31  100.7  11.2    5.8e-31   99.4  11.2    1.8  1  lstm_temp1_seed42_0086  run_id=lstm_temp1_seed42 model=lstm t
+    2.9e-29   93.9   6.5    5.3e-29   93.1   6.5    1.4  1  lstm_temp1_seed42_0031  run_id=lstm_temp1_seed42 model=lstm t
+    1.9e-28   91.3  13.3    5.4e-26   83.4  13.3    2.3  1  lstm_temp1_seed42_0071  run_id=lstm_temp1_seed42 model=lstm t
+    7.5e-27   86.2   6.2    9.8e-27   85.8   6.2    1.2  1  lstm_temp1_seed42_0061  run_id=lstm_temp1_seed42 model=lstm t
+    3.9e-26   83.9  10.8    6.4e-26   83.2  10.8    1.3  1  lstm_temp1_seed42_0018  run_id=lstm_temp1_seed42 model=lstm t
+    3.8e-25   80.7   7.1    3.8e-25   80.7   7.1    2.1  2  lstm_temp1_seed42_0094  run_id=lstm_temp1_seed42 model=lstm t
+    9.9e-17   53.8   8.4    5.2e-16   51.4   1.8    2.7  2  lstm_temp1_seed42_0034  run_id=lstm_temp1_seed42 model=lstm t
+    1.3e-13   43.8   3.8    1.1e-08   28.0   0.7    2.1  2  lstm_temp1_seed42_0088  run_id=lstm_temp1_seed42 model=lstm t
+    1.6e-12   40.2   1.7    2.7e-12   39.5   1.7    1.3  1  lstm_temp1_seed42_0020  run_id=lstm_temp1_seed42 model=lstm t
+    2.3e-12   39.8   5.3    2.3e-09   30.2   0.6    2.2  2  lstm_temp1_seed42_0028  run_id=lstm_temp1_seed42 model=lstm t
+
+
+Domain annotation for each sequence:
+>> lstm_temp1_seed42_0093  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=93
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   83.4   6.6   5.3e-26   5.3e-26       1      51 [.       1      53 [.       1      53 [. 0.95
+   2 !   83.6   2.2   4.8e-26   4.8e-26      28      68 ..      51      91 .]      51      91 .] 0.99
+
+>> lstm_temp1_seed42_0087  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=87
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  158.4   5.8   2.1e-49   2.1e-49       1      71 [.       1      71 [.       1      72 [] 0.99
+
+>> lstm_temp1_seed42_0026  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=26
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  158.0   6.3   2.8e-49   2.8e-49       1      71 [.       1      71 []       1      71 [] 0.99
+
+>> lstm_temp1_seed42_0014  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=14
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  157.4   6.9   4.4e-49   4.4e-49       1      71 [.       1      71 [.       1      72 [. 0.99
+
+>> lstm_temp1_seed42_0062  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=62
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  157.2   7.1   5.1e-49   5.1e-49       1      71 [.       1      71 [.       1      72 [. 0.99
+
+>> lstm_temp1_seed42_0044  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=44
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  157.1   7.0   5.3e-49   5.3e-49       1      71 [.       1      71 [.       1      72 [] 0.99
+
+>> lstm_temp1_seed42_0043  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=43
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  157.1   7.4   5.5e-49   5.5e-49       1      71 [.       1      71 [.       1      72 [] 0.99
+
+>> lstm_temp1_seed42_0045  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=45
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  156.9   6.5   6.2e-49   6.2e-49       1      71 [.       1      71 [.       1      72 [] 0.99
+
+>> lstm_temp1_seed42_0057  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=57
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  156.9   6.8   6.3e-49   6.3e-49       1      71 [.       1      71 [.       1      72 [] 0.99
+
+>> lstm_temp1_seed42_0015  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=15
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  156.7   6.2   7.1e-49   7.1e-49       1      71 [.       1      71 [.       1      72 [. 0.99
+
+>> lstm_temp1_seed42_0060  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=60
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  156.4   7.7   8.7e-49   8.7e-49       1      71 [.       1      71 [.       1      72 [] 0.99
+
+>> lstm_temp1_seed42_0078  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=78
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  156.2   6.1     1e-48     1e-48       1      71 [.       1      71 []       1      71 [] 0.99
+
+>> lstm_temp1_seed42_0019  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=19
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  155.9   5.4   1.3e-48   1.3e-48       1      71 [.       1      71 [.       1      72 [] 0.99
+
+>> lstm_temp1_seed42_0009  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=9
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  155.7   7.1   1.5e-48   1.5e-48       1      71 [.       1      71 [.       1      72 [] 0.99
+
+>> lstm_temp1_seed42_0021  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=21
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  155.5   6.3   1.7e-48   1.7e-48       1      71 [.       1      71 []       1      71 [] 0.99
+
+>> lstm_temp1_seed42_0053  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=53
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  153.7   6.8   6.4e-48   6.4e-48       2      71 ..       1      70 [.       1      71 [] 0.99
+
+>> lstm_temp1_seed42_0064  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=64
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  153.6   6.1   6.9e-48   6.9e-48       1      71 [.       1      71 [.       1      72 [] 0.99
+
+>> lstm_temp1_seed42_0017  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=17
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  153.1   6.8   9.6e-48   9.6e-48       1      71 [.       1      71 [.       1      72 [] 0.99
+
+>> lstm_temp1_seed42_0073  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=73
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  152.7   6.4   1.3e-47   1.3e-47       1      71 [.       1      72 []       1      72 [] 0.97
+
+>> lstm_temp1_seed42_0069  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=69
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  152.5   4.8   1.5e-47   1.5e-47       1      71 [.       1      72 []       1      72 [] 0.99
+
+>> lstm_temp1_seed42_0074  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=74
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  151.9   6.7   2.3e-47   2.3e-47       1      71 [.       1      72 [.       1      73 [. 0.97
+
+>> lstm_temp1_seed42_0010  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=10
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?    0.8   0.1       3.4       3.4       5      15 ..       3      13 ..       1      14 [. 0.82
+   2 !  152.0   6.3   2.1e-47   2.1e-47       2      71 ..      12      81 ..      11      82 .] 0.98
+
+>> lstm_temp1_seed42_0040  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=40
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  151.7   6.8   2.6e-47   2.6e-47       1      71 [.       1      72 [.       1      73 [] 0.95
+
+>> lstm_temp1_seed42_0048  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=48
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  151.5   6.9   3.1e-47   3.1e-47       1      71 [.       1      72 [.       1      73 [. 0.98
+
+>> lstm_temp1_seed42_0083  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=83
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  151.3   6.4   3.6e-47   3.6e-47       1      69 [.       1      70 [.       1      72 [. 0.96
+
+>> lstm_temp1_seed42_0052  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=52
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  151.4   5.2   3.4e-47   3.4e-47       1      71 [.       1      71 []       1      71 [] 0.99
+
+>> lstm_temp1_seed42_0082  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=82
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  151.1   5.9     4e-47     4e-47       1      71 [.       1      72 []       1      72 [] 0.98
+
+>> lstm_temp1_seed42_0050  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=50
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  150.9   6.4   4.6e-47   4.6e-47       1      71 [.       1      71 []       1      71 [] 0.99
+
+>> lstm_temp1_seed42_0007  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=7
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  150.6   5.5     6e-47     6e-47       1      71 [.       1      72 []       1      72 [] 0.98
+
+>> lstm_temp1_seed42_0013  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=13
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  150.5   5.2   6.5e-47   6.5e-47       2      71 ..       2      71 .]       1      71 [] 0.99
+
+>> lstm_temp1_seed42_0041  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=41
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  150.1   6.6   8.6e-47   8.6e-47       1      71 [.       1      72 [.       1      73 [] 0.97
+
+>> lstm_temp1_seed42_0068  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=68
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  149.6   7.5   1.2e-46   1.2e-46       1      71 [.       1      72 [.       1      73 [] 0.96
+
+>> lstm_temp1_seed42_0096  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=96
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  148.7   4.9   2.2e-46   2.2e-46       1      71 [.       1      71 [.       1      72 [] 0.99
+
+>> lstm_temp1_seed42_0000  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=0
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  148.6   6.9   2.5e-46   2.5e-46       1      71 [.       1      72 [.       1      73 [] 0.97
+
+>> lstm_temp1_seed42_0063  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=63
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  147.0   3.2   7.7e-46   7.7e-46       1      68 [.       1      69 [.       1      74 [. 0.95
+
+>> lstm_temp1_seed42_0023  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=23
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  146.8   5.5   8.7e-46   8.7e-46       1      70 [.       1      72 [.       1      74 [] 0.94
+
+>> lstm_temp1_seed42_0046  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=46
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  146.4   7.0   1.2e-45   1.2e-45       1      71 [.       1      73 [.       1      74 [] 0.96
+
+>> lstm_temp1_seed42_0097  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=97
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  146.3   6.6   1.3e-45   1.3e-45       1      71 [.       1      70 [.       1      71 [. 0.99
+
+>> lstm_temp1_seed42_0005  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=5
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  145.7   6.9     2e-45     2e-45       1      71 [.       1      73 [.       1      74 [] 0.97
+
+>> lstm_temp1_seed42_0011  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=11
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  145.6   6.4   2.2e-45   2.2e-45       1      71 [.       1      72 []       1      72 [] 0.98
+
+>> lstm_temp1_seed42_0080  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=80
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  145.2   5.9   2.8e-45   2.8e-45       1      71 [.       1      73 [.       1      74 [] 0.97
+
+>> lstm_temp1_seed42_0099  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=99
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  144.9   7.0   3.5e-45   3.5e-45       1      71 [.       1      72 [.       1      73 [. 0.97
+
+>> lstm_temp1_seed42_0042  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=42
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  144.8   6.2   3.9e-45   3.9e-45       1      71 [.       1      74 [.       1      75 [] 0.94
+
+>> lstm_temp1_seed42_0003  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=3
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  144.8   7.6   3.8e-45   3.8e-45       1      70 [.       1      71 [.       1      72 [] 0.96
+
+>> lstm_temp1_seed42_0079  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=79
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  144.5   7.2   4.8e-45   4.8e-45       1      71 [.       1      72 [.       1      73 [] 0.98
+
+>> lstm_temp1_seed42_0004  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=4
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  144.0   5.6   6.6e-45   6.6e-45       1      71 [.       1      72 [.       1      73 [] 0.95
+
+>> lstm_temp1_seed42_0058  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=58
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  143.7   5.2   8.1e-45   8.1e-45       1      71 [.       1      72 [.       1      73 [] 0.98
+
+>> lstm_temp1_seed42_0032  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=32
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  143.2   6.4   1.2e-44   1.2e-44       1      71 [.       1      73 [.       1      74 [] 0.94
+
+>> lstm_temp1_seed42_0066  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=66
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  142.1   5.5   2.6e-44   2.6e-44       1      71 [.       1      74 [.       1      75 [] 0.95
+
+>> lstm_temp1_seed42_0067  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=67
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  142.0   5.0   2.8e-44   2.8e-44       1      71 [.       1      71 [.       1      72 [. 0.94
+
+>> lstm_temp1_seed42_0055  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=55
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  141.9   6.0     3e-44     3e-44       1      71 [.       1      71 [.       1      72 [. 0.97
+
+>> lstm_temp1_seed42_0051  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=51
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  141.4   7.4   4.5e-44   4.5e-44       1      71 [.       1      73 []       1      73 [] 0.98
+
+>> lstm_temp1_seed42_0056  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=56
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  141.1   5.0   5.2e-44   5.2e-44       1      68 [.       1      67 [.       1      71 [] 0.96
+
+>> lstm_temp1_seed42_0054  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=54
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  140.7   8.4   7.1e-44   7.1e-44       1      68 [.       1      68 [.       1      71 [] 0.96
+
+>> lstm_temp1_seed42_0072  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=72
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  140.6   6.6     8e-44     8e-44       1      70 [.       2      74 ..       2      75 .] 0.94
+
+>> lstm_temp1_seed42_0077  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=77
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   91.3   6.9   1.9e-28   1.9e-28       1      50 [.       1      51 [.       1      54 [. 0.97
+   2 !   54.7   3.4   5.2e-17   5.2e-17      30      65 ..      54      91 .]      51      91 .] 0.92
+
+>> lstm_temp1_seed42_0036  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=36
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  139.6   6.1   1.5e-43   1.5e-43       1      70 [.       1      72 [.       1      74 [. 0.95
+
+>> lstm_temp1_seed42_0030  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=30
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  139.0   4.9   2.4e-43   2.4e-43       1      71 [.       1      73 []       1      73 [] 0.98
+
+>> lstm_temp1_seed42_0059  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=59
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  138.8   6.1   2.9e-43   2.9e-43       1      71 [.       1      74 [.       1      75 [] 0.95
+
+>> lstm_temp1_seed42_0081  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=81
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  138.5   7.9   3.4e-43   3.4e-43       1      69 [.       1      70 []       1      70 [] 0.98
+
+>> lstm_temp1_seed42_0033  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=33
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  138.1   6.6   4.8e-43   4.8e-43       1      68 [.       1      67 [.       1      70 [. 0.98
+
+>> lstm_temp1_seed42_0076  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=76
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   76.0   3.7   1.1e-23   1.1e-23       1      46 [.       1      47 [.       1      47 [. 0.95
+   2 !   71.3   4.8   3.4e-22   3.4e-22      25      71 ..      42      88 ..      40      89 .] 0.94
+
+>> lstm_temp1_seed42_0065  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=65
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  137.8   7.8   5.9e-43   5.9e-43       1      71 [.       1      74 [.       1      75 [. 0.93
+
+>> lstm_temp1_seed42_0090  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=90
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  137.8   7.6   5.9e-43   5.9e-43       1      71 [.       1      73 [.       1      74 [] 0.97
+
+>> lstm_temp1_seed42_0089  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=89
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  137.0   5.6     1e-42     1e-42       1      71 [.       1      71 [.       1      72 [. 0.95
+
+>> lstm_temp1_seed42_0091  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=91
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  135.6   7.5   2.8e-42   2.8e-42       1      71 [.       1      72 [.       1      73 [] 0.93
+
+>> lstm_temp1_seed42_0084  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=84
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  135.4   6.7   3.3e-42   3.3e-42       1      71 [.       1      73 [.       1      74 [] 0.94
+
+>> lstm_temp1_seed42_0049  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=49
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  134.4   4.2   6.7e-42   6.7e-42       1      71 [.       1      69 [.       1      70 [] 0.97
+
+>> lstm_temp1_seed42_0016  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=16
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  133.6   5.6   1.2e-41   1.2e-41       2      71 ..       4      78 ..       3      79 .. 0.97
+
+>> lstm_temp1_seed42_0037  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=37
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  133.7   5.0   1.1e-41   1.1e-41       1      71 [.       1      71 []       1      71 [] 0.98
+
+>> lstm_temp1_seed42_0085  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=85
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  133.2   7.4   1.6e-41   1.6e-41       1      71 [.       1      73 [.       1      74 [] 0.93
+
+>> lstm_temp1_seed42_0012  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=12
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  132.8   6.9   2.1e-41   2.1e-41       1      68 [.       1      69 []       1      69 [] 0.99
+
+>> lstm_temp1_seed42_0039  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=39
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  132.2   5.9   3.3e-41   3.3e-41       1      71 [.       1      74 [.       1      75 [. 0.93
+
+>> lstm_temp1_seed42_0008  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=8
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  130.7   6.1   9.8e-41   9.8e-41       1      71 [.       1      71 []       1      71 [] 0.91
+
+>> lstm_temp1_seed42_0022  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=22
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !    9.4   0.2    0.0069    0.0069       1      14 [.       1      14 [.       1      16 [. 0.95
+   2 ?    5.5   0.1      0.11      0.11      47      58 ..      17      27 ..      15      31 .. 0.86
+   3 !  121.8   6.1   5.9e-38   5.9e-38       6      68 ..      31      91 .]      27      91 .] 0.94
+
+>> lstm_temp1_seed42_0098  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=98
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  128.1   7.9     6e-40     6e-40       1      71 [.       1      70 [.       1      71 [] 0.98
+
+>> lstm_temp1_seed42_0092  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=92
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  126.3   5.7   2.3e-39   2.3e-39       1      71 [.       1      72 []       1      72 [] 0.99
+
+>> lstm_temp1_seed42_0025  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=25
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   69.8   6.6   9.4e-22   9.4e-22       1      52 [.       2      58 ..       2      60 .. 0.88
+   2 !   65.5   2.0   2.1e-20   2.1e-20       2      38 ..      56      91 .]      56      91 .] 0.95
+
+>> lstm_temp1_seed42_0001  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=1
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  120.8   5.9   1.1e-37   1.1e-37       1      71 [.       1      71 [.       1      72 [] 0.97
+
+>> lstm_temp1_seed42_0002  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=2
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  120.4   6.6   1.5e-37   1.5e-37       1      71 [.       1      69 [.       1      70 [. 0.98
+
+>> lstm_temp1_seed42_0027  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=27
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  112.8   9.9   3.8e-35   3.8e-35       1      71 [.       1      76 []       1      76 [] 0.92
+
+>> lstm_temp1_seed42_0075  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=75
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  110.6  10.9   1.8e-34   1.8e-34       1      60 [.       1      62 [.       1      77 [. 0.88
+   2 ?    5.9   0.7     0.089     0.089      40      71 ..      59      88 .]      57      88 .] 0.69
+
+>> lstm_temp1_seed42_0070  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=70
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  112.2   5.4   5.5e-35   5.5e-35       1      71 [.       1      70 [.       1      71 [] 0.97
+
+>> lstm_temp1_seed42_0047  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=47
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  112.0   6.5   6.5e-35   6.5e-35       1      68 [.       1      66 [.       1      70 [. 0.94
+
+>> lstm_temp1_seed42_0006  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=6
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  110.4   5.0     2e-34     2e-34       1      71 [.       1      77 []       1      77 [] 0.91
+
+>> lstm_temp1_seed42_0035  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=35
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  110.5   6.0   1.9e-34   1.9e-34       1      71 [.       1      73 [.       1      74 [. 0.94
+
+>> lstm_temp1_seed42_0095  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=95
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  107.8   4.4   1.4e-33   1.4e-33       1      61 [.       1      61 [.       1      68 [] 0.83
+
+>> lstm_temp1_seed42_0038  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=38
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  106.0   6.8   4.8e-33   4.8e-33       1      71 [.       1      70 [.       1      71 [] 0.93
+
+>> lstm_temp1_seed42_0024  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=24
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  103.4   5.8   3.3e-32   3.3e-32      13      71 ..       3      60 ..       1      61 [] 0.96
+
+>> lstm_temp1_seed42_0029  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=29
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  102.2   6.2   7.5e-32   7.5e-32       1      71 [.       1      72 [.       1      73 [] 0.96
+
+>> lstm_temp1_seed42_0086  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=86
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   99.4  11.2   5.8e-31   5.8e-31       1      71 [.       1      75 []       1      75 [] 0.81
+
+>> lstm_temp1_seed42_0031  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=31
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   93.1   6.5   5.3e-29   5.3e-29       1      71 [.       1      63 [.       1      64 [] 0.93
+
+>> lstm_temp1_seed42_0071  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=71
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   83.4  13.3   5.4e-26   5.4e-26       1      70 [.       1      85 [.       1      87 [. 0.73
+
+>> lstm_temp1_seed42_0061  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=61
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   85.8   6.2   9.8e-27   9.8e-27       1      71 [.       1      74 [.       1      75 [] 0.87
+
+>> lstm_temp1_seed42_0018  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=18
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   83.2  10.8   6.4e-26   6.4e-26       1      71 [.       1      77 [.       1      78 [] 0.91
+
+>> lstm_temp1_seed42_0094  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=94
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?    1.6   0.2       1.8       1.8       1      13 [.       1      13 [.       1      15 [. 0.80
+   2 !   80.7   7.1   3.8e-25   3.8e-25       3      68 ..      14      79 ..      11      81 .] 0.81
+
+>> lstm_temp1_seed42_0034  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=34
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?    5.2   0.6      0.14      0.14      45      70 ..       9      34 ..       2      36 .. 0.55
+   2 !   51.4   1.8   5.2e-16   5.2e-16       2      35 ..      58      91 .]      57      91 .] 0.90
+
+>> lstm_temp1_seed42_0088  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=88
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   28.0   0.7   1.1e-08   1.1e-08       1      32 [.       1      38 [.       1      41 [. 0.76
+   2 !   17.8   0.2   1.7e-05   1.7e-05      55      71 ..      41      57 ..      39      58 .. 0.92
+
+>> lstm_temp1_seed42_0020  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=20
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   39.5   1.7   2.7e-12   2.7e-12      32      71 ..       7      51 ..       2      52 .. 0.80
+
+>> lstm_temp1_seed42_0028  run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=28
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   30.2   0.6   2.3e-09   2.3e-09       8      25 ..       6      23 ..       1      34 [. 0.82
+   2 !   12.4   0.4    0.0008    0.0008      58      71 ..      35      48 ..      31      49 .. 0.92
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (72 nodes)
+Target sequences:                        100  (7390 residues searched)
+Passed MSV filter:                       100  (1); expected 2.0 (0.02)
+Passed bias filter:                      100  (1); expected 2.0 (0.02)
+Passed Vit filter:                       100  (1); expected 0.1 (0.001)
+Passed Fwd filter:                       100  (1); expected 0.0 (1e-05)
+Initial search space (Z):                100  [actual number of targets]
+Domain search space  (domZ):             100  [number of targets reported over threshold]
+# CPU time: 0.00u 0.00s 00:00:00.00 Elapsed: 00:00:00.01
+# Mc/sec: 29.19
+//
+[ok]

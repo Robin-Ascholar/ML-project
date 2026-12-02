@@ -1,0 +1,14 @@
+#                                                                              --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name          accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#  ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+lstm_temp1_seed42_0067 -             91 Blue_train_core      -             72   6.3e-07   22.4   5.2   1   1   8.7e-09   8.7e-07   21.9   5.2     5    54    16    68     7    79 0.75 run_id=lstm_temp1_seed42 model=lstm temperature=1.0 seed=42 index=67
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      runs/closure_20261125/final_analysis/train_core/blue_train_core.hmm
+# Target file:     runs/closure_20261125/lstm_no_pretrain_seed123/generated.fasta
+# Option settings: /home/robin/anaconda3/pkgs/hmmer-3.4-h7d74f8d_5/bin/hmmsearch --tblout runs/closure_20261125/final_analysis/core_profiles/LSTM_no_pretrain_seed123/hits.tblout --domtblout runs/closure_20261125/final_analysis/core_profiles/LSTM_no_pretrain_seed123/domains.domtblout --noali -E 0.001 --cpu 2 runs/closure_20261125/final_analysis/train_core/blue_train_core.hmm runs/closure_20261125/lstm_no_pretrain_seed123/generated.fasta 
+# Current dir:     /home/robin/ML-project/gvpa-sequence-generation
+# Date:            Wed Nov 25 16:04:29 2026
+# [ok]

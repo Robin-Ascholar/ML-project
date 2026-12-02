@@ -1,0 +1,47 @@
+{
+  "protocol": "runs/closure_20261125/budget_control/protocol.json",
+  "runs": [
+    {
+      "model": "LSTM_aux_budget",
+      "training_seed": 42,
+      "sampling_seed": 42,
+      "generated": "runs/closure_20261125/budget_control/LSTM_aux_budget_seed42/generated.fasta",
+      "checkpoint": "runs/closure_20261125/budget_control/LSTM_aux_budget_seed42/checkpoint.pt"
+    },
+    {
+      "model": "LSTM_blue_budget",
+      "training_seed": 42,
+      "sampling_seed": 42,
+      "generated": "runs/closure_20261125/budget_control/LSTM_blue_budget_seed42/generated.fasta",
+      "checkpoint": "runs/closure_20261125/budget_control/LSTM_blue_budget_seed42/checkpoint.pt"
+    },
+    {
+      "model": "LSTM_aux_budget",
+      "training_seed": 7,
+      "sampling_seed": 42,
+      "generated": "runs/closure_20261125/budget_control/LSTM_aux_budget_seed7/generated.fasta",
+      "checkpoint": "runs/closure_20261125/budget_control/LSTM_aux_budget_seed7/checkpoint.pt"
+    },
+    {
+      "model": "LSTM_blue_budget",
+      "training_seed": 7,
+      "sampling_seed": 42,
+      "generated": "runs/closure_20261125/budget_control/LSTM_blue_budget_seed7/generated.fasta",
+      "checkpoint": "runs/closure_20261125/budget_control/LSTM_blue_budget_seed7/checkpoint.pt"
+    },
+    {
+      "model": "LSTM_aux_budget",
+      "training_seed": 123,
+      "sampling_seed": 42,
+      "generated": "runs/closure_20261125/budget_control/LSTM_aux_budget_seed123/generated.fasta",
+      "checkpoint": "runs/closure_20261125/budget_control/LSTM_aux_budget_seed123/checkpoint.pt"
+    },
+    {
+      "model": "LSTM_blue_budget",
+      "training_seed": 123,
+      "sampling_seed": 42,
+      "generated": "runs/closure_20261125/budget_control/LSTM_blue_budget_seed123/generated.fasta",
+      "checkpoint": "runs/closure_20261125/budget_control/LSTM_blue_budget_seed123/checkpoint.pt"
+    }
+  ]
+}

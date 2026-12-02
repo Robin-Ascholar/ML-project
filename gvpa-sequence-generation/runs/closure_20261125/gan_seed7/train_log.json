@@ -1,0 +1,1352 @@
+[
+  {
+    "epoch": 1,
+    "temperature": 1.0,
+    "critic_loss": 3.7741763591766357,
+    "generator_loss": 1.5743714332580567,
+    "gradient_penalty": 0.44279265254735944,
+    "composition_loss": 0.06939723938703538,
+    "hydrophobic_run_loss": 0.0004490601480938494
+  },
+  {
+    "epoch": 2,
+    "temperature": 0.9966442953020134,
+    "critic_loss": -3.242744874954224,
+    "generator_loss": 2.3374025583267213,
+    "gradient_penalty": 0.013222692161798477,
+    "composition_loss": 0.0696406364440918,
+    "hydrophobic_run_loss": 0.000425949739292264
+  },
+  {
+    "epoch": 3,
+    "temperature": 0.9932885906040269,
+    "critic_loss": -6.564107036590576,
+    "generator_loss": 3.3593835830688477,
+    "gradient_penalty": 0.05363516733050346,
+    "composition_loss": 0.06929044127464294,
+    "hydrophobic_run_loss": 0.000473418046021834
+  },
+  {
+    "epoch": 4,
+    "temperature": 0.9899328859060402,
+    "critic_loss": -8.326359748840332,
+    "generator_loss": 4.074894523620605,
+    "gradient_penalty": 0.11635758429765701,
+    "composition_loss": 0.0687546968460083,
+    "hydrophobic_run_loss": 0.0004903403925709427
+  },
+  {
+    "epoch": 5,
+    "temperature": 0.9865771812080537,
+    "critic_loss": -8.912537765502929,
+    "generator_loss": 4.35091199874878,
+    "gradient_penalty": 0.14044319838285446,
+    "composition_loss": 0.06871693879365921,
+    "hydrophobic_run_loss": 0.00048640849418006836
+  },
+  {
+    "epoch": 6,
+    "temperature": 0.9832214765100671,
+    "critic_loss": -9.067160606384277,
+    "generator_loss": 4.3009215831756595,
+    "gradient_penalty": 0.15482811629772186,
+    "composition_loss": 0.06807399243116379,
+    "hydrophobic_run_loss": 0.0005157270934432745
+  },
+  {
+    "epoch": 7,
+    "temperature": 0.9798657718120806,
+    "critic_loss": -9.024327850341797,
+    "generator_loss": 4.2626505374908445,
+    "gradient_penalty": 0.15389160215854644,
+    "composition_loss": 0.0675029218196869,
+    "hydrophobic_run_loss": 0.0004890410753432661
+  },
+  {
+    "epoch": 8,
+    "temperature": 0.9765100671140939,
+    "critic_loss": -9.012615585327149,
+    "generator_loss": 4.065936613082886,
+    "gradient_penalty": 0.14583201259374617,
+    "composition_loss": 0.06717505007982254,
+    "hydrophobic_run_loss": 0.0004750717955175787
+  },
+  {
+    "epoch": 9,
+    "temperature": 0.9731543624161074,
+    "critic_loss": -9.067694091796875,
+    "generator_loss": 4.03896746635437,
+    "gradient_penalty": 0.1403713196516037,
+    "composition_loss": 0.06687159538269043,
+    "hydrophobic_run_loss": 0.0004976486903615296
+  },
+  {
+    "epoch": 10,
+    "temperature": 0.9697986577181208,
+    "critic_loss": -9.00246810913086,
+    "generator_loss": 3.9479331493377687,
+    "gradient_penalty": 0.1392827570438385,
+    "composition_loss": 0.06550503224134445,
+    "hydrophobic_run_loss": 0.0004962688486557454
+  },
+  {
+    "epoch": 11,
+    "temperature": 0.9664429530201343,
+    "critic_loss": -9.064099502563476,
+    "generator_loss": 4.005354022979736,
+    "gradient_penalty": 0.16146075427532197,
+    "composition_loss": 0.06610520109534264,
+    "hydrophobic_run_loss": 0.000657287472859025
+  },
+  {
+    "epoch": 12,
+    "temperature": 0.9630872483221476,
+    "critic_loss": -9.047493934631348,
+    "generator_loss": 3.9472959518432615,
+    "gradient_penalty": 0.14675776958465575,
+    "composition_loss": 0.06614137887954712,
+    "hydrophobic_run_loss": 0.0005684851668775082
+  },
+  {
+    "epoch": 13,
+    "temperature": 0.9597315436241611,
+    "critic_loss": -9.044564056396485,
+    "generator_loss": 3.9947497844696045,
+    "gradient_penalty": 0.1492653399705887,
+    "composition_loss": 0.0654724046587944,
+    "hydrophobic_run_loss": 0.0006005457020364702
+  },
+  {
+    "epoch": 14,
+    "temperature": 0.9563758389261745,
+    "critic_loss": -9.04652671813965,
+    "generator_loss": 3.8944201946258543,
+    "gradient_penalty": 0.15340308248996734,
+    "composition_loss": 0.06564967259764672,
+    "hydrophobic_run_loss": 0.0005665111937560141
+  },
+  {
+    "epoch": 15,
+    "temperature": 0.9530201342281879,
+    "critic_loss": -9.035213088989257,
+    "generator_loss": 3.7941215515136717,
+    "gradient_penalty": 0.15392084419727325,
+    "composition_loss": 0.06550684422254563,
+    "hydrophobic_run_loss": 0.0006500146235339343
+  },
+  {
+    "epoch": 16,
+    "temperature": 0.9496644295302014,
+    "critic_loss": -9.006232833862304,
+    "generator_loss": 3.775570774078369,
+    "gradient_penalty": 0.1500244289636612,
+    "composition_loss": 0.06467873007059097,
+    "hydrophobic_run_loss": 0.0006652069627307355
+  },
+  {
+    "epoch": 17,
+    "temperature": 0.9463087248322147,
+    "critic_loss": -9.046375465393066,
+    "generator_loss": 3.9522987842559814,
+    "gradient_penalty": 0.15223094820976257,
+    "composition_loss": 0.06543292179703712,
+    "hydrophobic_run_loss": 0.00042023449204862116
+  },
+  {
+    "epoch": 18,
+    "temperature": 0.9429530201342282,
+    "critic_loss": -9.097232246398926,
+    "generator_loss": 3.9961545944213865,
+    "gradient_penalty": 0.14030919671058656,
+    "composition_loss": 0.06537624150514602,
+    "hydrophobic_run_loss": 0.0005339885945431888
+  },
+  {
+    "epoch": 19,
+    "temperature": 0.9395973154362416,
+    "critic_loss": -9.047718811035157,
+    "generator_loss": 3.9306169986724853,
+    "gradient_penalty": 0.15231075286865234,
+    "composition_loss": 0.06528202667832375,
+    "hydrophobic_run_loss": 0.0005067975085694343
+  },
+  {
+    "epoch": 20,
+    "temperature": 0.9362416107382551,
+    "critic_loss": -8.972066116333007,
+    "generator_loss": 3.658462476730347,
+    "gradient_penalty": 0.14475446343421935,
+    "composition_loss": 0.06395810097455978,
+    "hydrophobic_run_loss": 0.0006605465314351022
+  },
+  {
+    "epoch": 21,
+    "temperature": 0.9328859060402684,
+    "critic_loss": -9.006048393249511,
+    "generator_loss": 3.7216370582580565,
+    "gradient_penalty": 0.15306727290153505,
+    "composition_loss": 0.06500808969140053,
+    "hydrophobic_run_loss": 0.0005148934200406074
+  },
+  {
+    "epoch": 22,
+    "temperature": 0.9295302013422819,
+    "critic_loss": -8.998413848876954,
+    "generator_loss": 3.7643826007843018,
+    "gradient_penalty": 0.14387866407632827,
+    "composition_loss": 0.06441644132137299,
+    "hydrophobic_run_loss": 0.0005134784209076315
+  },
+  {
+    "epoch": 23,
+    "temperature": 0.9261744966442953,
+    "critic_loss": -8.99642333984375,
+    "generator_loss": 3.7571560859680178,
+    "gradient_penalty": 0.14332403242588043,
+    "composition_loss": 0.06438678205013275,
+    "hydrophobic_run_loss": 0.000624982116278261
+  },
+  {
+    "epoch": 24,
+    "temperature": 0.9228187919463087,
+    "critic_loss": -8.981765747070312,
+    "generator_loss": 3.8634496212005613,
+    "gradient_penalty": 0.1480402171611786,
+    "composition_loss": 0.06387732774019242,
+    "hydrophobic_run_loss": 0.0006101671780925245
+  },
+  {
+    "epoch": 25,
+    "temperature": 0.9194630872483222,
+    "critic_loss": -9.017755508422852,
+    "generator_loss": 3.8332451820373534,
+    "gradient_penalty": 0.14634484946727752,
+    "composition_loss": 0.06443488150835038,
+    "hydrophobic_run_loss": 0.0005528076493646949
+  },
+  {
+    "epoch": 26,
+    "temperature": 0.9161073825503355,
+    "critic_loss": -8.978548812866212,
+    "generator_loss": 3.7063787460327147,
+    "gradient_penalty": 0.14356209933757783,
+    "composition_loss": 0.06398603618144989,
+    "hydrophobic_run_loss": 0.0006536777596920729
+  },
+  {
+    "epoch": 27,
+    "temperature": 0.912751677852349,
+    "critic_loss": -8.810319519042968,
+    "generator_loss": 3.6354424476623537,
+    "gradient_penalty": 0.14633686244487762,
+    "composition_loss": 0.06301528662443161,
+    "hydrophobic_run_loss": 0.0006380251259543001
+  },
+  {
+    "epoch": 28,
+    "temperature": 0.9093959731543624,
+    "critic_loss": -8.861748695373535,
+    "generator_loss": 3.5911392688751222,
+    "gradient_penalty": 0.13593309819698335,
+    "composition_loss": 0.06308788508176803,
+    "hydrophobic_run_loss": 0.0006073841359466314
+  },
+  {
+    "epoch": 29,
+    "temperature": 0.9060402684563759,
+    "critic_loss": -8.903703880310058,
+    "generator_loss": 3.5603453636169435,
+    "gradient_penalty": 0.136065511405468,
+    "composition_loss": 0.06326647028326988,
+    "hydrophobic_run_loss": 0.000687813141848892
+  },
+  {
+    "epoch": 30,
+    "temperature": 0.9026845637583892,
+    "critic_loss": -8.858291244506836,
+    "generator_loss": 3.5907216548919676,
+    "gradient_penalty": 0.14284285306930541,
+    "composition_loss": 0.06336081847548485,
+    "hydrophobic_run_loss": 0.0006687025655992329
+  },
+  {
+    "epoch": 31,
+    "temperature": 0.8993288590604027,
+    "critic_loss": -8.743108749389648,
+    "generator_loss": 3.446470832824707,
+    "gradient_penalty": 0.14986182749271393,
+    "composition_loss": 0.06250733584165573,
+    "hydrophobic_run_loss": 0.0006493623135611415
+  },
+  {
+    "epoch": 32,
+    "temperature": 0.8959731543624161,
+    "critic_loss": -8.779894065856933,
+    "generator_loss": 3.345655393600464,
+    "gradient_penalty": 0.13145159631967546,
+    "composition_loss": 0.06234037801623345,
+    "hydrophobic_run_loss": 0.0006929462950211018
+  },
+  {
+    "epoch": 33,
+    "temperature": 0.8926174496644296,
+    "critic_loss": -8.681579208374023,
+    "generator_loss": 3.3812702178955076,
+    "gradient_penalty": 0.12263924479484559,
+    "composition_loss": 0.061750000715255736,
+    "hydrophobic_run_loss": 0.0007281498576048762
+  },
+  {
+    "epoch": 34,
+    "temperature": 0.889261744966443,
+    "critic_loss": -8.715274238586426,
+    "generator_loss": 3.4527425289154055,
+    "gradient_penalty": 0.1362290322780609,
+    "composition_loss": 0.06186182573437691,
+    "hydrophobic_run_loss": 0.0007283457554876805
+  },
+  {
+    "epoch": 35,
+    "temperature": 0.8859060402684564,
+    "critic_loss": -8.657877349853516,
+    "generator_loss": 3.3485297679901125,
+    "gradient_penalty": 0.1459808498620987,
+    "composition_loss": 0.06211313083767891,
+    "hydrophobic_run_loss": 0.0006746742408722639
+  },
+  {
+    "epoch": 36,
+    "temperature": 0.8825503355704698,
+    "critic_loss": -8.595529937744141,
+    "generator_loss": 3.291976737976074,
+    "gradient_penalty": 0.1302612766623497,
+    "composition_loss": 0.06095255985856056,
+    "hydrophobic_run_loss": 0.0006789680104702711
+  },
+  {
+    "epoch": 37,
+    "temperature": 0.8791946308724832,
+    "critic_loss": -8.6216064453125,
+    "generator_loss": 3.2105668067932127,
+    "gradient_penalty": 0.12175083309412002,
+    "composition_loss": 0.06078429073095322,
+    "hydrophobic_run_loss": 0.0007507445057854057
+  },
+  {
+    "epoch": 38,
+    "temperature": 0.8758389261744967,
+    "critic_loss": -8.515193557739257,
+    "generator_loss": 3.4071271419525146,
+    "gradient_penalty": 0.1417813330888748,
+    "composition_loss": 0.06057354137301445,
+    "hydrophobic_run_loss": 0.0007048667699564249
+  },
+  {
+    "epoch": 39,
+    "temperature": 0.87248322147651,
+    "critic_loss": -8.527291679382325,
+    "generator_loss": 3.301842784881592,
+    "gradient_penalty": 0.13503315448760986,
+    "composition_loss": 0.05995131880044937,
+    "hydrophobic_run_loss": 0.0006821495888289064
+  },
+  {
+    "epoch": 40,
+    "temperature": 0.8691275167785235,
+    "critic_loss": -8.479547882080078,
+    "generator_loss": 3.238354778289795,
+    "gradient_penalty": 0.13933804482221604,
+    "composition_loss": 0.06024967059493065,
+    "hydrophobic_run_loss": 0.0007224143366329372
+  },
+  {
+    "epoch": 41,
+    "temperature": 0.8657718120805369,
+    "critic_loss": -8.401506996154785,
+    "generator_loss": 3.1754361629486083,
+    "gradient_penalty": 0.12696694433689118,
+    "composition_loss": 0.05911699905991554,
+    "hydrophobic_run_loss": 0.0006589448777958751
+  },
+  {
+    "epoch": 42,
+    "temperature": 0.8624161073825504,
+    "critic_loss": -8.408241081237794,
+    "generator_loss": 3.1108478546142577,
+    "gradient_penalty": 0.13720164597034454,
+    "composition_loss": 0.058710890263319014,
+    "hydrophobic_run_loss": 0.0006802472111303359
+  },
+  {
+    "epoch": 43,
+    "temperature": 0.8590604026845637,
+    "critic_loss": -8.40285873413086,
+    "generator_loss": 3.162934494018555,
+    "gradient_penalty": 0.13534916937351227,
+    "composition_loss": 0.05929827690124512,
+    "hydrophobic_run_loss": 0.0006793883803766221
+  },
+  {
+    "epoch": 44,
+    "temperature": 0.8557046979865772,
+    "critic_loss": -8.314881896972656,
+    "generator_loss": 3.0855732440948485,
+    "gradient_penalty": 0.12108734101057053,
+    "composition_loss": 0.05859334543347359,
+    "hydrophobic_run_loss": 0.0006709432462230324
+  },
+  {
+    "epoch": 45,
+    "temperature": 0.8523489932885906,
+    "critic_loss": -8.227950096130371,
+    "generator_loss": 3.112314462661743,
+    "gradient_penalty": 0.12156473398208618,
+    "composition_loss": 0.05808499157428741,
+    "hydrophobic_run_loss": 0.0006176290917210281
+  },
+  {
+    "epoch": 46,
+    "temperature": 0.848993288590604,
+    "critic_loss": -8.22635498046875,
+    "generator_loss": 3.1279798984527587,
+    "gradient_penalty": 0.12250457853078842,
+    "composition_loss": 0.05773270055651665,
+    "hydrophobic_run_loss": 0.0006778639857657254
+  },
+  {
+    "epoch": 47,
+    "temperature": 0.8456375838926175,
+    "critic_loss": -8.233410453796386,
+    "generator_loss": 3.0212749004364015,
+    "gradient_penalty": 0.12163712531328201,
+    "composition_loss": 0.05757050812244415,
+    "hydrophobic_run_loss": 0.0005715463310480117
+  },
+  {
+    "epoch": 48,
+    "temperature": 0.8422818791946309,
+    "critic_loss": -8.17418966293335,
+    "generator_loss": 2.9802354335784913,
+    "gradient_penalty": 0.12145814150571824,
+    "composition_loss": 0.057235663384199144,
+    "hydrophobic_run_loss": 0.0006108876841608435
+  },
+  {
+    "epoch": 49,
+    "temperature": 0.8389261744966443,
+    "critic_loss": -8.144338607788086,
+    "generator_loss": 2.958986282348633,
+    "gradient_penalty": 0.1137962818145752,
+    "composition_loss": 0.056340881437063214,
+    "hydrophobic_run_loss": 0.0006516855559311807
+  },
+  {
+    "epoch": 50,
+    "temperature": 0.8355704697986577,
+    "critic_loss": -7.987962532043457,
+    "generator_loss": 3.0561983585357666,
+    "gradient_penalty": 0.12187927067279816,
+    "composition_loss": 0.05599731430411339,
+    "hydrophobic_run_loss": 0.0005966390832327306
+  },
+  {
+    "epoch": 51,
+    "temperature": 0.8322147651006712,
+    "critic_loss": -7.979443168640136,
+    "generator_loss": 3.0109543323516847,
+    "gradient_penalty": 0.1265533059835434,
+    "composition_loss": 0.05606905668973923,
+    "hydrophobic_run_loss": 0.000512477831216529
+  },
+  {
+    "epoch": 52,
+    "temperature": 0.8288590604026845,
+    "critic_loss": -7.876490116119385,
+    "generator_loss": 3.0252686977386474,
+    "gradient_penalty": 0.11233224868774414,
+    "composition_loss": 0.0546595424413681,
+    "hydrophobic_run_loss": 0.0006095439835917205
+  },
+  {
+    "epoch": 53,
+    "temperature": 0.825503355704698,
+    "critic_loss": -7.840689563751221,
+    "generator_loss": 2.888600063323975,
+    "gradient_penalty": 0.10816535502672195,
+    "composition_loss": 0.05500843822956085,
+    "hydrophobic_run_loss": 0.0005467790353577584
+  },
+  {
+    "epoch": 54,
+    "temperature": 0.8221476510067114,
+    "critic_loss": -7.882428932189941,
+    "generator_loss": 2.999115514755249,
+    "gradient_penalty": 0.12322712987661362,
+    "composition_loss": 0.05388167053461075,
+    "hydrophobic_run_loss": 0.0005308117193635553
+  },
+  {
+    "epoch": 55,
+    "temperature": 0.8187919463087249,
+    "critic_loss": -7.82888355255127,
+    "generator_loss": 2.903618097305298,
+    "gradient_penalty": 0.11578712612390518,
+    "composition_loss": 0.053973061591386796,
+    "hydrophobic_run_loss": 0.0005162038258276879
+  },
+  {
+    "epoch": 56,
+    "temperature": 0.8154362416107382,
+    "critic_loss": -7.75807638168335,
+    "generator_loss": 2.9903759479522707,
+    "gradient_penalty": 0.11379599869251251,
+    "composition_loss": 0.05351201146841049,
+    "hydrophobic_run_loss": 0.0005626697558909655
+  },
+  {
+    "epoch": 57,
+    "temperature": 0.8120805369127517,
+    "critic_loss": -7.712516784667969,
+    "generator_loss": 3.1054462432861327,
+    "gradient_penalty": 0.1077925682067871,
+    "composition_loss": 0.053520656377077105,
+    "hydrophobic_run_loss": 0.0005430302990134805
+  },
+  {
+    "epoch": 58,
+    "temperature": 0.8087248322147651,
+    "critic_loss": -7.680368709564209,
+    "generator_loss": 3.0094115257263185,
+    "gradient_penalty": 0.10352620631456375,
+    "composition_loss": 0.052963507175445554,
+    "hydrophobic_run_loss": 0.0005361050018109382
+  },
+  {
+    "epoch": 59,
+    "temperature": 0.8053691275167785,
+    "critic_loss": -7.60055513381958,
+    "generator_loss": 3.009978103637695,
+    "gradient_penalty": 0.10647470057010651,
+    "composition_loss": 0.052504534274339675,
+    "hydrophobic_run_loss": 0.0005035712267272175
+  },
+  {
+    "epoch": 60,
+    "temperature": 0.802013422818792,
+    "critic_loss": -7.509328174591064,
+    "generator_loss": 2.9731937885284423,
+    "gradient_penalty": 0.10469920039176941,
+    "composition_loss": 0.05138664096593857,
+    "hydrophobic_run_loss": 0.0005405920092016459
+  },
+  {
+    "epoch": 61,
+    "temperature": 0.7986577181208054,
+    "critic_loss": -7.43350772857666,
+    "generator_loss": 3.1569260597229003,
+    "gradient_penalty": 0.11230666935443878,
+    "composition_loss": 0.0509669154882431,
+    "hydrophobic_run_loss": 0.0005273168790154159
+  },
+  {
+    "epoch": 62,
+    "temperature": 0.7953020134228188,
+    "critic_loss": -7.4716568946838375,
+    "generator_loss": 2.931947660446167,
+    "gradient_penalty": 0.10079010128974915,
+    "composition_loss": 0.0512388214468956,
+    "hydrophobic_run_loss": 0.0005509548995178193
+  },
+  {
+    "epoch": 63,
+    "temperature": 0.7919463087248322,
+    "critic_loss": -7.470082950592041,
+    "generator_loss": 2.899461364746094,
+    "gradient_penalty": 0.09822925180196762,
+    "composition_loss": 0.05044191256165505,
+    "hydrophobic_run_loss": 0.0005534495401661843
+  },
+  {
+    "epoch": 64,
+    "temperature": 0.7885906040268457,
+    "critic_loss": -7.382813262939453,
+    "generator_loss": 2.9139740467071533,
+    "gradient_penalty": 0.11119761765003204,
+    "composition_loss": 0.05016163811087608,
+    "hydrophobic_run_loss": 0.0005643149022944271
+  },
+  {
+    "epoch": 65,
+    "temperature": 0.785234899328859,
+    "critic_loss": -7.366100692749024,
+    "generator_loss": 2.996410942077637,
+    "gradient_penalty": 0.10800622254610062,
+    "composition_loss": 0.04939723759889603,
+    "hydrophobic_run_loss": 0.00047917694319039584
+  },
+  {
+    "epoch": 66,
+    "temperature": 0.7818791946308725,
+    "critic_loss": -7.304896640777588,
+    "generator_loss": 3.086396312713623,
+    "gradient_penalty": 0.10928535014390946,
+    "composition_loss": 0.049010860919952395,
+    "hydrophobic_run_loss": 0.0004940607759635895
+  },
+  {
+    "epoch": 67,
+    "temperature": 0.7785234899328859,
+    "critic_loss": -7.274677753448486,
+    "generator_loss": 2.9952492237091066,
+    "gradient_penalty": 0.0920908011496067,
+    "composition_loss": 0.04864321202039719,
+    "hydrophobic_run_loss": 0.0005810838076286018
+  },
+  {
+    "epoch": 68,
+    "temperature": 0.7751677852348993,
+    "critic_loss": -7.166756629943848,
+    "generator_loss": 2.998327350616455,
+    "gradient_penalty": 0.09824209362268448,
+    "composition_loss": 0.048573482781648636,
+    "hydrophobic_run_loss": 0.0005132680176757276
+  },
+  {
+    "epoch": 69,
+    "temperature": 0.7718120805369127,
+    "critic_loss": -7.13074836730957,
+    "generator_loss": 2.902068519592285,
+    "gradient_penalty": 0.08966246545314789,
+    "composition_loss": 0.04778862446546554,
+    "hydrophobic_run_loss": 0.0005099214613437653
+  },
+  {
+    "epoch": 70,
+    "temperature": 0.7684563758389262,
+    "critic_loss": -7.1620481491088865,
+    "generator_loss": 3.00392599105835,
+    "gradient_penalty": 0.09382622092962264,
+    "composition_loss": 0.0479084275662899,
+    "hydrophobic_run_loss": 0.0005585247999988496
+  },
+  {
+    "epoch": 71,
+    "temperature": 0.7651006711409396,
+    "critic_loss": -7.024115085601807,
+    "generator_loss": 2.983112621307373,
+    "gradient_penalty": 0.099546617269516,
+    "composition_loss": 0.047341424971818924,
+    "hydrophobic_run_loss": 0.0005133806786034256
+  },
+  {
+    "epoch": 72,
+    "temperature": 0.761744966442953,
+    "critic_loss": -7.072542572021485,
+    "generator_loss": 2.9823218822479247,
+    "gradient_penalty": 0.09388200491666794,
+    "composition_loss": 0.047021529823541644,
+    "hydrophobic_run_loss": 0.0004807800811249763
+  },
+  {
+    "epoch": 73,
+    "temperature": 0.7583892617449665,
+    "critic_loss": -7.040066432952881,
+    "generator_loss": 2.983513069152832,
+    "gradient_penalty": 0.08993585556745529,
+    "composition_loss": 0.046331124007701875,
+    "hydrophobic_run_loss": 0.000496636430034414
+  },
+  {
+    "epoch": 74,
+    "temperature": 0.7550335570469798,
+    "critic_loss": -6.9428391456604,
+    "generator_loss": 3.014767360687256,
+    "gradient_penalty": 0.09331225752830505,
+    "composition_loss": 0.045724769681692125,
+    "hydrophobic_run_loss": 0.0006005821574945003
+  },
+  {
+    "epoch": 75,
+    "temperature": 0.7516778523489933,
+    "critic_loss": -6.8717094421386715,
+    "generator_loss": 2.9366361141204833,
+    "gradient_penalty": 0.08789324164390563,
+    "composition_loss": 0.045094847679138184,
+    "hydrophobic_run_loss": 0.0004929675196763128
+  },
+  {
+    "epoch": 76,
+    "temperature": 0.7483221476510067,
+    "critic_loss": -6.853811836242675,
+    "generator_loss": 3.029058885574341,
+    "gradient_penalty": 0.08735149651765824,
+    "composition_loss": 0.04503185451030731,
+    "hydrophobic_run_loss": 0.00047990522580221295
+  },
+  {
+    "epoch": 77,
+    "temperature": 0.7449664429530201,
+    "critic_loss": -6.739673519134522,
+    "generator_loss": 2.9927290439605714,
+    "gradient_penalty": 0.08404650837182999,
+    "composition_loss": 0.043771852552890775,
+    "hydrophobic_run_loss": 0.0005113514722324908
+  },
+  {
+    "epoch": 78,
+    "temperature": 0.7416107382550335,
+    "critic_loss": -6.690665149688721,
+    "generator_loss": 2.936615991592407,
+    "gradient_penalty": 0.09367257356643677,
+    "composition_loss": 0.044213521480560306,
+    "hydrophobic_run_loss": 0.0005180810985621065
+  },
+  {
+    "epoch": 79,
+    "temperature": 0.738255033557047,
+    "critic_loss": -6.6816182136535645,
+    "generator_loss": 2.8842360019683837,
+    "gradient_penalty": 0.0814669206738472,
+    "composition_loss": 0.0427764393389225,
+    "hydrophobic_run_loss": 0.0004905867855995894
+  },
+  {
+    "epoch": 80,
+    "temperature": 0.7348993288590604,
+    "critic_loss": -6.5719313621521,
+    "generator_loss": 2.7859675884246826,
+    "gradient_penalty": 0.08323460668325425,
+    "composition_loss": 0.04256538599729538,
+    "hydrophobic_run_loss": 0.000491823541233316
+  },
+  {
+    "epoch": 81,
+    "temperature": 0.7315436241610738,
+    "critic_loss": -6.616036796569825,
+    "generator_loss": 2.8610344409942625,
+    "gradient_penalty": 0.08297178447246552,
+    "composition_loss": 0.04149578213691711,
+    "hydrophobic_run_loss": 0.0005144699127413333
+  },
+  {
+    "epoch": 82,
+    "temperature": 0.7281879194630873,
+    "critic_loss": -6.49285364151001,
+    "generator_loss": 2.7583526611328124,
+    "gradient_penalty": 0.07542026638984681,
+    "composition_loss": 0.041317906230688095,
+    "hydrophobic_run_loss": 0.0004961341852322221
+  },
+  {
+    "epoch": 83,
+    "temperature": 0.7248322147651007,
+    "critic_loss": -6.432964420318603,
+    "generator_loss": 2.7794374942779543,
+    "gradient_penalty": 0.08053752034902573,
+    "composition_loss": 0.04107052311301231,
+    "hydrophobic_run_loss": 0.0005201397405471652
+  },
+  {
+    "epoch": 84,
+    "temperature": 0.7214765100671141,
+    "critic_loss": -6.384648609161377,
+    "generator_loss": 2.82342324256897,
+    "gradient_penalty": 0.08257574886083603,
+    "composition_loss": 0.04057742208242417,
+    "hydrophobic_run_loss": 0.0005683937692083418
+  },
+  {
+    "epoch": 85,
+    "temperature": 0.7181208053691275,
+    "critic_loss": -6.359868431091309,
+    "generator_loss": 2.869374084472656,
+    "gradient_penalty": 0.0800349846482277,
+    "composition_loss": 0.040335537493228914,
+    "hydrophobic_run_loss": 0.00046743925486225635
+  },
+  {
+    "epoch": 86,
+    "temperature": 0.714765100671141,
+    "critic_loss": -6.2839195251464846,
+    "generator_loss": 2.7420845508575438,
+    "gradient_penalty": 0.07624665945768357,
+    "composition_loss": 0.039433513581752774,
+    "hydrophobic_run_loss": 0.0004450136621017009
+  },
+  {
+    "epoch": 87,
+    "temperature": 0.7114093959731543,
+    "critic_loss": -6.221860408782959,
+    "generator_loss": 2.747470664978027,
+    "gradient_penalty": 0.0737307146191597,
+    "composition_loss": 0.039228237420320514,
+    "hydrophobic_run_loss": 0.0005422079528216272
+  },
+  {
+    "epoch": 88,
+    "temperature": 0.7080536912751678,
+    "critic_loss": -6.180119323730469,
+    "generator_loss": 2.817941761016846,
+    "gradient_penalty": 0.07820507660508155,
+    "composition_loss": 0.03843340128660202,
+    "hydrophobic_run_loss": 0.0005244405241683125
+  },
+  {
+    "epoch": 89,
+    "temperature": 0.7046979865771812,
+    "critic_loss": -6.2181073188781735,
+    "generator_loss": 2.890708875656128,
+    "gradient_penalty": 0.07504015117883682,
+    "composition_loss": 0.0378489650785923,
+    "hydrophobic_run_loss": 0.0005053311411757022
+  },
+  {
+    "epoch": 90,
+    "temperature": 0.7013422818791946,
+    "critic_loss": -6.055062103271484,
+    "generator_loss": 2.771839237213135,
+    "gradient_penalty": 0.07976890504360198,
+    "composition_loss": 0.037150947749614714,
+    "hydrophobic_run_loss": 0.0004910902061965317
+  },
+  {
+    "epoch": 91,
+    "temperature": 0.697986577181208,
+    "critic_loss": -5.977631759643555,
+    "generator_loss": 2.820980262756348,
+    "gradient_penalty": 0.06758694797754287,
+    "composition_loss": 0.036720403283834455,
+    "hydrophobic_run_loss": 0.0004870151344221085
+  },
+  {
+    "epoch": 92,
+    "temperature": 0.6946308724832215,
+    "critic_loss": -5.967695713043213,
+    "generator_loss": 2.8819573402404783,
+    "gradient_penalty": 0.06492915451526642,
+    "composition_loss": 0.036610988527536394,
+    "hydrophobic_run_loss": 0.00047478844062425195
+  },
+  {
+    "epoch": 93,
+    "temperature": 0.6912751677852349,
+    "critic_loss": -5.951023864746094,
+    "generator_loss": 2.777781772613525,
+    "gradient_penalty": 0.06688427403569222,
+    "composition_loss": 0.036107690632343294,
+    "hydrophobic_run_loss": 0.0004491353523917496
+  },
+  {
+    "epoch": 94,
+    "temperature": 0.6879194630872483,
+    "critic_loss": -5.796093845367432,
+    "generator_loss": 2.8638705253601073,
+    "gradient_penalty": 0.07314568310976029,
+    "composition_loss": 0.03509401306509972,
+    "hydrophobic_run_loss": 0.0004611907061189413
+  },
+  {
+    "epoch": 95,
+    "temperature": 0.6845637583892618,
+    "critic_loss": -5.742565536499024,
+    "generator_loss": 2.704003667831421,
+    "gradient_penalty": 0.06499910354614258,
+    "composition_loss": 0.03459919020533562,
+    "hydrophobic_run_loss": 0.0005903070355998352
+  },
+  {
+    "epoch": 96,
+    "temperature": 0.6812080536912752,
+    "critic_loss": -5.722179222106933,
+    "generator_loss": 2.7847437381744387,
+    "gradient_penalty": 0.06827832907438278,
+    "composition_loss": 0.03407621756196022,
+    "hydrophobic_run_loss": 0.00044616265804506836
+  },
+  {
+    "epoch": 97,
+    "temperature": 0.6778523489932886,
+    "critic_loss": -5.658458042144775,
+    "generator_loss": 2.6405563354492188,
+    "gradient_penalty": 0.07205822616815567,
+    "composition_loss": 0.0327527292072773,
+    "hydrophobic_run_loss": 0.0004293060803320259
+  },
+  {
+    "epoch": 98,
+    "temperature": 0.674496644295302,
+    "critic_loss": -5.630004215240478,
+    "generator_loss": 2.761583185195923,
+    "gradient_penalty": 0.06629347503185272,
+    "composition_loss": 0.03312648683786392,
+    "hydrophobic_run_loss": 0.0004647407855372876
+  },
+  {
+    "epoch": 99,
+    "temperature": 0.6711409395973154,
+    "critic_loss": -5.54714412689209,
+    "generator_loss": 2.768567943572998,
+    "gradient_penalty": 0.06235682964324951,
+    "composition_loss": 0.03273783549666405,
+    "hydrophobic_run_loss": 0.0005129297845996916
+  },
+  {
+    "epoch": 100,
+    "temperature": 0.6677852348993288,
+    "critic_loss": -5.3340099334716795,
+    "generator_loss": 2.69830060005188,
+    "gradient_penalty": 0.07337539568543434,
+    "composition_loss": 0.031620389223098753,
+    "hydrophobic_run_loss": 0.0005896133894566447
+  },
+  {
+    "epoch": 101,
+    "temperature": 0.6644295302013423,
+    "critic_loss": -5.452016448974609,
+    "generator_loss": 2.465122127532959,
+    "gradient_penalty": 0.05472126752138138,
+    "composition_loss": 0.030623750388622285,
+    "hydrophobic_run_loss": 0.0004535548039712012
+  },
+  {
+    "epoch": 102,
+    "temperature": 0.6610738255033557,
+    "critic_loss": -5.304215049743652,
+    "generator_loss": 2.4987310409545898,
+    "gradient_penalty": 0.05672607272863388,
+    "composition_loss": 0.030226853117346762,
+    "hydrophobic_run_loss": 0.0004627332556992769
+  },
+  {
+    "epoch": 103,
+    "temperature": 0.6577181208053691,
+    "critic_loss": -5.249261379241943,
+    "generator_loss": 2.555804395675659,
+    "gradient_penalty": 0.05757905468344689,
+    "composition_loss": 0.02976553626358509,
+    "hydrophobic_run_loss": 0.0004918782156892121
+  },
+  {
+    "epoch": 104,
+    "temperature": 0.6543624161073825,
+    "critic_loss": -5.088180923461914,
+    "generator_loss": 2.5445229053497314,
+    "gradient_penalty": 0.05609879419207573,
+    "composition_loss": 0.02902011349797249,
+    "hydrophobic_run_loss": 0.0005726638832129538
+  },
+  {
+    "epoch": 105,
+    "temperature": 0.651006711409396,
+    "critic_loss": -5.142011547088623,
+    "generator_loss": 2.676061582565308,
+    "gradient_penalty": 0.05393611490726471,
+    "composition_loss": 0.029011844471096993,
+    "hydrophobic_run_loss": 0.000531687744660303
+  },
+  {
+    "epoch": 106,
+    "temperature": 0.6476510067114094,
+    "critic_loss": -5.082718372344971,
+    "generator_loss": 2.3376898765563965,
+    "gradient_penalty": 0.04805850610136986,
+    "composition_loss": 0.02793940678238869,
+    "hydrophobic_run_loss": 0.0005373414373025298
+  },
+  {
+    "epoch": 107,
+    "temperature": 0.6442953020134228,
+    "critic_loss": -4.9634143829345705,
+    "generator_loss": 2.5391860008239746,
+    "gradient_penalty": 0.05568754598498345,
+    "composition_loss": 0.02801116704940796,
+    "hydrophobic_run_loss": 0.00047750212252140045
+  },
+  {
+    "epoch": 108,
+    "temperature": 0.6409395973154363,
+    "critic_loss": -4.875248146057129,
+    "generator_loss": 2.4918918132781984,
+    "gradient_penalty": 0.04407946988940239,
+    "composition_loss": 0.02719244919717312,
+    "hydrophobic_run_loss": 0.0004302932764403522
+  },
+  {
+    "epoch": 109,
+    "temperature": 0.6375838926174497,
+    "critic_loss": -4.868142318725586,
+    "generator_loss": 2.411196994781494,
+    "gradient_penalty": 0.04802911803126335,
+    "composition_loss": 0.02612641789019108,
+    "hydrophobic_run_loss": 0.0005292385030770674
+  },
+  {
+    "epoch": 110,
+    "temperature": 0.6342281879194631,
+    "critic_loss": -4.7667872428894045,
+    "generator_loss": 2.5024101734161377,
+    "gradient_penalty": 0.044738249480724336,
+    "composition_loss": 0.025871913135051727,
+    "hydrophobic_run_loss": 0.0005003528494853526
+  },
+  {
+    "epoch": 111,
+    "temperature": 0.6308724832214765,
+    "critic_loss": -4.598854827880859,
+    "generator_loss": 2.426900100708008,
+    "gradient_penalty": 0.045002692937850954,
+    "composition_loss": 0.024998480454087257,
+    "hydrophobic_run_loss": 0.0004211413499433547
+  },
+  {
+    "epoch": 112,
+    "temperature": 0.6275167785234899,
+    "critic_loss": -4.61038646697998,
+    "generator_loss": 2.470396947860718,
+    "gradient_penalty": 0.04920035526156426,
+    "composition_loss": 0.025003840401768684,
+    "hydrophobic_run_loss": 0.0004252787563018501
+  },
+  {
+    "epoch": 113,
+    "temperature": 0.6241610738255033,
+    "critic_loss": -4.550058460235595,
+    "generator_loss": 2.423892021179199,
+    "gradient_penalty": 0.04189929589629173,
+    "composition_loss": 0.024303383380174636,
+    "hydrophobic_run_loss": 0.0004494177410379052
+  },
+  {
+    "epoch": 114,
+    "temperature": 0.6208053691275168,
+    "critic_loss": -4.467821311950684,
+    "generator_loss": 2.4798486709594725,
+    "gradient_penalty": 0.04898195192217827,
+    "composition_loss": 0.02345816306769848,
+    "hydrophobic_run_loss": 0.0005114569561555981
+  },
+  {
+    "epoch": 115,
+    "temperature": 0.6174496644295302,
+    "critic_loss": -4.385673904418946,
+    "generator_loss": 2.4047606945037843,
+    "gradient_penalty": 0.05163462907075882,
+    "composition_loss": 0.02298907786607742,
+    "hydrophobic_run_loss": 0.00037630244332831353
+  },
+  {
+    "epoch": 116,
+    "temperature": 0.6140939597315436,
+    "critic_loss": -4.364170360565185,
+    "generator_loss": 2.3809025287628174,
+    "gradient_penalty": 0.04658318385481834,
+    "composition_loss": 0.022318784892559052,
+    "hydrophobic_run_loss": 0.00038796365552116183
+  },
+  {
+    "epoch": 117,
+    "temperature": 0.610738255033557,
+    "critic_loss": -4.230201339721679,
+    "generator_loss": 2.5563183307647703,
+    "gradient_penalty": 0.0502729743719101,
+    "composition_loss": 0.021766940131783485,
+    "hydrophobic_run_loss": 0.00042138817661907524
+  },
+  {
+    "epoch": 118,
+    "temperature": 0.6073825503355705,
+    "critic_loss": -4.18445463180542,
+    "generator_loss": 2.813973331451416,
+    "gradient_penalty": 0.04152582809329033,
+    "composition_loss": 0.02200951911509037,
+    "hydrophobic_run_loss": 0.00043937590671703217
+  },
+  {
+    "epoch": 119,
+    "temperature": 0.6040268456375839,
+    "critic_loss": -4.212605285644531,
+    "generator_loss": 2.6123438835144044,
+    "gradient_penalty": 0.03945370614528656,
+    "composition_loss": 0.02083786725997925,
+    "hydrophobic_run_loss": 0.0003939928894396871
+  },
+  {
+    "epoch": 120,
+    "temperature": 0.6006711409395973,
+    "critic_loss": -4.23703031539917,
+    "generator_loss": 2.5878040313720705,
+    "gradient_penalty": 0.03847169131040573,
+    "composition_loss": 0.020410746708512305,
+    "hydrophobic_run_loss": 0.0003448492410825565
+  },
+  {
+    "epoch": 121,
+    "temperature": 0.5973154362416108,
+    "critic_loss": -4.129864597320557,
+    "generator_loss": 2.6117929935455324,
+    "gradient_penalty": 0.03577449321746826,
+    "composition_loss": 0.01963699162006378,
+    "hydrophobic_run_loss": 0.00037541172641795126
+  },
+  {
+    "epoch": 122,
+    "temperature": 0.5939597315436241,
+    "critic_loss": -4.032626342773438,
+    "generator_loss": 2.644908618927002,
+    "gradient_penalty": 0.03858947828412056,
+    "composition_loss": 0.02022443413734436,
+    "hydrophobic_run_loss": 0.0003906888625351712
+  },
+  {
+    "epoch": 123,
+    "temperature": 0.5906040268456376,
+    "critic_loss": -4.1165783405303955,
+    "generator_loss": 2.982672691345215,
+    "gradient_penalty": 0.04748236835002899,
+    "composition_loss": 0.021030546352267265,
+    "hydrophobic_run_loss": 0.00034129908017348497
+  },
+  {
+    "epoch": 124,
+    "temperature": 0.587248322147651,
+    "critic_loss": -3.9146209716796876,
+    "generator_loss": 2.848769950866699,
+    "gradient_penalty": 0.03954657018184662,
+    "composition_loss": 0.018815065547823907,
+    "hydrophobic_run_loss": 0.0005800663318950682
+  },
+  {
+    "epoch": 125,
+    "temperature": 0.5838926174496644,
+    "critic_loss": -4.023401498794556,
+    "generator_loss": 2.9643996715545655,
+    "gradient_penalty": 0.04012884348630905,
+    "composition_loss": 0.01997775137424469,
+    "hydrophobic_run_loss": 0.0003154118749080226
+  },
+  {
+    "epoch": 126,
+    "temperature": 0.5805369127516778,
+    "critic_loss": -3.9273283004760744,
+    "generator_loss": 2.9534124374389648,
+    "gradient_penalty": 0.03528958037495613,
+    "composition_loss": 0.018310727924108504,
+    "hydrophobic_run_loss": 0.00036753978347405793
+  },
+  {
+    "epoch": 127,
+    "temperature": 0.5771812080536913,
+    "critic_loss": -3.8914488792419433,
+    "generator_loss": 2.851439428329468,
+    "gradient_penalty": 0.029577382281422614,
+    "composition_loss": 0.017815592512488366,
+    "hydrophobic_run_loss": 0.0002845878130756319
+  },
+  {
+    "epoch": 128,
+    "temperature": 0.5738255033557047,
+    "critic_loss": -3.7813565254211428,
+    "generator_loss": 3.040174961090088,
+    "gradient_penalty": 0.04583935961127281,
+    "composition_loss": 0.01805330403149128,
+    "hydrophobic_run_loss": 0.0003342792013427243
+  },
+  {
+    "epoch": 129,
+    "temperature": 0.5704697986577181,
+    "critic_loss": -3.7566545009613037,
+    "generator_loss": 2.956459903717041,
+    "gradient_penalty": 0.033231524378061296,
+    "composition_loss": 0.016813111305236817,
+    "hydrophobic_run_loss": 0.00022410124947782605
+  },
+  {
+    "epoch": 130,
+    "temperature": 0.5671140939597316,
+    "critic_loss": -3.7358296394348143,
+    "generator_loss": 2.8688142776489256,
+    "gradient_penalty": 0.03511788211762905,
+    "composition_loss": 0.016083352081477643,
+    "hydrophobic_run_loss": 0.00023141959827626123
+  },
+  {
+    "epoch": 131,
+    "temperature": 0.563758389261745,
+    "critic_loss": -3.7318780422210693,
+    "generator_loss": 3.0268452644348143,
+    "gradient_penalty": 0.03717839568853378,
+    "composition_loss": 0.016189436614513397,
+    "hydrophobic_run_loss": 0.0002782266470603645
+  },
+  {
+    "epoch": 132,
+    "temperature": 0.5604026845637584,
+    "critic_loss": -3.616323375701904,
+    "generator_loss": 3.2020199298858643,
+    "gradient_penalty": 0.03957137614488602,
+    "composition_loss": 0.016579455882310867,
+    "hydrophobic_run_loss": 0.0003828387852991
+  },
+  {
+    "epoch": 133,
+    "temperature": 0.5570469798657718,
+    "critic_loss": -3.782079648971558,
+    "generator_loss": 3.0491467475891114,
+    "gradient_penalty": 0.03810318522155285,
+    "composition_loss": 0.015902491845190526,
+    "hydrophobic_run_loss": 0.0003810772323049605
+  },
+  {
+    "epoch": 134,
+    "temperature": 0.5536912751677852,
+    "critic_loss": -3.6908174991607665,
+    "generator_loss": 3.250555992126465,
+    "gradient_penalty": 0.04029781557619572,
+    "composition_loss": 0.015355977043509484,
+    "hydrophobic_run_loss": 0.00024887025356292727
+  },
+  {
+    "epoch": 135,
+    "temperature": 0.5503355704697986,
+    "critic_loss": -3.7287667274475096,
+    "generator_loss": 3.2309337615966798,
+    "gradient_penalty": 0.028141207993030548,
+    "composition_loss": 0.015405803732573987,
+    "hydrophobic_run_loss": 0.00020837624178966508
+  },
+  {
+    "epoch": 136,
+    "temperature": 0.5469798657718121,
+    "critic_loss": -3.63889217376709,
+    "generator_loss": 3.338368606567383,
+    "gradient_penalty": 0.043111296370625496,
+    "composition_loss": 0.015713170729577543,
+    "hydrophobic_run_loss": 0.00021913320670137183
+  },
+  {
+    "epoch": 137,
+    "temperature": 0.5436241610738255,
+    "critic_loss": -3.5266185283660887,
+    "generator_loss": 3.431261157989502,
+    "gradient_penalty": 0.03861148916184902,
+    "composition_loss": 0.014977858401834965,
+    "hydrophobic_run_loss": 0.0002638926729559898
+  },
+  {
+    "epoch": 138,
+    "temperature": 0.5402684563758389,
+    "critic_loss": -3.7427327632904053,
+    "generator_loss": 3.531037425994873,
+    "gradient_penalty": 0.029182294756174086,
+    "composition_loss": 0.014790032245218753,
+    "hydrophobic_run_loss": 0.0002645842658239417
+  },
+  {
+    "epoch": 139,
+    "temperature": 0.5369127516778524,
+    "critic_loss": -3.6765453815460205,
+    "generator_loss": 3.5679619312286377,
+    "gradient_penalty": 0.036584264039993285,
+    "composition_loss": 0.015350179001688957,
+    "hydrophobic_run_loss": 0.00015982095792423933
+  },
+  {
+    "epoch": 140,
+    "temperature": 0.5335570469798658,
+    "critic_loss": -3.5296804904937744,
+    "generator_loss": 3.5531993865966798,
+    "gradient_penalty": 0.0456654965877533,
+    "composition_loss": 0.014476856961846352,
+    "hydrophobic_run_loss": 0.00015968331026670058
+  },
+  {
+    "epoch": 141,
+    "temperature": 0.5302013422818792,
+    "critic_loss": -3.61156907081604,
+    "generator_loss": 3.6007468700408936,
+    "gradient_penalty": 0.03133864030241966,
+    "composition_loss": 0.01414911523461342,
+    "hydrophobic_run_loss": 0.00020752199634443969
+  },
+  {
+    "epoch": 142,
+    "temperature": 0.5268456375838926,
+    "critic_loss": -3.4408567905426026,
+    "generator_loss": 3.5646173477172853,
+    "gradient_penalty": 0.038732293993234634,
+    "composition_loss": 0.013601407967507839,
+    "hydrophobic_run_loss": 0.0003939114907552721
+  },
+  {
+    "epoch": 143,
+    "temperature": 0.5234899328859061,
+    "critic_loss": -3.4501647472381594,
+    "generator_loss": 3.8340900421142576,
+    "gradient_penalty": 0.04470970258116722,
+    "composition_loss": 0.013811171799898148,
+    "hydrophobic_run_loss": 0.00016248647589236497
+  },
+  {
+    "epoch": 144,
+    "temperature": 0.5201342281879195,
+    "critic_loss": -3.508547830581665,
+    "generator_loss": 3.677021598815918,
+    "gradient_penalty": 0.02827910743653774,
+    "composition_loss": 0.013529880903661251,
+    "hydrophobic_run_loss": 0.00015000347266322934
+  },
+  {
+    "epoch": 145,
+    "temperature": 0.5167785234899329,
+    "critic_loss": -3.573198413848877,
+    "generator_loss": 3.8340780258178713,
+    "gradient_penalty": 0.04112309589982033,
+    "composition_loss": 0.014611248485744,
+    "hydrophobic_run_loss": 0.0003288004110800102
+  },
+  {
+    "epoch": 146,
+    "temperature": 0.5134228187919463,
+    "critic_loss": -3.5993870735168456,
+    "generator_loss": 3.922996187210083,
+    "gradient_penalty": 0.03746920563280583,
+    "composition_loss": 0.01445875745266676,
+    "hydrophobic_run_loss": 9.720819653011859e-05
+  },
+  {
+    "epoch": 147,
+    "temperature": 0.5100671140939597,
+    "critic_loss": -3.5148245334625243,
+    "generator_loss": 3.8105148315429687,
+    "gradient_penalty": 0.028616875782608985,
+    "composition_loss": 0.013511535711586475,
+    "hydrophobic_run_loss": 0.0003380548867426114
+  },
+  {
+    "epoch": 148,
+    "temperature": 0.5067114093959731,
+    "critic_loss": -3.472183036804199,
+    "generator_loss": 3.7880264282226563,
+    "gradient_penalty": 0.038158437609672545,
+    "composition_loss": 0.013689292781054973,
+    "hydrophobic_run_loss": 0.00016611350074526853
+  },
+  {
+    "epoch": 149,
+    "temperature": 0.5033557046979866,
+    "critic_loss": -3.465515899658203,
+    "generator_loss": 3.9795318126678465,
+    "gradient_penalty": 0.03735187612473965,
+    "composition_loss": 0.013447172194719314,
+    "hydrophobic_run_loss": 0.0001432242395821959
+  },
+  {
+    "epoch": 150,
+    "temperature": 0.5,
+    "critic_loss": -3.5348722457885744,
+    "generator_loss": 3.833408308029175,
+    "gradient_penalty": 0.028455834463238718,
+    "composition_loss": 0.013453977182507515,
+    "hydrophobic_run_loss": 0.0001931620186951477
+  }
+]
