@@ -954,9 +954,9 @@ vs.
 - [忠实度与生成质量评价改进](./GV02-01_fidelity_and_generation_evaluation_improvement.md)
 - [当前已完成内容](./GV02-01_2026-09-10完成内容.md)
 - [流水线任务计划](./GV02-01_蓝藻GvpA序列生成_流水线版两周任务计划_2026-09-06至09-19.md)
-- [统一评价器](./gvpa-sequence-generation/evaluation/evaluate_all.py)
-- [主数据集冻结报告](./gvpa-sequence-generation/data/processed/dataset_v1/dataset_report.md)
-- [辅助预训练集报告](./gvpa-sequence-generation/data/processed/aux_pan_gvpa_v1/dataset_report.md)
+- [统一评价器](../../gvpa-sequence-generation/evaluation/evaluate_all.py)
+- [主数据集冻结报告](../../gvpa-sequence-generation/data/processed/dataset_v1/dataset_report.md)
+- [辅助预训练集报告](../../gvpa-sequence-generation/data/processed/aux_pan_gvpa_v1/dataset_report.md)
 
 ## 23. 延伸参考方向
 

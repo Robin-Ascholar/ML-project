@@ -237,11 +237,10 @@ t-SNE 主要用于可视化，不宜把二维图上的距离当成严格的生�
 
 ## 10. 参考的本地项目文档
 
-- [项目选题与实践指南](./project-pool(2).pdf)
+- [项目选题与实践指南](<../../project-pool(2).pdf>)
 - [GV02-01 两周任务计划](./GV02-01_蓝藻GvpA序列生成_流水线版两周任务计划_2026-09-06至09-19.md)
 - [当前已完成内容](./GV02-01_2026-09-10完成内容.md)
-- [dataset_v1 冻结报告](./gvpa-sequence-generation/data/processed/dataset_v1/dataset_report.md)
-- [GvpA MSA 质量报告](./gvpa-sequence-generation/data/processed/dataset_v1/audit/msa_report.md)
-- [profile 判定报告](./gvpa-sequence-generation/data/processed/dataset_v1/audit/profile_review_report.md)
-- [当前评价器实现](./gvpa-sequence-generation/evaluation/evaluate_all.py)
-
+- [dataset_v1 冻结报告](../../gvpa-sequence-generation/data/processed/dataset_v1/dataset_report.md)
+- [GvpA MSA 质量报告](../../gvpa-sequence-generation/data/processed/dataset_v1/audit/msa_report.md)
+- [profile 判定报告](../../gvpa-sequence-generation/data/processed/dataset_v1/audit/profile_review_report.md)
+- [当前评价器实现](../../gvpa-sequence-generation/evaluation/evaluate_all.py)

@@ -499,8 +499,8 @@ t-SNE/UMAP 主要用于可视化，二维距离不能直接作为严格生物学
 - [序列相似度与约束评价](./GV02-01_sequence_similarity_and_constraints.md)
 - [当前已完成内容](./GV02-01_2026-09-10完成内容.md)
 - [两周流水线任务计划](./GV02-01_蓝藻GvpA序列生成_流水线版两周任务计划_2026-09-06至09-19.md)
-- [统一评价器](./gvpa-sequence-generation/evaluation/evaluate_all.py)
-- [主数据集冻结报告](./gvpa-sequence-generation/data/processed/dataset_v1/dataset_report.md)
-- [MSA 报告](./gvpa-sequence-generation/data/processed/dataset_v1/audit/msa_report.md)
-- [profile 复核报告](./gvpa-sequence-generation/data/processed/dataset_v1/audit/profile_review_report.md)
+- [统一评价器](../../gvpa-sequence-generation/evaluation/evaluate_all.py)
+- [主数据集冻结报告](../../gvpa-sequence-generation/data/processed/dataset_v1/dataset_report.md)
+- [MSA 报告](../../gvpa-sequence-generation/data/processed/dataset_v1/audit/msa_report.md)
+- [profile 复核报告](../../gvpa-sequence-generation/data/processed/dataset_v1/audit/profile_review_report.md)
 

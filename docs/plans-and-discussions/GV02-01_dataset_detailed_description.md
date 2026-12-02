@@ -34,7 +34,7 @@ gvpa-sequence-generation/data/processed/
 gvpa-sequence-generation/data/processed/dataset_v1/
 ```
 
-冻结报告见：[dataset_report.md](./gvpa-sequence-generation/data/processed/dataset_v1/dataset_report.md)
+冻结报告见：[dataset_report.md](../../gvpa-sequence-generation/data/processed/dataset_v1/dataset_report.md)
 
 ### 2.1 基本规模
 
@@ -323,7 +323,7 @@ vs.
 
 ## 11. train/valid/test 划分
 
-划分报告见：[split_report.md](./gvpa-sequence-generation/data/processed/dataset_v1/audit/split_report.md)
+划分报告见：[split_report.md](../../gvpa-sequence-generation/data/processed/dataset_v1/audit/split_report.md)
 
 最终划分为：
 
@@ -411,7 +411,7 @@ MSA 中的保守性不应只理解为每一列必须是同一个氨基酸，也�
 gvpa-sequence-generation/data/processed/aux_pan_gvpa_v1/
 ```
 
-报告见：[aux_pan_gvpa_v1 dataset_report.md](./gvpa-sequence-generation/data/processed/aux_pan_gvpa_v1/dataset_report.md)
+报告见：[aux_pan_gvpa_v1 dataset_report.md](../../gvpa-sequence-generation/data/processed/aux_pan_gvpa_v1/dataset_report.md)
 
 ### 14.1 数据规模
 
@@ -662,7 +662,7 @@ identity 越低通常表示越新，但不代表功能越好。95% 是项目操�
 
 ## 18. 当前 evaluator 指标和已有结果
 
-当前实现文件为：[evaluate_all.py](./gvpa-sequence-generation/evaluation/evaluate_all.py)。已经实现的指标包括：
+当前实现文件为：[evaluate_all.py](../../gvpa-sequence-generation/evaluation/evaluate_all.py)。已经实现的指标包括：
 
 - `legal_char_rate`；
 - `length_in_train_range_rate`；
@@ -846,13 +846,13 @@ identity 越低通常表示越新，但不代表功能越好。95% 是项目操�
 
 ## 23. 相关文件
 
-- [主数据集冻结报告](./gvpa-sequence-generation/data/processed/dataset_v1/dataset_report.md)
-- [清洗报告](./gvpa-sequence-generation/data/processed/dataset_v1/audit/cleaning_report.md)
-- [覆盖审计](./gvpa-sequence-generation/data/processed/dataset_v1/audit/coverage_audit_report.md)
-- [profile 复核报告](./gvpa-sequence-generation/data/processed/dataset_v1/audit/profile_review_report.md)
-- [MSA 报告](./gvpa-sequence-generation/data/processed/dataset_v1/audit/msa_report.md)
-- [聚类报告](./gvpa-sequence-generation/data/processed/dataset_v1/audit/clustering_report.md)
-- [划分报告](./gvpa-sequence-generation/data/processed/dataset_v1/audit/split_report.md)
-- [辅助预训练集报告](./gvpa-sequence-generation/data/processed/aux_pan_gvpa_v1/dataset_report.md)
-- [辅助集训练说明](./gvpa-sequence-generation/data/processed/aux_pan_gvpa_v1/training_recipe.md)
-- [数据清洗与流水线 README](./gvpa-sequence-generation/README.md)
+- [主数据集冻结报告](../../gvpa-sequence-generation/data/processed/dataset_v1/dataset_report.md)
+- [清洗报告](../../gvpa-sequence-generation/data/processed/dataset_v1/audit/cleaning_report.md)
+- [覆盖审计](../../gvpa-sequence-generation/data/processed/dataset_v1/audit/coverage_audit_report.md)
+- [profile 复核报告](../../gvpa-sequence-generation/data/processed/dataset_v1/audit/profile_review_report.md)
+- [MSA 报告](../../gvpa-sequence-generation/data/processed/dataset_v1/audit/msa_report.md)
+- [聚类报告](../../gvpa-sequence-generation/data/processed/dataset_v1/audit/clustering_report.md)
+- [划分报告](../../gvpa-sequence-generation/data/processed/dataset_v1/audit/split_report.md)
+- [辅助预训练集报告](../../gvpa-sequence-generation/data/processed/aux_pan_gvpa_v1/dataset_report.md)
+- [辅助集训练说明](../../gvpa-sequence-generation/data/processed/aux_pan_gvpa_v1/training_recipe.md)
+- [数据清洗与流水线 README](../../gvpa-sequence-generation/README.md)
