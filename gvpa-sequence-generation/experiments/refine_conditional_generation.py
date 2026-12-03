@@ -19,13 +19,15 @@ from experiments.conditional_design import CONDITIONS, NEUTRAL_ID, assignments, 
 from src.data.dataset import ProteinTokenizer
 from src.fasta import FastaRecord, read_fasta, write_fasta
 from src.models.conditional_lstm import ConditionalLSTMGenerator
+from src.checkpoints import load_checkpoint
+from src.provenance import verify_source_hash
 
 SAMPLE_SEEDS = (42, 17, 29)
 GUIDANCE = (1.0, 2.0)
 
 
 def load_model(path, device):
-    saved = torch.load(path, map_location="cpu", weights_only=False)
+    saved = load_checkpoint(path, map_location="cpu")
     config = saved["source_args"]
     tokenizer = ProteinTokenizer.from_json(ROOT / "configs/tokenizer.json")
     model = ConditionalLSTMGenerator(len(tokenizer.token_to_id), tokenizer.pad_id,
@@ -87,7 +89,7 @@ def main():
     parser.add_argument("--source", type=Path, default=ROOT / "runs/conditional_generation_20261201")
     parser.add_argument("--output", type=Path, default=ROOT / "runs/conditional_refinement_20261202")
     parser.add_argument("--device", default="cuda")
-    parser.add_argument("--esm-model", type=Path, default=Path("/home/robin/.cache/huggingface/hub/models--facebook--esm2_t6_8M_UR50D/snapshots/c731040fcd8d73dceaa04b0a8e6329b345b0f5df"))
+    parser.add_argument("--esm-model", type=Path, required=True, help="Local frozen ESM2 directory; no machine-specific default")
     args = parser.parse_args()
     os.chdir(ROOT)
     torch.set_num_threads(4)
@@ -97,8 +99,7 @@ def main():
     source_protocol = json.loads((args.source / "protocol.json").read_text())
     for section in ["source_sha256", "implementation_sha256"]:
         for path, digest in source_protocol[section].items():
-            if sha(ROOT / path) != digest:
-                raise RuntimeError(f"Original experiment input changed: {path}")
+            verify_source_hash(path, digest)
     checkpoints = sorted({(ROOT / Path(r["generated"])).parent / "checkpoint.pt" for r in old})
     source_files = checkpoints + profiles + [ROOT / "data/processed/dataset_v1/all.fasta", ROOT / "data/processed/dataset_v1/metadata.csv",
         args.source / "analysis/condition_auditor.joblib", Path(__file__).resolve()]

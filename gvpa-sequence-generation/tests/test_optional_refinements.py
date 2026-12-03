@@ -139,10 +139,12 @@ class SavedRefinementTests(unittest.TestCase):
                     self.assertAlmostEqual(float(row[new_metric]), float(original[old_metric]))
         metadata = json.loads((self.suite / "analysis/metadata.json").read_text())
         for path, digest in metadata["input_sha256"].items():
-            self.assertEqual(sha(ROOT / path), digest)
+            from src.provenance import verify_source_hash
+            verify_source_hash(path, digest)
         protocol = json.loads((self.suite / "protocol.json").read_text())
         for path, digest in protocol["source_sha256"].items():
-            self.assertEqual(sha(ROOT / path), digest)
+            from src.provenance import verify_source_hash
+            verify_source_hash(path, digest)
 
     def test_hierarchical_mean_and_std(self):
         def rows(name):

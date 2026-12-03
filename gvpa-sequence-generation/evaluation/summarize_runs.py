@@ -9,6 +9,12 @@ from typing import Any
 
 
 SUMMARY_FIELDS = [
+    "schema_version",
+    "novelty_protocol",
+    "novelty_reference_scope",
+    "coverage_threshold",
+    "strict_novel_rate_valid_only",
+    "strict_novel_yield_raw",
     "run_id",
     "n_generated",
     "legal_char_rate",

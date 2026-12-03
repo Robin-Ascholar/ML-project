@@ -16,6 +16,7 @@ except ModuleNotFoundError as exc:  # pragma: no cover
 from src.data.dataset import ProteinTokenizer
 from src.fasta import FastaRecord, read_fasta, write_fasta
 from src.models.vae import SequenceVAE
+from src.checkpoints import load_checkpoint
 
 
 def parse_args() -> argparse.Namespace:
@@ -51,7 +52,7 @@ def main() -> None:
     max_len = args.max_len if args.max_len is not None else max(train_lengths)
     if min_len < 1 or min_len > max_len:
         raise SystemExit("--min-len must be at least 1 and no greater than --max-len")
-    checkpoint = torch.load(args.checkpoint, map_location=args.device)
+    checkpoint = load_checkpoint(args.checkpoint, map_location=args.device)
     train_args = checkpoint.get("args", {})
     model = SequenceVAE(
         vocab_size=len(tokenizer.token_to_id),

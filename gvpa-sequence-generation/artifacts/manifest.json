@@ -1,0 +1,1001 @@
+{
+  "schema": "artifact_inventory_v1",
+  "date": "2026-12-03",
+  "files": {
+    "GV02-01_GvpA_StyleC_Academic_PPT.pptx": {
+      "sha256": "15b0223dea08d874fb57ae4ede471710672c82f66b36925f6445e9b83b776438",
+      "bytes": 9113841,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [],
+      "role": "published_experiment_artifact"
+    },
+    "GV02-01_GvpA_StyleC_Academic_PPT_可编辑还原版.pptx": {
+      "sha256": "e409963a350aa2d330ac1d25a60c511c79061039f8ba3ee6e564921f40048ce3",
+      "bytes": 10669905,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [],
+      "role": "published_experiment_artifact"
+    },
+    "gv/gv/recognition/data/gvp/gvpa/GvpA_sequences.json": {
+      "sha256": "c7f6f005d71719a540f7aa4743632f0ee6c03a63624fb4c138c76eae9062a4c1",
+      "bytes": 11672023,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [],
+      "role": "published_experiment_artifact"
+    },
+    "gv/gv/recognition/data/gvp/gvpg/GvpG_sequences.json": {
+      "sha256": "2dd2b559640ef52510fb999806165d4ebbdeb5f7f4634c4ea52951629649a830",
+      "bytes": 6694394,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [],
+      "role": "published_experiment_artifact"
+    },
+    "gv/gv/recognition/data/gvp/gvpj/GvpJ_sequences.json": {
+      "sha256": "6e14919d2491d1954747a5724b7d8088943ccffe1cf614bb39417165a5ff6af7",
+      "bytes": 19576373,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [],
+      "role": "published_experiment_artifact"
+    },
+    "gv/gv/recognition/data/gvp/gvpn/GvpN_sequences.json": {
+      "sha256": "cdfafaed189fc75dbbc25dc67ac8ae61c65f2870c768a305e65612f5f70032df",
+      "bytes": 6605033,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [],
+      "role": "published_experiment_artifact"
+    },
+    "gv/gv/recognition/data/gvp/gvpo/GvpO_sequences.json": {
+      "sha256": "da582365a389e8a2da0ae817a467f97e9e2439a362dcdc4ea92f63ee98add80f",
+      "bytes": 9598758,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [],
+      "role": "published_experiment_artifact"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/analysis/embeddings.npz": {
+      "sha256": "1578c9e62c89652da3daacbe7b6354ebce92266a2b19100a1002652ec1d41195",
+      "bytes": 1870065,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json"
+      ],
+      "role": "published_experiment_artifact"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/budget_control/LSTM_aux_budget_pre_seed123/checkpoint.pt": {
+      "sha256": "5b0aba0537b8f47341e016310b0637a04f9117d5ccd35d469de01c2842a52c13",
+      "bytes": 950389,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/budget_control/LSTM_aux_budget_pre_seed123/train_log.json",
+        "gvpa-sequence-generation/runs/closure_20261125/budget_control/protocol.json",
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/budget_control/LSTM_aux_budget_pre_seed42/checkpoint.pt": {
+      "sha256": "d4d0038a2e2d9a535dce4a715547db477bb4a9f6cf7d4634ed9e51a8fb6c0b18",
+      "bytes": 950389,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/budget_control/LSTM_aux_budget_pre_seed42/train_log.json",
+        "gvpa-sequence-generation/runs/closure_20261125/budget_control/protocol.json",
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/budget_control/LSTM_aux_budget_pre_seed7/checkpoint.pt": {
+      "sha256": "c04a661bf18825410ba0ef2cc393dd42e4a4c6aaac879b5fc63a9ac81c5abaab",
+      "bytes": 950389,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/budget_control/LSTM_aux_budget_pre_seed7/train_log.json",
+        "gvpa-sequence-generation/runs/closure_20261125/budget_control/protocol.json",
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/budget_control/LSTM_aux_budget_seed123/checkpoint.pt": {
+      "sha256": "27410a268739bfce10a396767965356239635c12e653f5724b63c5c04d20cd1f",
+      "bytes": 950133,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/budget_control/LSTM_aux_budget_seed123/train_log.json",
+        "gvpa-sequence-generation/runs/closure_20261125/budget_control/protocol.json",
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/budget_control/LSTM_aux_budget_seed42/checkpoint.pt": {
+      "sha256": "34e975a1729f3269ca1571c6344df26ad2a1ad737f916c94306d8abfd320e666",
+      "bytes": 950133,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/budget_control/LSTM_aux_budget_seed42/train_log.json",
+        "gvpa-sequence-generation/runs/closure_20261125/budget_control/protocol.json",
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/budget_control/LSTM_aux_budget_seed7/checkpoint.pt": {
+      "sha256": "94e0cb61efa508dd522768d04a83a941560fef90401049ba881dcad3bc6f9bc2",
+      "bytes": 950133,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/budget_control/LSTM_aux_budget_seed7/train_log.json",
+        "gvpa-sequence-generation/runs/closure_20261125/budget_control/protocol.json",
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/budget_control/LSTM_blue_budget_pre_seed123/checkpoint.pt": {
+      "sha256": "f7dc2a00d11eb44e6fa240a070d6f81349445710fde1a2fbf6d352a9ac9615dc",
+      "bytes": 950389,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/budget_control/LSTM_blue_budget_pre_seed123/train_log.json",
+        "gvpa-sequence-generation/runs/closure_20261125/budget_control/protocol.json",
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/budget_control/LSTM_blue_budget_pre_seed42/checkpoint.pt": {
+      "sha256": "bb5ca3005d14cf04a70a11fb5af5b93e4292464354902855eb26e7d3a36fd4ec",
+      "bytes": 950389,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/budget_control/LSTM_blue_budget_pre_seed42/train_log.json",
+        "gvpa-sequence-generation/runs/closure_20261125/budget_control/protocol.json",
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/budget_control/LSTM_blue_budget_pre_seed7/checkpoint.pt": {
+      "sha256": "daf8497265e1bdfe1c9f364b6e84e31bd59e84657f9dd1fa9b1a6ce0881cc106",
+      "bytes": 950389,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/budget_control/LSTM_blue_budget_pre_seed7/train_log.json",
+        "gvpa-sequence-generation/runs/closure_20261125/budget_control/protocol.json",
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/budget_control/LSTM_blue_budget_seed123/checkpoint.pt": {
+      "sha256": "770b92ea4071203a2378f5bce48ddc50bb138e8246e27d24adf41ababdb44eeb",
+      "bytes": 950133,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/budget_control/LSTM_blue_budget_seed123/train_log.json",
+        "gvpa-sequence-generation/runs/closure_20261125/budget_control/protocol.json",
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/budget_control/LSTM_blue_budget_seed42/checkpoint.pt": {
+      "sha256": "dbee8aa68cac400c1cb6e36f2d7efed9eba0b4e6d614ba835a067261889eab66",
+      "bytes": 950133,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/budget_control/LSTM_blue_budget_seed42/train_log.json",
+        "gvpa-sequence-generation/runs/closure_20261125/budget_control/protocol.json",
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/budget_control/LSTM_blue_budget_seed7/checkpoint.pt": {
+      "sha256": "fce877d5a7cc7be772292207d85534eefc5c09f24b698e5776a645af3606ba62",
+      "bytes": 950133,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/budget_control/LSTM_blue_budget_seed7/train_log.json",
+        "gvpa-sequence-generation/runs/closure_20261125/budget_control/protocol.json",
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/final_analysis/embeddings.npz": {
+      "sha256": "08896afb4c3a30111578add8c2968eae9acae0566e4814df89aeae4f0d0bc111",
+      "bytes": 2285838,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json"
+      ],
+      "role": "published_experiment_artifact"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/gan_seed123/checkpoint.pt": {
+      "sha256": "d8d5c5f1c5aeda340f819b1afdd512dc284324e460bc188234533c30ebfd2ccb",
+      "bytes": 6281717,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/gan_seed123/train_log.json",
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/gan_seed42/checkpoint.pt": {
+      "sha256": "3f32536c2bc83bd1e0463391fabbbd3b2d3a00a53dd6cb12c19bbe08dba801fc",
+      "bytes": 6281717,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/gan_seed42/train_log.json",
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/gan_seed7/checkpoint.pt": {
+      "sha256": "500cc725998fd12753678d10150f7d41274b3b28be49a6b3b3c4a9f45abd7f70",
+      "bytes": 6281717,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/gan_seed7/train_log.json",
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/lstm_no_pretrain_seed123/checkpoint.pt": {
+      "sha256": "a903aa9c18c355aebed11f504c68aacf3dc9e51e1d234226bdea0da3811b34fc",
+      "bytes": 950069,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/lstm_no_pretrain_seed123/train_log.json",
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/lstm_no_pretrain_seed42/checkpoint.pt": {
+      "sha256": "517ca6906de8d653ff0f3fa603ff9adfbe355200fcc51859627b7e503eb0ae06",
+      "bytes": 950069,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/lstm_no_pretrain_seed42/train_log.json",
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/lstm_no_pretrain_seed7/checkpoint.pt": {
+      "sha256": "53399e5a12c48fa218edf1e2830b4fd0c3c63c614ccf37ed3fa1c256ae92919f",
+      "bytes": 950069,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/lstm_no_pretrain_seed7/train_log.json",
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/lstm_pretrain_seed123/checkpoint.pt": {
+      "sha256": "d12cf9cf15bc329b8cd5ed894d668b18f410f5f7a6f1f09a778d16ea831bdb59",
+      "bytes": 950069,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/lstm_pretrain_seed123/train_log.json",
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/lstm_pretrain_seed42/checkpoint.pt": {
+      "sha256": "c9996e9172129a93e786bb351b37b92502e0224ae15e2cbc4472c52300d76d5c",
+      "bytes": 950197,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/lstm_pretrain_seed42/train_log.json",
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/lstm_pretrain_seed7/checkpoint.pt": {
+      "sha256": "db051d2848e72b6920fae9f579aa7418b170fd59aacca9fcae311b146c7812fe",
+      "bytes": 950389,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/lstm_pretrain_seed7/train_log.json",
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/lstm_seed123/checkpoint.pt": {
+      "sha256": "8ebdea25dac34ba73d64f45b3fb4f7cfecc126af070c6a12ab0fbe8c13985ac4",
+      "bytes": 949557,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/lstm_seed123/train_log.json",
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/lstm_seed42/checkpoint.pt": {
+      "sha256": "ee87edd830c0ba057e4c1bfcc7ac62940aa5a2cbfb835e2936c8051b1861affa",
+      "bytes": 949621,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/lstm_seed42/train_log.json",
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/lstm_seed7/checkpoint.pt": {
+      "sha256": "1e91199e98764ca88ddfe5b8444f1924643dd9fdab0824afac5e67439971cc67",
+      "bytes": 949621,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/lstm_seed7/train_log.json",
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/vae_seed123/checkpoint.pt": {
+      "sha256": "606f52e597114db5c83d81aec8b49184b68f24fec3b5ae30b67b212e3e91f5c9",
+      "bytes": 730549,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json",
+        "gvpa-sequence-generation/runs/closure_20261125/vae_seed123/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/vae_seed42/checkpoint.pt": {
+      "sha256": "e9cfb4303da471b20b30b94606981943a2ace0f96c4f0775ab268ee3ee9345f3",
+      "bytes": 730549,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json",
+        "gvpa-sequence-generation/runs/closure_20261125/vae_seed42/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/closure_20261125/vae_seed7/checkpoint.pt": {
+      "sha256": "e9a84f73ee583db453e954cd3f03de075717c2baea81c3cc192164ac8bb9f91a",
+      "bytes": 730549,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/closure_20261125/protocol.json",
+        "gvpa-sequence-generation/runs/closure_20261125/vae_seed7/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/conditional_generation_20261201/conditional_seed123/checkpoint.pt": {
+      "sha256": "a1c82d2ad85a62019cd6e1c82de3c9cc4e53539b201b25c4061aa159fd552995",
+      "bytes": 954938,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/conditional_generation_20261201/conditional_seed123/train_log.json",
+        "gvpa-sequence-generation/runs/conditional_generation_20261201/protocol.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/conditional_generation_20261201/conditional_seed42/checkpoint.pt": {
+      "sha256": "bf6c97ff6bcd8c8c88f6b6d53a34927408e2e20ee7bdba985db9195a03dd954f",
+      "bytes": 954938,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/conditional_generation_20261201/conditional_seed42/train_log.json",
+        "gvpa-sequence-generation/runs/conditional_generation_20261201/protocol.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/conditional_generation_20261201/conditional_seed7/checkpoint.pt": {
+      "sha256": "1d04bf4ccf2cf8898dd109e32db89258eb197f12ba0c87644fd1b4211fdd7316",
+      "bytes": 954938,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/conditional_generation_20261201/conditional_seed7/train_log.json",
+        "gvpa-sequence-generation/runs/conditional_generation_20261201/protocol.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/conditional_generation_20261201/shuffled_condition_seed123/checkpoint.pt": {
+      "sha256": "4942e379c4d90043aa1f304ac064b58e8e8a649e46552b764489bbadc4c4492d",
+      "bytes": 954938,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/conditional_generation_20261201/protocol.json",
+        "gvpa-sequence-generation/runs/conditional_generation_20261201/shuffled_condition_seed123/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/conditional_generation_20261201/shuffled_condition_seed42/checkpoint.pt": {
+      "sha256": "d6bebf52856739207f42324cc00c3d8532355a83b8ca50fcba05738cb5b35692",
+      "bytes": 954938,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/conditional_generation_20261201/protocol.json",
+        "gvpa-sequence-generation/runs/conditional_generation_20261201/shuffled_condition_seed42/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/conditional_generation_20261201/shuffled_condition_seed7/checkpoint.pt": {
+      "sha256": "57447986a98b430784ff6e9acb5babc95ae9b87a515d7aa0ba7365d39b3d8927",
+      "bytes": 954938,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/conditional_generation_20261201/protocol.json",
+        "gvpa-sequence-generation/runs/conditional_generation_20261201/shuffled_condition_seed7/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/conditional_generation_20261201/unconditional_seed123/checkpoint.pt": {
+      "sha256": "5b4eb2abed370155aa4051c603626e199619fb758528278785923e7f4f091cf0",
+      "bytes": 954938,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/conditional_generation_20261201/protocol.json",
+        "gvpa-sequence-generation/runs/conditional_generation_20261201/unconditional_seed123/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/conditional_generation_20261201/unconditional_seed42/checkpoint.pt": {
+      "sha256": "6774cd765a75817a05e025d8e2878103b1d51892d09fb4205f3061f21f9eb82d",
+      "bytes": 954938,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/conditional_generation_20261201/protocol.json",
+        "gvpa-sequence-generation/runs/conditional_generation_20261201/unconditional_seed42/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/conditional_generation_20261201/unconditional_seed7/checkpoint.pt": {
+      "sha256": "61f28055f0ef397a3a4c6a75ad689f244d28a6920c26c023c308f8760f578c2f",
+      "bytes": 954938,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/conditional_generation_20261201/protocol.json",
+        "gvpa-sequence-generation/runs/conditional_generation_20261201/unconditional_seed7/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/conditional_refinement_20261202/embeddings.npz": {
+      "sha256": "98979a39b03d7d247236f2685df71eef4988064eb10d954939463db73757f74c",
+      "bytes": 3740470,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/conditional_refinement_20261202/protocol.json"
+      ],
+      "role": "published_experiment_artifact"
+    },
+    "gvpa-sequence-generation/runs/core_closure_v1/additional_scoring/embeddings.npz": {
+      "sha256": "bfda1f73c043b00c4a1e699812652bb331c072c5bdf333569d65dd7c4a4020a9",
+      "bytes": 3296145,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/core_closure_v1/design.json",
+        "gvpa-sequence-generation/runs/core_closure_v1/training_metadata.json"
+      ],
+      "role": "published_experiment_artifact"
+    },
+    "gvpa-sequence-generation/runs/core_closure_v1/embeddings.npz": {
+      "sha256": "f12a907210995ed3073969974c40aa6b40ebad306deb2db3d3a796a2fe4ba15f",
+      "bytes": 8817475,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/core_closure_v1/design.json",
+        "gvpa-sequence-generation/runs/core_closure_v1/training_metadata.json"
+      ],
+      "role": "published_experiment_artifact"
+    },
+    "gvpa-sequence-generation/runs/core_closure_v1/lstm/aux_pretrain_seed123/checkpoint.pt": {
+      "sha256": "87e00081c498bd3ed8ea8493a75611fbcd6335c0b77b6cd8565610fe474896b0",
+      "bytes": 952290,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/core_closure_v1/design.json",
+        "gvpa-sequence-generation/runs/core_closure_v1/training_metadata.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/core_closure_v1/lstm/aux_pretrain_seed42/checkpoint.pt": {
+      "sha256": "e3439c86582c935562a00943b43f16e603e9cc80db583e3b9ae1ea4725f70a9e",
+      "bytes": 952290,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/core_closure_v1/design.json",
+        "gvpa-sequence-generation/runs/core_closure_v1/training_metadata.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/core_closure_v1/lstm/aux_pretrain_seed7/checkpoint.pt": {
+      "sha256": "8368dc832c583fa7d2062f6edc1a972e12ec595134271aaeefb1b640dc225ebf",
+      "bytes": 952290,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/core_closure_v1/design.json",
+        "gvpa-sequence-generation/runs/core_closure_v1/training_metadata.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/core_closure_v1/lstm/blue_compute_control_seed123/checkpoint.pt": {
+      "sha256": "b4a695740edd64606524838b99bb1bd8d24962125b697bdcc8d439b6bde5bfd8",
+      "bytes": 952290,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/core_closure_v1/design.json",
+        "gvpa-sequence-generation/runs/core_closure_v1/training_metadata.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/core_closure_v1/lstm/blue_compute_control_seed42/checkpoint.pt": {
+      "sha256": "833680e216858e6b8cd86b903a4caf434896311019628617707780d8068890de",
+      "bytes": 952290,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/core_closure_v1/design.json",
+        "gvpa-sequence-generation/runs/core_closure_v1/training_metadata.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/core_closure_v1/lstm/blue_compute_control_seed7/checkpoint.pt": {
+      "sha256": "182566ff427b9832d53e0918b76f554d9b8f17a65ea833eb14839eecfbb02808",
+      "bytes": 952290,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/core_closure_v1/design.json",
+        "gvpa-sequence-generation/runs/core_closure_v1/training_metadata.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/core_closure_v1/lstm/no_pretrain_seed123/checkpoint.pt": {
+      "sha256": "02abc53928f6d3c40f7724788850fc62916be58d1f72c740fcd64d7cefbe263d",
+      "bytes": 952290,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/core_closure_v1/design.json",
+        "gvpa-sequence-generation/runs/core_closure_v1/training_metadata.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/core_closure_v1/lstm/no_pretrain_seed42/checkpoint.pt": {
+      "sha256": "00524429817c88c677accf6dd7138f4a79d9dcfc94922953f6c98efcc5e0316b",
+      "bytes": 952290,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/core_closure_v1/design.json",
+        "gvpa-sequence-generation/runs/core_closure_v1/training_metadata.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/core_closure_v1/lstm/no_pretrain_seed7/checkpoint.pt": {
+      "sha256": "b8b60effa937886f9630e8751dbf32eb6a02f92df960d305c292f3e6b030a7d5",
+      "bytes": 952290,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/core_closure_v1/design.json",
+        "gvpa-sequence-generation/runs/core_closure_v1/training_metadata.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/diversity/lstm_30ep/checkpoint.pt": {
+      "sha256": "437b8a75d0e781151f4c09e98cc9c39aedc29ada90f5a2cda3a76aa753bc76ec",
+      "bytes": 948264,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/diversity/lstm_30ep/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/diversity/vae_beta0.01_30ep/checkpoint.pt": {
+      "sha256": "3aebd133899237973879ac37fd3c4fc87e3de5f80cdb61f34b81e3dc1d29cc16",
+      "bytes": 724578,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/diversity/vae_beta0.01_30ep/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/formal_gan_100ep_seed42/checkpoint.pt": {
+      "sha256": "e4671bea0340ab5c72fe8338320fb086fa9aa99f73b4d1bae6c3d83caf16f10a",
+      "bytes": 6276194,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/formal_gan_100ep_seed42/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/formal_lstm_50ep_seed42/checkpoint.pt": {
+      "sha256": "9c2857298eb92f90dc6e3c342cab9270c94f5a5b0060ba1228a6f3124410fcfd",
+      "bytes": 949307,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/formal_lstm_50ep_seed42/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/formal_vae_50ep_seed42/checkpoint.pt": {
+      "sha256": "a9538dddb94c5ab85ef376a7cb16a3c5918aad3f2acdd629293bed0c60f6a2a4",
+      "bytes": 729077,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/formal_vae_50ep_seed42/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/local_gpu_lstm_5ep_seed42/checkpoint.pt": {
+      "sha256": "b19330fea75277503c9db9fb8483aed54c8f5e69b283b9de3ef98b23c80762e1",
+      "bytes": 947963,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/local_gpu_lstm_5ep_seed42/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/opt_gan_composition_hydro_seed42/checkpoint.pt": {
+      "sha256": "f0e80e7da0e8a5dfdb937b687ccdb6675201fdc85d7a0b9789776762dc83d6ed",
+      "bytes": 6281314,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/opt_gan_composition_hydro_seed42/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/opt_lstm_pretrain_finetune_seed42/checkpoint.pt": {
+      "sha256": "da2045c2a83305bcf64a3facf8b0de3eb567ab3687f1a1cf3dc182a499bfeced",
+      "bytes": 949218,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/opt_lstm_pretrain_finetune_seed42/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/opt_lstm_pretrain_seed42/checkpoint.pt": {
+      "sha256": "089855a0f52e21e2ed1c41f2965b93d40e0ec27e827128b8c23e96dd4b7bc095",
+      "bytes": 949794,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/opt_lstm_pretrain_seed42/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/opt_vae_pretrain_finetune_seed42/checkpoint.pt": {
+      "sha256": "82b6decb86e449fa9fe6b5582d5ae3da69a3e02316b1c284f471978037ad9f3f",
+      "bytes": 722722,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/opt_vae_pretrain_finetune_seed42/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/opt_vae_pretrain_seed42/checkpoint.pt": {
+      "sha256": "862d737834755c2a66cbe4b44b9d32cec313df0774a483908336b518364735b3",
+      "bytes": 729122,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/opt_vae_pretrain_seed42/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/retest_gan_composition_hydro_seed7/checkpoint.pt": {
+      "sha256": "e67fef7b2b8a2df73d8ddadbd3e7d4f9c04a42b42cda872745466de57f2f3bdf",
+      "bytes": 6281314,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/retest_gan_composition_hydro_seed7/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/retest_lstm_pretrain_finetune_seed7/checkpoint.pt": {
+      "sha256": "f16d52300f08a48440ff873b7d4eb51970bf719f398dfbcb197e016009b40191",
+      "bytes": 949218,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/retest_lstm_pretrain_finetune_seed7/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/retest_lstm_pretrain_seed7/checkpoint.pt": {
+      "sha256": "72792f7ad698666fa5ad95d6f51f6dbe78bdeaf5e238847b64f1f5336dfe8f5f",
+      "bytes": 949922,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/retest_lstm_pretrain_seed7/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/retest_vae_50ep_seed7/checkpoint.pt": {
+      "sha256": "d9ba1d288af25b740e9b900273d52670ffd07218ae96ef2e1e31f92c7a498e38",
+      "bytes": 730146,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/retest_vae_50ep_seed7/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/rns_audit_v1/embeddings.npz": {
+      "sha256": "3a37b21c86defe533465d0b55b1f059224e7f9105915a3ff6f86a99932351610",
+      "bytes": 4551440,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/rns_audit_v1/metadata.json"
+      ],
+      "role": "published_experiment_artifact"
+    },
+    "gvpa-sequence-generation/runs/rns_audit_v1/scorer_smoke_valid/embeddings.npz": {
+      "sha256": "643f5651feae2334a6e26b670312ef46974cb439262b127f2cf1c2fa2b26409a",
+      "bytes": 17758,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/rns_audit_v1/metadata.json",
+        "gvpa-sequence-generation/runs/rns_audit_v1/scorer_smoke_valid/metadata.json"
+      ],
+      "role": "published_experiment_artifact"
+    },
+    "gvpa-sequence-generation/runs/rq3_esm2/esm2_embeddings.npz": {
+      "sha256": "eda5f785c99853fc9b4dbb2ad5bc065efb9d9cc522ef2e2cb702118aa46fc9c7",
+      "bytes": 795420,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [],
+      "role": "published_experiment_artifact"
+    },
+    "gvpa-sequence-generation/runs/rq3_esm2_seed_retest/esm2_embeddings.npz": {
+      "sha256": "78e4b8fc1945cc41cf9393cb30dfdb869089c9b3232e4379489d5bd256a523ee",
+      "bytes": 1270528,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [],
+      "role": "published_experiment_artifact"
+    },
+    "gvpa-sequence-generation/runs/soft_qd_v1/evaluation_edit_distances.npz": {
+      "sha256": "96de769a0b43b1dae5a6dc0d5e18d5cc0d6b03dc066eb8c6dfc63e11c1b00c84",
+      "bytes": 1284761,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/soft_qd_v1/design.json",
+        "gvpa-sequence-generation/runs/soft_qd_v1/metadata.json"
+      ],
+      "role": "published_experiment_artifact"
+    },
+    "gvpa-sequence-generation/runs/vae_padding_v1/generation_embeddings.npz": {
+      "sha256": "cf3d3d585d4c20876628f5793142ed818bc0ac4fedb9722638c4141bd6d136c2",
+      "bytes": 2868926,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/vae_padding_v1/design.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/training_metadata.json"
+      ],
+      "role": "published_experiment_artifact"
+    },
+    "gvpa-sequence-generation/runs/vae_padding_v1/legacy_padded_seed123/checkpoint.pt": {
+      "sha256": "52e38f35c86d1af1aac960638f031fc872c458f5b522199005cb2e2aa2fbb813",
+      "bytes": 743138,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/vae_padding_v1/design.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/legacy_padded_seed123/train_log.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/training_metadata.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/vae_padding_v1/legacy_padded_seed123/latent_intervention_inputs.npz": {
+      "sha256": "ec6602cb2cfa4e05493331afbdc53d47290c02d2bb8473a5d371ba1ff537b594",
+      "bytes": 5555,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/vae_padding_v1/design.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/legacy_padded_seed123/train_log.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/training_metadata.json"
+      ],
+      "role": "published_experiment_artifact"
+    },
+    "gvpa-sequence-generation/runs/vae_padding_v1/legacy_padded_seed123/posterior_parameters.npz": {
+      "sha256": "dfc673c8af3d8d80970c5a6b9333638c6a56a48a80b9e42fe94cef1697a7256a",
+      "bytes": 38783,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/vae_padding_v1/design.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/legacy_padded_seed123/train_log.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/training_metadata.json"
+      ],
+      "role": "published_experiment_artifact"
+    },
+    "gvpa-sequence-generation/runs/vae_padding_v1/legacy_padded_seed42/checkpoint.pt": {
+      "sha256": "eedc3533b15b4bd7382fb425eff571e0e734cb0743e216287b8f29e19f62faa5",
+      "bytes": 743138,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/vae_padding_v1/design.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/legacy_padded_seed42/train_log.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/training_metadata.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/vae_padding_v1/legacy_padded_seed42/latent_intervention_inputs.npz": {
+      "sha256": "ec6602cb2cfa4e05493331afbdc53d47290c02d2bb8473a5d371ba1ff537b594",
+      "bytes": 5555,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/vae_padding_v1/design.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/legacy_padded_seed42/train_log.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/training_metadata.json"
+      ],
+      "role": "published_experiment_artifact"
+    },
+    "gvpa-sequence-generation/runs/vae_padding_v1/legacy_padded_seed42/posterior_parameters.npz": {
+      "sha256": "b85a601072b8aba99e8c38df983c94c159c68be379db83b35eebca5af095c6d6",
+      "bytes": 37432,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/vae_padding_v1/design.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/legacy_padded_seed42/train_log.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/training_metadata.json"
+      ],
+      "role": "published_experiment_artifact"
+    },
+    "gvpa-sequence-generation/runs/vae_padding_v1/legacy_padded_seed7/checkpoint.pt": {
+      "sha256": "056f600798086620a385d7c9635b5fd30c6b143561ec6dc8035c2bcf71226c61",
+      "bytes": 743138,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/vae_padding_v1/design.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/legacy_padded_seed7/train_log.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/training_metadata.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/vae_padding_v1/legacy_padded_seed7/latent_intervention_inputs.npz": {
+      "sha256": "ec6602cb2cfa4e05493331afbdc53d47290c02d2bb8473a5d371ba1ff537b594",
+      "bytes": 5555,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/vae_padding_v1/design.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/legacy_padded_seed7/train_log.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/training_metadata.json"
+      ],
+      "role": "published_experiment_artifact"
+    },
+    "gvpa-sequence-generation/runs/vae_padding_v1/legacy_padded_seed7/posterior_parameters.npz": {
+      "sha256": "ee18c7e91533f1e2c0bea2288905bb0e9725a153625babdfadc8456ae821eb18",
+      "bytes": 37913,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/vae_padding_v1/design.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/legacy_padded_seed7/train_log.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/training_metadata.json"
+      ],
+      "role": "published_experiment_artifact"
+    },
+    "gvpa-sequence-generation/runs/vae_padding_v1/packed_seed123/checkpoint.pt": {
+      "sha256": "032f29562c22a96733be1f746ade4e87d212f3c7e04efa009d9f30b4f7edfc15",
+      "bytes": 743138,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/vae_padding_v1/design.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/packed_seed123/train_log.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/training_metadata.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/vae_padding_v1/packed_seed123/latent_intervention_inputs.npz": {
+      "sha256": "ec6602cb2cfa4e05493331afbdc53d47290c02d2bb8473a5d371ba1ff537b594",
+      "bytes": 5555,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/vae_padding_v1/design.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/packed_seed123/train_log.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/training_metadata.json"
+      ],
+      "role": "published_experiment_artifact"
+    },
+    "gvpa-sequence-generation/runs/vae_padding_v1/packed_seed123/posterior_parameters.npz": {
+      "sha256": "6dd1b9343c682a0702bfe6c426c673a385ae89e36a629496fbdbb9e6de61b76b",
+      "bytes": 38724,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/vae_padding_v1/design.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/packed_seed123/train_log.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/training_metadata.json"
+      ],
+      "role": "published_experiment_artifact"
+    },
+    "gvpa-sequence-generation/runs/vae_padding_v1/packed_seed42/checkpoint.pt": {
+      "sha256": "3665604f07deb9d7a347c056850551cdb99fbefcbafbddf9c09494a5043a4391",
+      "bytes": 743138,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/vae_padding_v1/design.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/packed_seed42/train_log.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/training_metadata.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/vae_padding_v1/packed_seed42/latent_intervention_inputs.npz": {
+      "sha256": "ec6602cb2cfa4e05493331afbdc53d47290c02d2bb8473a5d371ba1ff537b594",
+      "bytes": 5555,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/vae_padding_v1/design.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/packed_seed42/train_log.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/training_metadata.json"
+      ],
+      "role": "published_experiment_artifact"
+    },
+    "gvpa-sequence-generation/runs/vae_padding_v1/packed_seed42/posterior_parameters.npz": {
+      "sha256": "ea798c7fe7c896eb7d68b475f2372377f092f818b716580c9b4c98be7cf7343f",
+      "bytes": 38521,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/vae_padding_v1/design.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/packed_seed42/train_log.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/training_metadata.json"
+      ],
+      "role": "published_experiment_artifact"
+    },
+    "gvpa-sequence-generation/runs/vae_padding_v1/packed_seed7/checkpoint.pt": {
+      "sha256": "604c00a11d215d82d31790d0b6b60f90dfd9e352a731517d671337b277fe8916",
+      "bytes": 743138,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/vae_padding_v1/design.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/packed_seed7/train_log.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/training_metadata.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/vae_padding_v1/packed_seed7/latent_intervention_inputs.npz": {
+      "sha256": "ec6602cb2cfa4e05493331afbdc53d47290c02d2bb8473a5d371ba1ff537b594",
+      "bytes": 5555,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/vae_padding_v1/design.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/packed_seed7/train_log.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/training_metadata.json"
+      ],
+      "role": "published_experiment_artifact"
+    },
+    "gvpa-sequence-generation/runs/vae_padding_v1/packed_seed7/posterior_parameters.npz": {
+      "sha256": "fe9a4cc0f5714a0443e416cb0c6f0386bafacacf874d1cd5c0c735c4e81627a0",
+      "bytes": 38843,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/vae_padding_v1/design.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/packed_seed7/train_log.json",
+        "gvpa-sequence-generation/runs/vae_padding_v1/training_metadata.json"
+      ],
+      "role": "published_experiment_artifact"
+    },
+    "gvpa-sequence-generation/runs/xr1_lstm_5ep/checkpoint.pt": {
+      "sha256": "fcc4234a0c6e30696a11da842334335686ce2d5a43b50bff47dd4d3938c65c30",
+      "bytes": 949173,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/xr1_lstm_5ep/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/xr1_lstm_smoke/checkpoint.pt": {
+      "sha256": "a1a6588bcac8bdf14a4156122db8bd99231fdcea79d7572646b9b9a18b83399e",
+      "bytes": 949045,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/xr1_lstm_smoke/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/xr1_vae_5ep/checkpoint.pt": {
+      "sha256": "e25e781b758f601c52a594ceb19465c39a2594acf27334faa43435ba1b88dcab",
+      "bytes": 720949,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/xr1_vae_5ep/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "gvpa-sequence-generation/runs/xr1_vae_smoke/checkpoint.pt": {
+      "sha256": "2b0a9f0d6c07a30cf86762d448a486193b01d8d45af32d8cdd0cefb9613387d1",
+      "bytes": 720245,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [
+        "gvpa-sequence-generation/runs/xr1_vae_smoke/train_log.json"
+      ],
+      "role": "checkpoint"
+    },
+    "汇报/GV02-01_pages01-10_内容纠错版.pptx": {
+      "sha256": "44270f27a96cc5fabbecdb5162e0d8d0b932afe5554011dd6a3d753c382c1ec8",
+      "bytes": 6268509,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [],
+      "role": "published_experiment_artifact"
+    },
+    "汇报/GV02-01_pages01-10_可编辑合并版.pptx": {
+      "sha256": "c13d7e3488c19fa53c4011210fa91daa0b1e7e3c8107c425c2acea3a987ac22e",
+      "bytes": 5464734,
+      "registered_at_source_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+      "protocol_or_log_paths": [],
+      "role": "published_experiment_artifact"
+    }
+  },
+  "policy": "Existing artifacts retained for reproducibility; new large binaries require explicit registration or external release. No history rewrite."
+}

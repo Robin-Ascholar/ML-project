@@ -30,7 +30,8 @@ def main():
     if args.num_seqs < 1:
         parser.error("--num-seqs must be positive")
     torch.set_num_threads(4)
-    saved = torch.load(args.checkpoint, map_location="cpu", weights_only=False)
+    from src.checkpoints import load_checkpoint
+    saved = load_checkpoint(args.checkpoint, map_location="cpu")
     config = saved["source_args"]
     tokenizer = ProteinTokenizer.from_json(ROOT / "configs/tokenizer.json")
     model = ConditionalLSTMGenerator(

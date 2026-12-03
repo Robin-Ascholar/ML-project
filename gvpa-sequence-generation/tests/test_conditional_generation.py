@@ -87,7 +87,8 @@ class SavedExperimentTests(unittest.TestCase):
             self.assertEqual([sum(r["split"] == split and r["condition"] == c for r in data) for c in CONDITIONS], counts)
         for section in ["source_sha256", "implementation_sha256"]:
             for path, expected in self.protocol[section].items():
-                self.assertEqual(sha(ROOT / path), expected, path)
+                from src.provenance import verify_source_hash
+                verify_source_hash(path, expected)
 
     def test_saved_runs_and_training_budget(self):
         manifest = json.loads((self.suite / "generated_manifest.json").read_text())["runs"]

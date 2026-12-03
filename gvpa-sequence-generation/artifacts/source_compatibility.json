@@ -1,0 +1,91 @@
+{
+  "schema": "reviewed_source_pairs_v1",
+  "historical_commit": "d3c8fbec799ecd779031bff6a6350780d9136b6e",
+  "files": {
+    "evaluation/analyze_conditional_refinement.py": {
+      "historical_sha256": "6cb56defbc0c24ad3b856b2b2859cbc704a32438ebfddd70a077da41ad589a20",
+      "current_sha256": "a1899dd0f6232377e1b5191bf4cbb037bf4257d9708df49288b4aa7234576969",
+      "reason": "Reviewed engineering hardening; historical scientific results are not regenerated or relabeled."
+    },
+    "evaluation/evaluate_all.py": {
+      "historical_sha256": "5ec040bb3958a8a6ae326637351cb4f5c0db03569fdc9207f6c18054aaaad5f4",
+      "current_sha256": "ba6c77035f323725194254997cd44c4a779ab27ae00177b30c4b79ce33d984a1",
+      "reason": "Reviewed engineering hardening; historical scientific results are not regenerated or relabeled."
+    },
+    "evaluation/evaluate_vae_padding.py": {
+      "historical_sha256": "86e7d87cd591edeb7e591a2f3fde7d6867a99d002018cf15464b918329826ff0",
+      "current_sha256": "1889bf8794f38802ca4141a6528cbbaefbd7daf37eda2395606b57618335537c",
+      "reason": "Reviewed engineering hardening; historical scientific results are not regenerated or relabeled."
+    },
+    "evaluation/summarize_runs.py": {
+      "historical_sha256": "74259954cc7cf95f4ea451daf8f49fe3a8171b90d708e6c7c07f4d5b8d2cab20",
+      "current_sha256": "087718a23c7cca62f8c9a64e11db3e7b02fb179b519d9d352883bb7c52e292cf",
+      "reason": "Reviewed engineering hardening; historical scientific results are not regenerated or relabeled."
+    },
+    "experiments/generate_conditional_lstm.py": {
+      "historical_sha256": "6c6e09e9eeaef6d053e704c0104f99b536b3449534951c144b0396f30cf7ea1f",
+      "current_sha256": "b6b6293e60ecf0b2123512a2c594310ff3662d1461e5632cff60ed6b70039dcc",
+      "reason": "Reviewed engineering hardening; historical scientific results are not regenerated or relabeled."
+    },
+    "experiments/generate_gan.py": {
+      "historical_sha256": "c4693c9cdb695f0b757fe1f19c05d16c75423193751b00470bc2077f0b2bac3a",
+      "current_sha256": "9635131fa5e45dba69a267b3e173a56ac0bd70a394d40182b7aa7fc5f509f290",
+      "reason": "Reviewed engineering hardening; historical scientific results are not regenerated or relabeled."
+    },
+    "experiments/generate_guided_conditional.py": {
+      "historical_sha256": "da954a7cdb46121666fc516163ac58347dd128d98918e1c539d7384b726c0f8a",
+      "current_sha256": "f483bea15fc3460189fb021186ad4ce87e5fe8fdbbb2e98869ecbd9ce719acc6",
+      "reason": "Reviewed engineering hardening; historical scientific results are not regenerated or relabeled."
+    },
+    "experiments/generate_lstm.py": {
+      "historical_sha256": "200310175691317329e96cabf99e57c6ed51f17c7ec9a95c0e72c8edf84c4353",
+      "current_sha256": "9b15e0f3ca4555ac93be26e4b9f80b50580567ec4fb418574b5e1324cab275cf",
+      "reason": "Reviewed engineering hardening; historical scientific results are not regenerated or relabeled."
+    },
+    "experiments/generate_vae.py": {
+      "historical_sha256": "7d2986735c63ffba2b76b9b8272b4bdc78cdb004758db301803f05a80482f5c9",
+      "current_sha256": "024400b9944c84a785acec44491c82a74b152e2d297fc314f3c562a188c0cb40",
+      "reason": "Reviewed engineering hardening; historical scientific results are not regenerated or relabeled."
+    },
+    "experiments/refine_conditional_generation.py": {
+      "historical_sha256": "103ecb6073626922c7e7292ca3383a7a35a2afd49f89bc72b92ec68791545f30",
+      "current_sha256": "58f3fe501056b066007843741e9d1878c1e3e3af35763ad9563ed1eb74a0a900",
+      "reason": "Reviewed engineering hardening; historical scientific results are not regenerated or relabeled."
+    },
+    "experiments/run_conditional_generation.py": {
+      "historical_sha256": "da4ce367a993c444ff4b7647057264602978c98292236131a0cacc3a60371d24",
+      "current_sha256": "ea25ebc2e59f6cc532f1017d6e86202845366bfeddd721b9ff4f6d82e3fe4504",
+      "reason": "Reviewed engineering hardening; historical scientific results are not regenerated or relabeled."
+    },
+    "experiments/run_core_closure.py": {
+      "historical_sha256": "b441386648a4e3d191df91306aa8213a0c92513669eb197df908f96b048d25f1",
+      "current_sha256": "c35397c344d9c52b18a219363f2a74cd97d523c93d5949b0a1c43a9ea87d9637",
+      "reason": "Reviewed engineering hardening; historical scientific results are not regenerated or relabeled."
+    },
+    "experiments/run_vae_padding_ablation.py": {
+      "historical_sha256": "48bf52ec3577d50a154ccfef617c2a40deb0bb659d8cc400d96e21415343cc79",
+      "current_sha256": "9f6d12ee2429c6ff57f6ae3914f6fbc63e8a0c80479242540dab50d2176f019b",
+      "reason": "Reviewed engineering hardening; historical scientific results are not regenerated or relabeled."
+    },
+    "experiments/train_lstm.py": {
+      "historical_sha256": "88f05f8f49f9808a81c47f5fc2fd23994dc6cbf65389e457ff250bf4d5645be4",
+      "current_sha256": "b96881a95b77513904dcf234c1649f95597405b69aed8ab225a455968e698d22",
+      "reason": "Reviewed engineering hardening; historical scientific results are not regenerated or relabeled."
+    },
+    "experiments/train_vae.py": {
+      "historical_sha256": "3f6c12fba892783e1f1153ea931d55afd676fd67ec11ede203b8abf4a1672bb8",
+      "current_sha256": "e2e0d993d4318abb9d7f5445ea8617f3e10b3c9de1349d4c168b21ba9176be46",
+      "reason": "Reviewed engineering hardening; historical scientific results are not regenerated or relabeled."
+    },
+    "novelty_evaluation/alignment.py": {
+      "historical_sha256": "4f86e99ac5b426329f8c11d700ef6cc9dd3a9727e08eb2210b340b07fad23ff3",
+      "current_sha256": "46096d9a9017221d1ccf10b94200b3da11d1456915170efabf6b912ccf89d983",
+      "reason": "Reviewed engineering hardening; historical scientific results are not regenerated or relabeled."
+    },
+    "novelty_evaluation/sequence_metrics.py": {
+      "historical_sha256": "6b8adf3074da79065d5195bb0f0f9c5dcccb823c924239ddfd677d26e4e4b524",
+      "current_sha256": "a09b568e0c2396fad9772d78f458f30274868f6fcd229fbf9abb742a04bc2c9e",
+      "reason": "Reviewed engineering hardening; historical scientific results are not regenerated or relabeled."
+    }
+  }
+}

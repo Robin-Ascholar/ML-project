@@ -130,7 +130,8 @@ class SavedVAEExperimentTests(unittest.TestCase):
         evaluation=json.loads(path.read_text())
         for metadata in [training,evaluation]:
             for name,digest in metadata['implementation_sha256'].items():
-                self.assertEqual(hashlib.sha256((PROJECT/name).read_bytes()).hexdigest(),digest)
+                from src.provenance import verify_source_hash
+                verify_source_hash(name, digest)
         for name,digest in evaluation['checkpoints_sha256'].items():
             self.assertEqual(hashlib.sha256((self.output/name).read_bytes()).hexdigest(),digest)
 

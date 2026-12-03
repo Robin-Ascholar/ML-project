@@ -96,9 +96,9 @@ def main():
     suite, output = args.suite, args.suite / "analysis"
     output.mkdir(parents=True, exist_ok=True)
     protocol = json.loads((suite / "protocol.json").read_text())
+    from src.provenance import verify_source_hash
     for path, digest in protocol["source_sha256"].items():
-        if sha(ROOT / path) != digest:
-            raise RuntimeError(f"Changed experiment input: {path}")
+        verify_source_hash(path, digest)
     manifest = json.loads((suite / "manifest.json").read_text())["runs"]
     if len(manifest) != 108:
         raise RuntimeError("Expected 3 arms x 3 train seeds x 2 scales x 3 sample seeds x 2 conditions")

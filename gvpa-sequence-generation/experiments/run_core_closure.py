@@ -22,6 +22,7 @@ PROJECT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PROJECT))
 from src.data.dataset import ProteinTokenizer, FastaSequenceDataset, collate_batch
 from src.models.vae import SequenceVAE
+from src.checkpoints import load_checkpoint
 from src.fasta import FastaRecord, write_fasta
 from evaluation.audit_rns import GitSource, SOURCE_COMMIT, DATA, digest, write_csv
 from evaluation.final_closure_core import (frozen_module, sha, dump_json,
@@ -163,7 +164,7 @@ def vae_sweep(output, config, tokenizer, device):
     rows = []
     for seed in config['training_seeds']:
         checkpoint_path = PROJECT/f'runs/vae_padding_v1/packed_seed{seed}/checkpoint.pt'
-        saved = torch.load(checkpoint_path,map_location=device)
+        saved = load_checkpoint(checkpoint_path,map_location=device)
         model = SequenceVAE(len(tokenizer.token_to_id),tokenizer.pad_id,tokenizer.bos_id,tokenizer.eos_id,
                             unk_id=tokenizer.unk_id,encoder_mode='packed').to(device)
         model.load_state_dict(saved['model_state']); model.eval()
@@ -192,7 +193,7 @@ def gan_filter_diagnostic(output, source, config):
     # CPU sampling makes elapsed/acceptance traces reproducible on CPU-only hosts.
     module = frozen_module(source,'src/models/gan.py','_closure_pinned_gan')
     path='gvpa-sequence-generation/runs/opt_gan_composition_hydro_seed42/checkpoint.pt'
-    checkpoint = torch.load(io.BytesIO(source.read(path)),map_location='cpu')
+    checkpoint = load_checkpoint(io.BytesIO(source.read(path)),map_location='cpu')
     args=checkpoint['args']; alphabet=checkpoint['alphabet']
     model=module.SequenceGANGenerator(checkpoint['max_len'],len(alphabet),args['latent_dim'],args['hidden_dim'])
     model.load_state_dict(checkpoint['generator_state']); model.eval()

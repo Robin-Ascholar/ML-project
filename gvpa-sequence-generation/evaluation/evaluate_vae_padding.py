@@ -17,6 +17,7 @@ import torch.nn.functional as F
 PROJECT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(PROJECT)); sys.path.insert(0,str(PROJECT/'evaluation'))
 from src.models.vae import SequenceVAE
+from src.checkpoints import load_checkpoint
 from src.data.dataset import ProteinTokenizer,FastaSequenceDataset,collate_batch
 from src.fasta import read_fasta
 from evaluation.audit_rns import GitSource,SOURCE_COMMIT,Record,profile_scan,embed,exclusions,rns_scores
@@ -38,7 +39,7 @@ def pair_diversity(sequences):
 
 
 def load_model(output,mode,seed,tokenizer,device):
-    checkpoint=torch.load(output/f'{mode}_seed{seed}'/'checkpoint.pt',map_location=device)
+    checkpoint=load_checkpoint(output/f'{mode}_seed{seed}'/'checkpoint.pt',map_location=device)
     model=SequenceVAE(len(tokenizer.token_to_id),tokenizer.pad_id,tokenizer.bos_id,tokenizer.eos_id,
         unk_id=tokenizer.unk_id,encoder_mode=mode).to(device)
     model.load_state_dict(checkpoint['model_state']); model.eval()

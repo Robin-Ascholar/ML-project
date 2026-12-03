@@ -85,7 +85,8 @@ def train_all(output,config,device,resume):
             directory.mkdir(exist_ok=True)
             checkpoint_path=directory/'checkpoint.pt'
             if resume and checkpoint_path.exists():
-                saved=torch.load(checkpoint_path,map_location='cpu')
+                from src.checkpoints import load_checkpoint
+                saved=load_checkpoint(checkpoint_path,map_location='cpu')
                 if saved.get('experiment_config')!=config or saved['encoder_mode']!=mode or saved['training_seed']!=seed:
                     raise ValueError('Cannot reuse checkpoint from a different experiment configuration')
                 rows.append(saved['run_metadata']); print(f'Reusing completed {mode} seed={seed}',flush=True)
