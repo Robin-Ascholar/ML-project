@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import hashlib
 import statistics
 import subprocess
 import sys
@@ -16,12 +17,13 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PROJECT_ROOT))
 
 from src.fasta import read_fasta
+from src.novelty import PROTOCOL, strict_novelty
 
 CANONICAL_AA = set("ACDEFGHIKLMNPQRSTVWY")
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Evaluate generated GvpA FASTA files with shared v0.1 metrics.")
+    parser = argparse.ArgumentParser(description="Evaluate GvpA FASTA; strict all-reference novelty by default.")
     parser.add_argument("--generated", required=True, help="Generated FASTA to evaluate.")
     parser.add_argument("--train", default="data/processed/dataset_v1/train.fasta")
     parser.add_argument("--valid", default="data/processed/dataset_v1/valid.fasta")
@@ -29,6 +31,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--output-dir", required=True)
     parser.add_argument("--run-id", default=None)
     parser.add_argument("--novelty-threshold", type=float, default=0.95)
+    parser.add_argument("--coverage-threshold", type=float, default=0.80)
+    parser.add_argument("--metric-version", choices=["strict-v0.2", "legacy-v0.1"], default="strict-v0.2")
     parser.add_argument("--profile", default=None, help="HMMER profile HMM for family validation.")
     parser.add_argument("--hmmsearch", default="hmmsearch", help="Path to the HMMER hmmsearch executable.")
     parser.add_argument("--profile-evalue", type=float, default=1e-3)
@@ -41,8 +45,14 @@ def main() -> None:
     train = read_fasta(args.train)
     valid = read_fasta(args.valid)
     test = read_fasta(args.test)
+    if not train or any(not r.sequence for r in train):
+        raise ValueError("Nonempty training reference sequences required")
+    if not 0 < args.novelty_threshold <= 1 or not 0 < args.coverage_threshold <= 1:
+        raise ValueError("Novelty and coverage thresholds must be in (0,1]")
     run_id = args.run_id or infer_run_id(args.generated, generated)
     output_dir = Path(args.output_dir)
+    if any((output_dir / name).exists() for name in ["metrics.json", "per_sequence_metrics.csv"]):
+        raise ValueError("Evaluation output already exists; choose a new output directory")
     output_dir.mkdir(parents=True, exist_ok=True)
     profile_hits, profile_status = run_profile_scan(
         generated_path=args.generated,
@@ -57,10 +67,14 @@ def main() -> None:
     reference_sequences = train_sequences + [record.sequence for record in valid] + [record.sequence for record in test]
     train_lengths = [len(sequence) for sequence in train_sequences]
     train_comp = aa_composition(train_sequences)
+    references = train + valid + test
     per_sequence = []
     for record in generated:
         nearest = nearest_train(record.sequence, train)
-        legal = all(aa in CANONICAL_AA for aa in record.sequence)
+        legal = bool(record.sequence) and all(aa in CANONICAL_AA for aa in record.sequence)
+        strict = strict_novelty(record.sequence, references,
+            min_length=min(train_lengths), max_length=max(train_lengths),
+            identity_threshold=args.novelty_threshold, coverage_threshold=args.coverage_threshold)
         per_sequence.append(
             {
                 "sequence_id": record.record_id,
@@ -73,7 +87,10 @@ def main() -> None:
                 "nearest_train_identity": nearest["identity"],
                 "nearest_train_query_coverage": nearest["query_coverage"],
                 "nearest_train_target_coverage": nearest["target_coverage"],
-                "novel_at_threshold": nearest["identity"] < args.novelty_threshold,
+                "legacy_train_identity_novel_at_threshold": nearest["identity"] < args.novelty_threshold,
+                "novel_at_threshold": (bool(strict["strict_novel_at_threshold"])
+                    if args.metric_version == "strict-v0.2" else nearest["identity"] < args.novelty_threshold),
+                **strict,
                 "family_profile_hit": profile_hits.get(record.record_id),
                 "family_profile_error": profile_status if profile_status != "ok" else None,
                 "faithful": faithfulness_value(
@@ -92,7 +109,22 @@ def main() -> None:
         train_comp,
         args.novelty_threshold,
         profile_status,
+        metric_version=args.metric_version,
     )
+    metrics.update(coverage_threshold=args.coverage_threshold,
+        novelty_protocol=PROTOCOL if args.metric_version == "strict-v0.2" else "legacy train-only NW(1,-1,-1), identity only",
+        novelty_reference_scope="train+valid+test" if args.metric_version == "strict-v0.2" else "train",
+        strict_reference_count=len(references),
+        strict_reference_sha256=hashlib.sha256(json.dumps(
+            [(r.record_id, r.sequence) for r in references], ensure_ascii=False).encode()).hexdigest(),
+        n_valid_for_strict_novelty=sum(r["valid_for_strict_novelty"] for r in per_sequence),
+        strict_novel_rate_valid_only=mean_bool(r["strict_novel_at_threshold"] for r in per_sequence
+            if r["valid_for_strict_novelty"]),
+        strict_novel_yield_raw=mean_bool(bool(r["strict_novel_at_threshold"]) for r in per_sequence),
+        faithful_novel_yield_raw=mean_bool(bool(r["strict_novel_at_threshold"]) and bool(r["faithful"])
+            for r in per_sequence) if profile_status == "ok" else None,
+        legacy_train_identity_novel_rate=mean_bool(r["legacy_train_identity_novel_at_threshold"] for r in per_sequence),
+        historical_identity_percentiles_and_diversity="NW(1,-1,-1); not the strict novelty alignment")
     write_per_sequence(output_dir / "per_sequence_metrics.csv", per_sequence)
     (output_dir / "metrics.json").write_text(json.dumps(metrics, indent=2, ensure_ascii=False) + "\n")
 
@@ -185,12 +217,13 @@ def summarize(
     train_comp: dict[str, float],
     novelty_threshold: float,
     profile_status: str,
+    metric_version: str = "legacy-v0.1",
 ) -> dict[str, Any]:
     sequences = [record.sequence for record in generated]
     identities = [row["nearest_train_identity"] for row in per_sequence]
     pairwise_diversity = mean_pairwise_diversity(sequences)
     return {
-        "schema_version": "gvpa_eval_v0.1",
+        "schema_version": "gvpa_eval_v0.2" if metric_version == "strict-v0.2" else "gvpa_eval_v0.1",
         "run_id": run_id,
         "n_generated": len(sequences),
         "legal_char_rate": mean_bool(row["legal_chars"] for row in per_sequence),

@@ -65,7 +65,8 @@ def main() -> None:
         dropout=args.dropout,
     ).to(args.device)
     if args.init_checkpoint:
-        init_checkpoint = torch.load(args.init_checkpoint, map_location=args.device)
+        from src.checkpoints import load_checkpoint
+        init_checkpoint = load_checkpoint(args.init_checkpoint, map_location=args.device)
         model.load_state_dict(init_checkpoint["model_state"])
     optimizer = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=args.weight_decay)
     criterion = nn.CrossEntropyLoss(ignore_index=tokenizer.pad_id)

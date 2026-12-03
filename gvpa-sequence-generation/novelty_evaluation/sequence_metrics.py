@@ -7,6 +7,7 @@ from dataclasses import dataclass
 from typing import Any, Iterable
 
 from .alignment import AlignmentResult, global_align
+from src.novelty import strict_novelty
 
 CANONICAL_AA = set("ACDEFGHIKLMNPQRSTVWY")
 
@@ -49,11 +50,10 @@ def evaluate_sequence_set(
             nearest_alignment.query_coverage >= coverage_threshold
             and nearest_alignment.target_coverage >= coverage_threshold
         )
-        near_duplicate = (
-            valid_sequence
-            and coverage_pass
-            and nearest_alignment.identity >= identity_threshold
-        )
+        strict = strict_novelty(record.sequence, reference_records,
+            min_length=minimum_length, max_length=maximum_length,
+            identity_threshold=identity_threshold, coverage_threshold=coverage_threshold)
+        near_duplicate = strict["near_duplicate"]
         sequence_novel = valid_sequence and not near_duplicate
         rows.append(
             {
@@ -70,6 +70,8 @@ def evaluate_sequence_set(
                 "nearest_reference_target_coverage": nearest_alignment.target_coverage,
                 "coverage_pass": coverage_pass,
                 "near_duplicate": near_duplicate,
+                "near_duplicate_reference_id": strict["near_duplicate_reference_id"],
+                "n_qualifying_near_duplicates": strict["n_qualifying_near_duplicates"],
                 "sequence_novel": sequence_novel,
                 "sequence_novelty": 1.0 - nearest_alignment.full_length_identity
                 if valid_sequence

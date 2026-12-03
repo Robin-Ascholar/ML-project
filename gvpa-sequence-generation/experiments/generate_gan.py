@@ -44,7 +44,8 @@ def main() -> None:
     if args.max_hydrophobic_run is not None and args.max_hydrophobic_run < 1:
         raise SystemExit("--max-hydrophobic-run must be positive")
     tokenizer = ProteinTokenizer.from_json(args.tokenizer)
-    checkpoint = torch.load(args.checkpoint, map_location=args.device)
+    from src.checkpoints import load_checkpoint
+    checkpoint = load_checkpoint(args.checkpoint, map_location=args.device)
     alphabet = str(checkpoint["alphabet"])
     if alphabet != tokenizer.alphabet:
         raise SystemExit("checkpoint alphabet does not match tokenizer alphabet")

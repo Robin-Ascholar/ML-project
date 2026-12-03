@@ -26,7 +26,8 @@ def main():
     args = parser.parse_args()
     torch.set_num_threads(4)
     model, tokenizer = load_model(args.checkpoint, args.device)
-    neutral = torch.load(args.checkpoint, map_location="cpu", weights_only=False)["arm"] == "unconditional"
+    from src.checkpoints import load_checkpoint
+    neutral = load_checkpoint(args.checkpoint, map_location="cpu")["arm"] == "unconditional"
     label = CONDITIONS.index(args.condition)
     a, b = (NEUTRAL_ID, NEUTRAL_ID) if neutral else (label, 1-label)
     tokens = contrastive_generate(model, a, b, scale=args.guidance, count=args.count, seed=args.seed, length=args.length)

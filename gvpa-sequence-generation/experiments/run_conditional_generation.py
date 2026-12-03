@@ -20,6 +20,7 @@ from experiments.conditional_design import (ARMS, CONDITIONS, NEUTRAL_ID, SEEDS,
 from src.data.dataset import ProteinTokenizer, collate_batch
 from src.fasta import FastaRecord, write_fasta
 from src.models.conditional_lstm import ConditionalLSTMGenerator
+from src.checkpoints import load_checkpoint
 
 
 def make_model(source, tokenizer, device):
@@ -128,14 +129,14 @@ def main():
     tokenizer = ProteinTokenizer.from_json("configs/tokenizer.json")
     all_likelihoods, manifest = [], []
     for seed in SEEDS:
-        source = torch.load(f"runs/closure_20261125/lstm_pretrain_seed{seed}/checkpoint.pt", map_location="cpu", weights_only=False)
+        source = load_checkpoint(f"runs/closure_20261125/lstm_pretrain_seed{seed}/checkpoint.pt", map_location="cpu")
         for arm in ARMS:
             path = output / f"{arm}_seed{seed}"
             started = time.time()
             print(f"Training {arm}, seed={seed}", flush=True)
             if (path / "checkpoint.pt").exists():
                 model = make_model(source, tokenizer, args.device)
-                saved = torch.load(path / "checkpoint.pt", map_location=args.device, weights_only=False)
+                saved = load_checkpoint(path / "checkpoint.pt", map_location=args.device)
                 if saved["protocol"] != design or len(saved["history"]) != design["epochs"]:
                     raise SystemExit("Existing checkpoint does not match fixed protocol")
                 model.load_state_dict(saved["model_state"])

@@ -314,7 +314,8 @@ class SavedClosureTests(unittest.TestCase):
         metadata=json.loads((self.output/'evaluation_metadata.json').read_text())
         for key in ['reused_files_sha256','input_sha256','implementation_sha256']:
             for name,value in metadata[key].items():
-                self.assertEqual(sha(PROJECT/name),value,name)
+                from src.provenance import verify_source_hash
+                verify_source_hash(name, value)
         self.assertFalse(metadata['biological_validation'])
 
     def test_provisional_reference_sensitivity_is_evaluation_only(self):
