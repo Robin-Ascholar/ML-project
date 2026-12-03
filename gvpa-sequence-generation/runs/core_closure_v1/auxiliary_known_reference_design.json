@@ -1,0 +1,7 @@
+{
+  "n_blue": 165,
+  "n_auxiliary_only": 302,
+  "n_all_known": 467,
+  "auxiliary_input_sha256": "bdb321da03e06366de4f0b36d29f7b0d6933f5c950afc51bfd280790f4970b05",
+  "scope": "Known-reference sensitivity only; all165 primary metric unchanged; no hyperparameter/selection fitting."
+}

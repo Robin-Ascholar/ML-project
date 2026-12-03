@@ -1,0 +1,4 @@
+sampling_seed,n_attempted,n_accepted,target,target_met,acceptance_rate,elapsed_seconds,generation_device,training_seed,checkpoint_git_path
+42,103,100,100,True,0.970873786407767,0.21174802399764303,cpu,42,gvpa-sequence-generation/runs/opt_gan_composition_hydro_seed42/checkpoint.pt
+7,100,100,100,True,1.0,0.045634042005985975,cpu,42,gvpa-sequence-generation/runs/opt_gan_composition_hydro_seed42/checkpoint.pt
+123,101,100,100,True,0.9900990099009901,0.05163726699538529,cpu,42,gvpa-sequence-generation/runs/opt_gan_composition_hydro_seed42/checkpoint.pt

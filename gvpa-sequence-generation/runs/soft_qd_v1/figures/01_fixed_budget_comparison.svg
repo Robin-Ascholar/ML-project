@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="910" viewBox="0 0 1160 910">
+<style>text{font-family:Arial,"Microsoft YaHei",sans-serif;fill:#23313e} .small{font-size:12px}</style>
+<rect width="1160" height="910" fill="white"/>
+<text x="28.00" y="32.00" font-size="22" font-weight="bold" fill="#23313e" text-anchor="start">Fixed-budget candidate-set selection</text>
+<text x="28.00" y="54.00" font-size="12" font-weight="normal" fill="#627382" text-anchor="start">Same eligible pool; k=50. Intervals: random subsets / quality-tie choices, NOT biological confidence intervals.</text>
+<text x="35.00" y="100.00" font-size="15" font-weight="bold" fill="#23313e" text-anchor="start">Train-reference Soft-QD score (not dual objective)</text>
+<text x="35.00" y="140.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Random</text>
+<rect x="185.00" y="125.00" width="172.03" height="20.00" fill="#8a959e" stroke="none" opacity="1"/>
+<line x1="320.67" y1="135.00" x2="380.79" y2="135.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="483.00" y="140.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.4081</text>
+<text x="35.00" y="183.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Quality only</text>
+<rect x="185.00" y="168.00" width="228.26" height="20.00" fill="#e58c21" stroke="none" opacity="1"/>
+<line x1="399.53" y1="178.00" x2="426.33" y2="178.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="483.00" y="183.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.5415</text>
+<text x="35.00" y="226.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Diversity only</text>
+<rect x="185.00" y="211.00" width="57.09" height="20.00" fill="#c94c4c" stroke="none" opacity="1"/>
+<line x1="242.09" y1="221.00" x2="242.09" y2="221.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="483.00" y="226.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.1354</text>
+<text x="35.00" y="269.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Coverage only</text>
+<rect x="185.00" y="254.00" width="263.48" height="20.00" fill="#8254a5" stroke="none" opacity="1"/>
+<line x1="448.48" y1="264.00" x2="448.48" y2="264.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="483.00" y="269.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.6251</text>
+<text x="35.00" y="312.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Soft QD / no RNS</text>
+<rect x="185.00" y="297.00" width="263.64" height="20.00" fill="#36998a" stroke="none" opacity="1"/>
+<line x1="448.64" y1="307.00" x2="448.64" y2="307.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="483.00" y="312.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.6255</text>
+<text x="35.00" y="355.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Train-ref QD + RNS</text>
+<rect x="185.00" y="340.00" width="263.64" height="20.00" fill="#2374ab" stroke="none" opacity="1"/>
+<line x1="448.64" y1="350.00" x2="448.64" y2="350.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="483.00" y="355.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.6255</text>
+<text x="35.00" y="398.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Dual-ref / no RNS</text>
+<rect x="185.00" y="383.00" width="260.18" height="20.00" fill="#9f7552" stroke="none" opacity="1"/>
+<line x1="445.18" y1="393.00" x2="445.18" y2="393.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="483.00" y="398.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.6173</text>
+<text x="35.00" y="441.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Dual-ref QD + RNS</text>
+<rect x="185.00" y="426.00" width="259.59" height="20.00" fill="#bd397b" stroke="none" opacity="1"/>
+<line x1="444.59" y1="436.00" x2="444.59" y2="436.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="483.00" y="441.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.6158</text>
+<text x="610.00" y="100.00" font-size="15" font-weight="bold" fill="#23313e" text-anchor="start">Test-reference coverage (13 sequences)</text>
+<text x="610.00" y="140.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Random</text>
+<rect x="760.00" y="125.00" width="136.63" height="20.00" fill="#8a959e" stroke="none" opacity="1"/>
+<line x1="844.13" y1="135.00" x2="964.44" y2="135.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="1058.00" y="140.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.1194</text>
+<text x="610.00" y="183.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Quality only</text>
+<rect x="760.00" y="168.00" width="202.81" height="20.00" fill="#e58c21" stroke="none" opacity="1"/>
+<line x1="910.27" y1="178.00" x2="1023.64" y2="178.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="1058.00" y="183.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.1773</text>
+<text x="610.00" y="226.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Diversity only</text>
+<rect x="760.00" y="211.00" width="62.90" height="20.00" fill="#c94c4c" stroke="none" opacity="1"/>
+<line x1="822.90" y1="221.00" x2="822.90" y2="221.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="1058.00" y="226.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.0550</text>
+<text x="610.00" y="269.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Coverage only</text>
+<rect x="760.00" y="254.00" width="253.91" height="20.00" fill="#8254a5" stroke="none" opacity="1"/>
+<line x1="1013.91" y1="264.00" x2="1013.91" y2="264.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="1058.00" y="269.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.2220</text>
+<text x="610.00" y="312.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Soft QD / no RNS</text>
+<rect x="760.00" y="297.00" width="253.91" height="20.00" fill="#36998a" stroke="none" opacity="1"/>
+<line x1="1013.91" y1="307.00" x2="1013.91" y2="307.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="1058.00" y="312.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.2220</text>
+<text x="610.00" y="355.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Train-ref QD + RNS</text>
+<rect x="760.00" y="340.00" width="253.91" height="20.00" fill="#2374ab" stroke="none" opacity="1"/>
+<line x1="1013.91" y1="350.00" x2="1013.91" y2="350.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="1058.00" y="355.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.2220</text>
+<text x="610.00" y="398.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Dual-ref / no RNS</text>
+<rect x="760.00" y="383.00" width="247.43" height="20.00" fill="#9f7552" stroke="none" opacity="1"/>
+<line x1="1007.43" y1="393.00" x2="1007.43" y2="393.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="1058.00" y="398.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.2163</text>
+<text x="610.00" y="441.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Dual-ref QD + RNS</text>
+<rect x="760.00" y="426.00" width="253.91" height="20.00" fill="#bd397b" stroke="none" opacity="1"/>
+<line x1="1013.91" y1="436.00" x2="1013.91" y2="436.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="1058.00" y="441.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.2220</text>
+<text x="35.00" y="495.00" font-size="15" font-weight="bold" fill="#23313e" text-anchor="start">Sequence edit diversity (not optimized)</text>
+<text x="35.00" y="535.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Random</text>
+<rect x="185.00" y="520.00" width="165.21" height="20.00" fill="#8a959e" stroke="none" opacity="1"/>
+<line x1="317.06" y1="530.00" x2="381.23" y2="530.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="483.00" y="535.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.3734</text>
+<text x="35.00" y="578.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Quality only</text>
+<rect x="185.00" y="563.00" width="57.00" height="20.00" fill="#e58c21" stroke="none" opacity="1"/>
+<line x1="234.85" y1="573.00" x2="249.33" y2="573.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="483.00" y="578.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.1288</text>
+<text x="35.00" y="621.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Diversity only</text>
+<rect x="185.00" y="606.00" width="263.64" height="20.00" fill="#c94c4c" stroke="none" opacity="1"/>
+<line x1="448.64" y1="616.00" x2="448.64" y2="616.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="483.00" y="621.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.5958</text>
+<text x="35.00" y="664.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Coverage only</text>
+<rect x="185.00" y="649.00" width="42.48" height="20.00" fill="#8254a5" stroke="none" opacity="1"/>
+<line x1="227.48" y1="659.00" x2="227.48" y2="659.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="483.00" y="664.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.0960</text>
+<text x="35.00" y="707.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Soft QD / no RNS</text>
+<rect x="185.00" y="692.00" width="42.85" height="20.00" fill="#36998a" stroke="none" opacity="1"/>
+<line x1="227.85" y1="702.00" x2="227.85" y2="702.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="483.00" y="707.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.0968</text>
+<text x="35.00" y="750.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Train-ref QD + RNS</text>
+<rect x="185.00" y="735.00" width="42.85" height="20.00" fill="#2374ab" stroke="none" opacity="1"/>
+<line x1="227.85" y1="745.00" x2="227.85" y2="745.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="483.00" y="750.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.0968</text>
+<text x="35.00" y="793.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Dual-ref / no RNS</text>
+<rect x="185.00" y="778.00" width="62.97" height="20.00" fill="#9f7552" stroke="none" opacity="1"/>
+<line x1="247.97" y1="788.00" x2="247.97" y2="788.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="483.00" y="793.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.1423</text>
+<text x="35.00" y="836.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Dual-ref QD + RNS</text>
+<rect x="185.00" y="821.00" width="71.97" height="20.00" fill="#bd397b" stroke="none" opacity="1"/>
+<line x1="256.97" y1="831.00" x2="256.97" y2="831.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="483.00" y="836.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.1626</text>
+<text x="610.00" y="495.00" font-size="15" font-weight="bold" fill="#23313e" text-anchor="start">RNS (lower = fewer random neighbours)</text>
+<text x="610.00" y="535.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Random</text>
+<rect x="760.00" y="520.00" width="136.43" height="20.00" fill="#8a959e" stroke="none" opacity="1"/>
+<line x1="857.13" y1="530.00" x2="926.54" y2="530.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="1058.00" y="535.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.4513</text>
+<text x="610.00" y="578.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Quality only</text>
+<rect x="760.00" y="563.00" width="0.00" height="20.00" fill="#e58c21" stroke="none" opacity="1"/>
+<line x1="760.00" y1="573.00" x2="760.00" y2="573.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="1058.00" y="578.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.0000</text>
+<text x="610.00" y="621.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Diversity only</text>
+<rect x="760.00" y="606.00" width="263.64" height="20.00" fill="#c94c4c" stroke="none" opacity="1"/>
+<line x1="1023.64" y1="616.00" x2="1023.64" y2="616.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="1058.00" y="621.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.8720</text>
+<text x="610.00" y="664.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Coverage only</text>
+<rect x="760.00" y="649.00" width="0.00" height="20.00" fill="#8254a5" stroke="none" opacity="1"/>
+<line x1="760.00" y1="659.00" x2="760.00" y2="659.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="1058.00" y="664.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.0000</text>
+<text x="610.00" y="707.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Soft QD / no RNS</text>
+<rect x="760.00" y="692.00" width="0.00" height="20.00" fill="#36998a" stroke="none" opacity="1"/>
+<line x1="760.00" y1="702.00" x2="760.00" y2="702.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="1058.00" y="707.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.0000</text>
+<text x="610.00" y="750.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Train-ref QD + RNS</text>
+<rect x="760.00" y="735.00" width="0.00" height="20.00" fill="#2374ab" stroke="none" opacity="1"/>
+<line x1="760.00" y1="745.00" x2="760.00" y2="745.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="1058.00" y="750.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.0000</text>
+<text x="610.00" y="793.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Dual-ref / no RNS</text>
+<rect x="760.00" y="778.00" width="58.05" height="20.00" fill="#9f7552" stroke="none" opacity="1"/>
+<line x1="818.05" y1="788.00" x2="818.05" y2="788.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="1058.00" y="793.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.1920</text>
+<text x="610.00" y="836.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Dual-ref QD + RNS</text>
+<rect x="760.00" y="821.00" width="0.60" height="20.00" fill="#bd397b" stroke="none" opacity="1"/>
+<line x1="760.60" y1="831.00" x2="760.60" y2="831.00" stroke="#23313e" stroke-dasharray=""/>
+<text x="1058.00" y="836.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.0020</text>
+<text x="35.00" y="889.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">All candidates pass the same entry profile gate. Quality, coverage and RNS are computational proxies, not evidence of assembly/function.</text>
+</svg>

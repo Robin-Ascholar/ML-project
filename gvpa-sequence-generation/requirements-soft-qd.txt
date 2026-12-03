@@ -1,0 +1,3 @@
+# Offline candidate-set optimization only; previous RNS inputs already scored.
+# Verified environment: Python 3.9.25, NumPy 1.21.0. No GPU required here.
+numpy>=1.21,<3

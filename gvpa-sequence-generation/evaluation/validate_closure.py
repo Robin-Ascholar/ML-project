@@ -2,9 +2,11 @@
 """Check closure provenance, training budgets and screening-count consistency."""
 from __future__ import annotations
 
+import argparse
 import csv
 import hashlib
 import json
+import subprocess
 import sys
 from collections import Counter
 from pathlib import Path
@@ -25,19 +27,48 @@ def rows(path):
         return list(csv.DictReader(handle))
 
 
+def verify_recorded_source(name, expected, source_commit=None):
+    """Check historical Python against an explicit Git revision, never data.
+
+    A model repair must not be undone merely to satisfy a historical hash.
+    Frozen data/checkpoints are always checked in the current working tree.
+    """
+    if source_commit is not None and Path(name).suffix == ".py":
+        content = subprocess.check_output(
+            ["git", "show", f"{source_commit}:gvpa-sequence-generation/{name}"], cwd=ROOT
+        )
+        actual = hashlib.sha256(content).hexdigest()
+        origin = f"git:{source_commit}"
+    else:
+        actual = sha(ROOT / name)
+        origin = "working_tree"
+    if actual != expected:
+        raise AssertionError(f"Recorded source/input checksum mismatch: {name} ({origin})")
+    return {"path": name, "sha256": expected, "verified_from": origin}
+
+
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--source-commit", help="Explicit historical Git commit for .py checks only; data stay strict.")
+    parser.add_argument("--output", type=Path, help="New validation JSON path; default preserves the historical output location.")
+    args = parser.parse_args()
+    source_commit = None
+    if args.source_commit is not None:
+        source_commit = subprocess.check_output(
+            ["git", "rev-parse", "--verify", f"{args.source_commit}^{{commit}}"], cwd=ROOT, text=True
+        ).strip()
     suite = ROOT / "runs/closure_20261125"
     analysis = suite / "final_analysis"
     protocol = json.loads((suite / "protocol.json").read_text())
-    for name, expected in protocol["input_sha256"].items():
-        assert sha(ROOT / name) == expected, name
+    source_verification = [verify_recorded_source(name, expected, source_commit)
+                           for name, expected in protocol["input_sha256"].items()]
     step_files = sorted((suite / "steps").glob("*.json")) + sorted((suite / "budget_control/steps").glob("*.json"))
     assert len(step_files) == 45
     for path in step_files:
         step = json.loads(path.read_text())
         assert sha(ROOT / step["stage"]["artifact"]) == step["artifact_sha256"], path
         script = step["stage"]["command"][2]
-        assert sha(ROOT / script) == step["stage"]["script_sha256"], path
+        source_verification.append(verify_recorded_source(script, step["stage"]["script_sha256"], source_commit))
     for path in (suite / "budget_control").glob("*/train_log.json"):
         history = json.loads(path.read_text())
         expected = 40 if "_pre_seed" in path.parent.name else 30
@@ -76,13 +107,16 @@ def main():
         "run_count": len(summaries), "generated_sequence_count": len(raw),
         "reviewed_unique_candidates": len(reviewed),
         "reviewed_candidates_by_model": dict(Counter(r["model"] for r in reviewed)),
+        "historical_source_commit": source_commit,
+        "source_verification": source_verification,
         "source_sha256": {str(p.relative_to(ROOT)): sha(p) for p in [
             ROOT / "experiments/run_closure_training.py", ROOT / "experiments/run_closure_budget_control.py",
             ROOT / "evaluation/analyze_closure.py", ROOT / "evaluation/closure_alignment.py",
             ROOT / "evaluation/plot_closure_results.py", Path(__file__).resolve(),
         ]},
     }
-    (analysis / "validation_results.json").write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n")
+    destination = args.output or analysis / "validation_results.json"
+    destination.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n")
     print(json.dumps(result, ensure_ascii=False, indent=2))
 
 

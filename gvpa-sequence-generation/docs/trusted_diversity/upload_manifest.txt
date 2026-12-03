@@ -1,0 +1,17 @@
+.gitignore
+README.md
+gvpa-sequence-generation/README.md
+gvpa-sequence-generation/docs/trusted_diversity/
+gvpa-sequence-generation/evaluation/audit_rns.py
+gvpa-sequence-generation/evaluation/rns_core.py
+gvpa-sequence-generation/evaluation/rns_figures.py
+gvpa-sequence-generation/evaluation/score_rns.py
+gvpa-sequence-generation/evaluation/soft_qd_core.py
+gvpa-sequence-generation/evaluation/optimize_soft_qd.py
+gvpa-sequence-generation/evaluation/select_soft_qd.py
+gvpa-sequence-generation/requirements-rns.txt
+gvpa-sequence-generation/requirements-soft-qd.txt
+gvpa-sequence-generation/tests/test_rns_audit.py
+gvpa-sequence-generation/tests/test_soft_qd.py
+gvpa-sequence-generation/runs/rns_audit_v1/
+gvpa-sequence-generation/runs/soft_qd_v1/

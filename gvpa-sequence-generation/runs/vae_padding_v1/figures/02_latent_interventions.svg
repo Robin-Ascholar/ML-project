@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="540" viewBox="0 0 1060 540">
+<style>text{font-family:Arial,"Microsoft YaHei",sans-serif;fill:#23313e} .small{font-size:12px}</style>
+<rect width="1060" height="540" fill="white"/>
+<text x="28.00" y="32.00" font-size="22" font-weight="bold" fill="#23313e" text-anchor="start">Latent-use diagnostics: changes are measured, collapse is not assumed</text>
+<text x="28.00" y="54.00" font-size="12" font-weight="normal" fill="#627382" text-anchor="start">Common-random-number decoding holds uniforms fixed while latent vectors vary; all sequences have the same length.</text>
+<text x="45.00" y="110.00" font-size="16" font-weight="bold" fill="#23313e" text-anchor="start">Vary z / common uniforms</text>
+<text x="45.00" y="180.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">legacy_padded</text>
+<rect x="170.00" y="163.00" width="98.75" height="24.00" fill="#c94c4c" stroke="none" opacity="1"/>
+<text x="450.00" y="180.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.3798</text>
+<text x="45.00" y="275.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">packed</text>
+<rect x="170.00" y="258.00" width="132.11" height="24.00" fill="#2374ab" stroke="none" opacity="1"/>
+<text x="450.00" y="275.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.5081</text>
+<text x="565.00" y="110.00" font-size="16" font-weight="bold" fill="#23313e" text-anchor="start">Vary z / greedy unique ratio</text>
+<text x="565.00" y="180.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">legacy_padded</text>
+<rect x="690.00" y="163.00" width="97.50" height="24.00" fill="#c94c4c" stroke="none" opacity="1"/>
+<text x="970.00" y="180.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.3750</text>
+<text x="565.00" y="275.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">packed</text>
+<rect x="690.00" y="258.00" width="119.17" height="24.00" fill="#2374ab" stroke="none" opacity="1"/>
+<text x="970.00" y="275.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.4583</text>
+<text x="35.00" y="440.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Active-unit counts, KL and teacher-forced NLL are saved separately; none is a stand-alone proof of posterior collapse.</text>
+<text x="35.00" y="470.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Identical z + identical uniforms negative control must produce identical outputs. Decoder randomness is varied separately.</text>
+</svg>

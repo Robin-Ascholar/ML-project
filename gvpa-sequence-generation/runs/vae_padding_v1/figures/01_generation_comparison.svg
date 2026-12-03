@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="590" viewBox="0 0 1060 590">
+<style>text{font-family:Arial,"Microsoft YaHei",sans-serif;fill:#23313e} .small{font-size:12px}</style>
+<rect width="1060" height="590" fill="white"/>
+<text x="28.00" y="32.00" font-size="22" font-weight="bold" fill="#23313e" text-anchor="start">Paired VAE padding repair: 3 training seeds</text>
+<text x="28.00" y="54.00" font-size="12" font-weight="normal" fill="#627382" text-anchor="start">Same initialization / minibatch order within each pair; 50 epochs; final checkpoints; empirical-length decoding.</text>
+<text x="45.00" y="100.00" font-size="15" font-weight="bold" fill="#23313e" text-anchor="start">Profile pass rate</text>
+<text x="45.00" y="155.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">legacy_padded</text>
+<rect x="170.00" y="140.00" width="222.13" height="22.00" fill="#c94c4c" stroke="none" opacity="1"/>
+<text x="450.00" y="155.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.9122</text>
+<text x="45.00" y="220.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">packed</text>
+<rect x="170.00" y="205.00" width="228.08" height="22.00" fill="#2374ab" stroke="none" opacity="1"/>
+<text x="450.00" y="220.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.9367</text>
+<text x="565.00" y="100.00" font-size="15" font-weight="bold" fill="#23313e" text-anchor="start">Strict novelty, all 165 references</text>
+<text x="565.00" y="155.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">legacy_padded</text>
+<rect x="690.00" y="140.00" width="149.34" height="22.00" fill="#c94c4c" stroke="none" opacity="1"/>
+<text x="970.00" y="155.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.4522</text>
+<text x="565.00" y="220.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">packed</text>
+<rect x="690.00" y="205.00" width="183.46" height="22.00" fill="#2374ab" stroke="none" opacity="1"/>
+<text x="970.00" y="220.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.5556</text>
+<text x="45.00" y="340.00" font-size="15" font-weight="bold" fill="#23313e" text-anchor="start">Project pairwise sequence diversity</text>
+<text x="45.00" y="395.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">legacy_padded</text>
+<rect x="170.00" y="380.00" width="158.33" height="22.00" fill="#c94c4c" stroke="none" opacity="1"/>
+<text x="450.00" y="395.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.1683</text>
+<text x="45.00" y="460.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">packed</text>
+<rect x="170.00" y="445.00" width="201.94" height="22.00" fill="#2374ab" stroke="none" opacity="1"/>
+<text x="450.00" y="460.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.2147</text>
+<text x="565.00" y="340.00" font-size="15" font-weight="bold" fill="#23313e" text-anchor="start">AA composition L1 (lower)</text>
+<text x="565.00" y="395.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">legacy_padded</text>
+<rect x="690.00" y="380.00" width="174.48" height="22.00" fill="#c94c4c" stroke="none" opacity="1"/>
+<text x="970.00" y="395.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.1152</text>
+<text x="565.00" y="460.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">packed</text>
+<rect x="690.00" y="445.00" width="189.60" height="22.00" fill="#2374ab" stroke="none" opacity="1"/>
+<text x="970.00" y="460.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0.1252</text>
+<text x="35.00" y="565.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Metrics are computational proxies. Length validity is externally constrained, NOT evidence of learned length distribution.</text>
+</svg>

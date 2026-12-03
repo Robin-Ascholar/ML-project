@@ -42,6 +42,8 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> None:
     args = parse_args()
+    if Path(args.output).exists():
+        raise SystemExit("Output FASTA already exists; choose a new --output path")
     torch.manual_seed(args.seed)
     tokenizer = ProteinTokenizer.from_json(args.tokenizer)
     train_lengths = [len(record.sequence) for record in read_fasta(args.train)]
@@ -60,6 +62,7 @@ def main() -> None:
         embedding_dim=int(train_args.get("embedding_dim", 64)),
         hidden_dim=int(train_args.get("hidden_dim", 128)),
         latent_dim=int(train_args.get("latent_dim", 32)),
+        encoder_mode=train_args.get("encoder_mode", "legacy_padded"),
     ).to(args.device)
     model.load_state_dict(checkpoint["model_state"])
     target_lengths = None
@@ -80,7 +83,7 @@ def main() -> None:
         FastaRecord(
             record_id=f"{run_id}_{idx:04d}",
             description=(
-                f"run_id={run_id} model=vae length_mode={args.length_mode} latent_scale={args.latent_scale} "
+                f"run_id={run_id} model=vae encoder={model.encoder_mode} length_mode={args.length_mode} latent_scale={args.latent_scale} "
                 f"temperature={args.temperature} seed={args.seed} index={idx}"
             ),
             sequence=tokenizer.decode(tokens),

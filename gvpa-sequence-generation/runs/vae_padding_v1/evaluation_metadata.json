@@ -1,0 +1,51 @@
+{
+  "source_commit": "968be848330b05ce9f993697de2f045577048287",
+  "profile_scan": {
+    "pyhmmer": "0.11.4",
+    "profile": "PF00741.24",
+    "Z": 100,
+    "evalue_cutoff": 0.001,
+    "filter_mode": "max sensitivity; not identical to historical default-filter CLI"
+  },
+  "embedding": {
+    "cache_reused": true,
+    "fingerprint": "7372f3360ccc448de579f6b107f86fadbc7b9da0b3f691f24189899cc59d23c0",
+    "original_runtime": {
+      "cache_reused": false,
+      "fingerprint": "7372f3360ccc448de579f6b107f86fadbc7b9da0b3f691f24189899cc59d23c0",
+      "device": "cuda",
+      "torch": "2.1.2+cu121",
+      "transformers": "4.30.2",
+      "dtype": "float32"
+    }
+  },
+  "n_generated": 2400,
+  "frozen_rns_bank_sha256": {
+    "metadata.json": "11427906a1fa7c946abc99a483e9f0c47e352a3630fc74066f82b48d00b01a6e",
+    "embeddings.npz": "3a37b21c86defe533465d0b55b1f059224e7f9105915a3ff6f86a99932351610",
+    "records.csv": "1e4e2f9b98a1145bd2d4d2fec13d363f83534082c3ba43cd82074d52ed01da8e"
+  },
+  "input_sha256": {
+    "inputs/train.fasta": "fa6a7020c48efc93f3896adadfb816813860fabe03ebfeeeaaedf5a3a60f59b0",
+    "inputs/tokenizer.json": "c72c52901570457076812eb5b69cf2b538da80faa38018a9ac5ebf53b1708601",
+    "inputs/valid.fasta": "c5be3292e5c5933c1595d434a00990ff2bdffee88d7620e91db047b6ef31a1fe",
+    "inputs/test.fasta": "65a84757f9276b9313f79c739a81f543df39100b77575177f784f9e25b8a9b21"
+  },
+  "implementation_sha256": {
+    "evaluation/evaluate_vae_padding.py": "86e7d87cd591edeb7e591a2f3fde7d6867a99d002018cf15464b918329826ff0",
+    "src/models/vae.py": "f8b39eea107a2cd47c61f8b041b4501811fd5594a88b4819e6b7ff2c56b0c204",
+    "evaluation/vae_metrics.py": "f61e951f7d6eedad8dba7d8f0ed09e4da4ff4bb4f003e4c0267e89c4a38adcc4",
+    "evaluation/vae_alignment.cpp": "31f9668db9ca5bec00a2e07f3ab7bf5794e58436b0dd1f6508f0e97a9d01c167"
+  },
+  "checkpoints_sha256": {
+    "packed_seed7/checkpoint.pt": "604c00a11d215d82d31790d0b6b60f90dfd9e352a731517d671337b277fe8916",
+    "packed_seed42/checkpoint.pt": "3665604f07deb9d7a347c056850551cdb99fbefcbafbddf9c09494a5043a4391",
+    "packed_seed123/checkpoint.pt": "032f29562c22a96733be1f746ade4e87d212f3c7e04efa009d9f30b4f7edfc15",
+    "legacy_padded_seed42/checkpoint.pt": "eedc3533b15b4bd7382fb425eff571e0e734cb0743e216287b8f29e19f62faa5",
+    "legacy_padded_seed123/checkpoint.pt": "52e38f35c86d1af1aac960638f031fc872c458f5b522199005cb2e2aa2fbb813",
+    "legacy_padded_seed7/checkpoint.pt": "056f600798086620a385d7c9635b5fd30c6b143561ec6dc8035c2bcf71226c61"
+  },
+  "torch": "2.1.2+cu121",
+  "numpy": "1.21.0",
+  "interpretation": "diagnostic computational evidence only; no test-based parameter selection"
+}

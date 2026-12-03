@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="820" viewBox="0 0 1100 820">
+<style>text{font-family:Arial,"Microsoft YaHei",sans-serif;fill:#23313e} .small{font-size:12px}</style>
+<rect width="1100" height="820" fill="white"/>
+<text x="28.00" y="32.00" font-size="22" font-weight="bold" fill="#23313e" text-anchor="start">Paired perturbation stress test: held-out test parents</text>
+<text x="28.00" y="54.00" font-size="12" font-weight="normal" fill="#627382" text-anchor="start">Higher AUROC = stronger separation of artificial perturbations; bars are source-parent bootstrap 95% intervals.</text>
+<text x="35.00" y="105.00" font-size="16" font-weight="bold" fill="#23313e" text-anchor="start">shuffle</text>
+<line x1="240.00" y1="120.00" x2="240.00" y2="323.00" stroke="#d9e2e8" stroke-dasharray=""/>
+<text x="240.00" y="345.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="middle">0</text>
+<line x1="308.75" y1="120.00" x2="308.75" y2="323.00" stroke="#d9e2e8" stroke-dasharray=""/>
+<text x="308.75" y="345.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="middle">0.25</text>
+<line x1="377.50" y1="120.00" x2="377.50" y2="323.00" stroke="#d9e2e8" stroke-dasharray="4,3"/>
+<text x="377.50" y="345.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="middle">0.5</text>
+<line x1="446.25" y1="120.00" x2="446.25" y2="323.00" stroke="#d9e2e8" stroke-dasharray=""/>
+<text x="446.25" y="345.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="middle">0.75</text>
+<line x1="515.00" y1="120.00" x2="515.00" y2="323.00" stroke="#d9e2e8" stroke-dasharray=""/>
+<text x="515.00" y="345.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="middle">1</text>
+<text x="35.00" y="150.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">rns</text>
+<line x1="510.12" y1="145.00" x2="515.00" y2="145.00" stroke="#2374ab" stroke-dasharray=""/>
+<circle cx="513.64" cy="145.00" r="5" fill="#2374ab" opacity="1"/>
+<text x="522.00" y="149.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">0.995</text>
+<text x="35.00" y="197.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">nearest_train_cosine</text>
+<line x1="515.00" y1="192.00" x2="515.00" y2="192.00" stroke="#e58c21" stroke-dasharray=""/>
+<circle cx="515.00" cy="192.00" r="5" fill="#e58c21" opacity="1"/>
+<text x="522.00" y="196.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">1.000</text>
+<text x="35.00" y="244.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">aa_composition_l1</text>
+<line x1="377.50" y1="239.00" x2="377.50" y2="239.00" stroke="#8254a5" stroke-dasharray=""/>
+<circle cx="377.50" cy="239.00" r="5" fill="#8254a5" opacity="1"/>
+<text x="522.00" y="243.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">0.500</text>
+<text x="35.00" y="291.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">profile_failure</text>
+<line x1="515.00" y1="286.00" x2="515.00" y2="286.00" stroke="#c94c4c" stroke-dasharray=""/>
+<circle cx="515.00" cy="286.00" r="5" fill="#c94c4c" opacity="1"/>
+<text x="522.00" y="290.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">1.000</text>
+<text x="575.00" y="105.00" font-size="16" font-weight="bold" fill="#23313e" text-anchor="start">core_preserved_shuffle</text>
+<line x1="780.00" y1="120.00" x2="780.00" y2="323.00" stroke="#d9e2e8" stroke-dasharray=""/>
+<text x="780.00" y="345.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="middle">0</text>
+<line x1="848.75" y1="120.00" x2="848.75" y2="323.00" stroke="#d9e2e8" stroke-dasharray=""/>
+<text x="848.75" y="345.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="middle">0.25</text>
+<line x1="917.50" y1="120.00" x2="917.50" y2="323.00" stroke="#d9e2e8" stroke-dasharray="4,3"/>
+<text x="917.50" y="345.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="middle">0.5</text>
+<line x1="986.25" y1="120.00" x2="986.25" y2="323.00" stroke="#d9e2e8" stroke-dasharray=""/>
+<text x="986.25" y="345.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="middle">0.75</text>
+<line x1="1055.00" y1="120.00" x2="1055.00" y2="323.00" stroke="#d9e2e8" stroke-dasharray=""/>
+<text x="1055.00" y="345.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="middle">1</text>
+<text x="575.00" y="150.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">rns</text>
+<line x1="958.44" y1="145.00" x2="1013.25" y2="145.00" stroke="#2374ab" stroke-dasharray=""/>
+<circle cx="985.57" cy="145.00" r="5" fill="#2374ab" opacity="1"/>
+<text x="1062.00" y="149.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">0.748</text>
+<text x="575.00" y="197.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">nearest_train_cosine</text>
+<line x1="995.32" y1="192.00" x2="1036.56" y2="192.00" stroke="#e58c21" stroke-dasharray=""/>
+<circle cx="1012.69" cy="192.00" r="5" fill="#e58c21" opacity="1"/>
+<text x="1062.00" y="196.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">0.846</text>
+<text x="575.00" y="244.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">aa_composition_l1</text>
+<line x1="917.50" y1="239.00" x2="917.50" y2="239.00" stroke="#8254a5" stroke-dasharray=""/>
+<circle cx="917.50" cy="239.00" r="5" fill="#8254a5" opacity="1"/>
+<text x="1062.00" y="243.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">0.500</text>
+<text x="575.00" y="291.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">profile_failure</text>
+<line x1="917.50" y1="286.00" x2="917.50" y2="286.00" stroke="#c94c4c" stroke-dasharray=""/>
+<circle cx="917.50" cy="286.00" r="5" fill="#c94c4c" opacity="1"/>
+<text x="1062.00" y="290.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">0.500</text>
+<text x="35.00" y="430.00" font-size="16" font-weight="bold" fill="#23313e" text-anchor="start">mutate_conserved</text>
+<line x1="240.00" y1="445.00" x2="240.00" y2="648.00" stroke="#d9e2e8" stroke-dasharray=""/>
+<text x="240.00" y="670.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="middle">0</text>
+<line x1="308.75" y1="445.00" x2="308.75" y2="648.00" stroke="#d9e2e8" stroke-dasharray=""/>
+<text x="308.75" y="670.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="middle">0.25</text>
+<line x1="377.50" y1="445.00" x2="377.50" y2="648.00" stroke="#d9e2e8" stroke-dasharray="4,3"/>
+<text x="377.50" y="670.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="middle">0.5</text>
+<line x1="446.25" y1="445.00" x2="446.25" y2="648.00" stroke="#d9e2e8" stroke-dasharray=""/>
+<text x="446.25" y="670.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="middle">0.75</text>
+<line x1="515.00" y1="445.00" x2="515.00" y2="648.00" stroke="#d9e2e8" stroke-dasharray=""/>
+<text x="515.00" y="670.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="middle">1</text>
+<text x="35.00" y="475.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">rns</text>
+<line x1="410.58" y1="470.00" x2="453.18" y2="470.00" stroke="#2374ab" stroke-dasharray=""/>
+<circle cx="430.66" cy="470.00" r="5" fill="#2374ab" opacity="1"/>
+<text x="522.00" y="474.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">0.693</text>
+<text x="35.00" y="522.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">nearest_train_cosine</text>
+<line x1="456.42" y1="517.00" x2="494.93" y2="517.00" stroke="#e58c21" stroke-dasharray=""/>
+<circle cx="472.15" cy="517.00" r="5" fill="#e58c21" opacity="1"/>
+<text x="522.00" y="521.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">0.844</text>
+<text x="35.00" y="569.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">aa_composition_l1</text>
+<line x1="432.01" y1="564.00" x2="487.88" y2="564.00" stroke="#8254a5" stroke-dasharray=""/>
+<circle cx="451.00" cy="564.00" r="5" fill="#8254a5" opacity="1"/>
+<text x="522.00" y="568.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">0.767</text>
+<text x="35.00" y="616.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">profile_failure</text>
+<line x1="377.50" y1="611.00" x2="377.50" y2="611.00" stroke="#c94c4c" stroke-dasharray=""/>
+<circle cx="377.50" cy="611.00" r="5" fill="#c94c4c" opacity="1"/>
+<text x="522.00" y="615.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">0.500</text>
+<text x="575.00" y="430.00" font-size="16" font-weight="bold" fill="#23313e" text-anchor="start">mutate_variable</text>
+<line x1="780.00" y1="445.00" x2="780.00" y2="648.00" stroke="#d9e2e8" stroke-dasharray=""/>
+<text x="780.00" y="670.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="middle">0</text>
+<line x1="848.75" y1="445.00" x2="848.75" y2="648.00" stroke="#d9e2e8" stroke-dasharray=""/>
+<text x="848.75" y="670.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="middle">0.25</text>
+<line x1="917.50" y1="445.00" x2="917.50" y2="648.00" stroke="#d9e2e8" stroke-dasharray="4,3"/>
+<text x="917.50" y="670.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="middle">0.5</text>
+<line x1="986.25" y1="445.00" x2="986.25" y2="648.00" stroke="#d9e2e8" stroke-dasharray=""/>
+<text x="986.25" y="670.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="middle">0.75</text>
+<line x1="1055.00" y1="445.00" x2="1055.00" y2="648.00" stroke="#d9e2e8" stroke-dasharray=""/>
+<text x="1055.00" y="670.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="middle">1</text>
+<text x="575.00" y="475.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">rns</text>
+<line x1="870.30" y1="470.00" x2="921.03" y2="470.00" stroke="#2374ab" stroke-dasharray=""/>
+<circle cx="897.70" cy="470.00" r="5" fill="#2374ab" opacity="1"/>
+<text x="1062.00" y="474.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">0.428</text>
+<text x="575.00" y="522.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">nearest_train_cosine</text>
+<line x1="968.21" y1="517.00" x2="1015.95" y2="517.00" stroke="#e58c21" stroke-dasharray=""/>
+<circle cx="985.03" cy="517.00" r="5" fill="#e58c21" opacity="1"/>
+<text x="1062.00" y="521.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">0.746</text>
+<text x="575.00" y="569.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">aa_composition_l1</text>
+<line x1="953.57" y1="564.00" x2="1006.20" y2="564.00" stroke="#8254a5" stroke-dasharray=""/>
+<circle cx="975.27" cy="564.00" r="5" fill="#8254a5" opacity="1"/>
+<text x="1062.00" y="568.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">0.710</text>
+<text x="575.00" y="616.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">profile_failure</text>
+<line x1="917.50" y1="611.00" x2="917.50" y2="611.00" stroke="#c94c4c" stroke-dasharray=""/>
+<circle cx="917.50" cy="611.00" r="5" fill="#c94c4c" opacity="1"/>
+<text x="1062.00" y="615.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="start">0.500</text>
+<text x="30.00" y="785.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">13 test parents; three perturbation replicas per parent. Controls are not experimentally established non-functional proteins.</text>
+</svg>

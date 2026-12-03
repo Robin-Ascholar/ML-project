@@ -1,0 +1,126 @@
+{
+  "source_commit": "968be848330b05ce9f993697de2f045577048287",
+  "source_files_sha256": {
+    "gvpa-sequence-generation/data/processed/dataset_v1/all.fasta": "55d54c5ad900c423884b3d7086af2f6088a64057121f0971e9c500fdfbfd90a8",
+    "gvpa-sequence-generation/data/processed/dataset_v1/all.mafft.fasta": "9c766015dee7f6b8e84a758cbe418bf72becaa11395ff16a40ed37f91bb5386f",
+    "gvpa-sequence-generation/data/processed/dataset_v1/train.fasta": "fa6a7020c48efc93f3896adadfb816813860fabe03ebfeeeaaedf5a3a60f59b0",
+    "gvpa-sequence-generation/data/processed/dataset_v1/valid.fasta": "c5be3292e5c5933c1595d434a00990ff2bdffee88d7620e91db047b6ef31a1fe",
+    "gvpa-sequence-generation/data/processed/dataset_v1/test.fasta": "65a84757f9276b9313f79c739a81f543df39100b77575177f784f9e25b8a9b21",
+    "gvpa-sequence-generation/runs/rq3_seed_manifest.json": "83e610165a90f1c7a6eed9f1fcb45a407f5084616e429fb159798427baa70df0",
+    "gvpa-sequence-generation/runs/opt_lstm_pretrain_finetune_seed42/generated_t1.0_masked.fasta": "c941ff4181a74adb3787e8c15f859aebb29860a7d6fb725d06a6b6fbb7248cc2",
+    "gvpa-sequence-generation/runs/opt_lstm_pretrain_finetune_seed42/generated_t1.0_s7.fasta": "6ec880b845b771802a8a2ecf654f61805c1c53c56a10761ca38c94acebf22799",
+    "gvpa-sequence-generation/runs/opt_lstm_pretrain_finetune_seed42/generated_t1.0_s123.fasta": "8b9bbdbad8b5f4a0b58796b9d68eab336f223b9b89958d52bf6a163d6c9ed4fe",
+    "gvpa-sequence-generation/runs/formal_vae_50ep_seed42/generated_empirical_s0.75_t0.6_masked.fasta": "64838b3584084b48b825d10d047c092c5750dc96b8737cfa6365b3bf3dddc8eb",
+    "gvpa-sequence-generation/runs/formal_vae_50ep_seed42/generated_empirical_s0.75_t0.6_s7.fasta": "7787fed719ab57bad6671168dab62ff1d196211c3a89bbb4ca90f3c2dd993e65",
+    "gvpa-sequence-generation/runs/formal_vae_50ep_seed42/generated_empirical_s0.75_t0.6_s123.fasta": "7c886e5cf273f2e284d07c63964134b324ec59274a1e983377301a7d2c47c0cf",
+    "gvpa-sequence-generation/runs/opt_gan_composition_hydro_seed42/generated_t0.1_filtered.fasta": "4a6ef9eedb69b39bb5da4b60ed5e07150b13161e4a44ccf1930ee704b4673e6a",
+    "gvpa-sequence-generation/runs/opt_gan_composition_hydro_seed42/generated_t0.1_s7.fasta": "a15c97ffabd2a2bef84140d9359fc0c7f3243a1cddba509778ef7cab29f26450",
+    "gvpa-sequence-generation/runs/opt_gan_composition_hydro_seed42/generated_t0.1_s123.fasta": "49e0de21e117fc62c79d0ecf421c4115bd08988d51e18a2ce6b34f7a7b1a0910",
+    "gvpa-sequence-generation/runs/final_model_manifest.json": "dd17c2d9a56cb3a83166ff90d83df17a2ce3ea2fc4b0ace4c6cd59ad7e5235fb",
+    "gvpa-sequence-generation/runs/local_cpu_aa_frequency_seed42/generated.fasta": "a877bf17ba8872f3a78c1bfc28d001c761931db497eceacd9c459dad39895c55",
+    "gvpa-sequence-generation/runs/local_cpu_kmer3_seed42/generated.fasta": "ba576a59217b3e6186ffb1f06774223f5a797fe1ff80eb7ea7fb56640b5f0683",
+    "gvpa-sequence-generation/runs/rq3_esm2_seed_retest/esm2_embeddings.npz": "78e4b8fc1945cc41cf9393cb30dfdb869089c9b3232e4379489d5bd256a523ee",
+    "gvpa-sequence-generation/data/processed/dataset_v1/profiles/PF00741.hmm": "e44f933c618426c2d0465657a64f1890f50feaeaea626ecb0b8dedb734f38c2f"
+  },
+  "implementation_sha256": {
+    "evaluation/audit_rns.py": "de626c99fce806570746599d9ac954fe1f2c304c4dd68c4c17422baf1687951e",
+    "evaluation/rns_core.py": "f02194f2689adcb40a26d911902e4cb1cb28bedff99c4d7916f12bbf678cfc98",
+    "evaluation/rns_figures.py": "96374892a7787ebf4d3164d77377c7e481f2a42e97383cc6387f8d6172308b25",
+    "evaluation/score_rns.py": "85b945f3e6200b93902f54c6689e90cfbce8c9536e5176fcbebc251d9c8dbe96",
+    "tests/test_rns_audit.py": "e40dd1c2b1b9035dd7c0f2c536a6ac2d5ffe16b9c9b031fce8e77db5390e0e23",
+    "requirements-rns.txt": "cb4a829b9331d3272e593d6d5e9014f119371d7b8f6077c4555125e43133b065"
+  },
+  "command": [
+    "gvpa-sequence-generation/evaluation/audit_rns.py",
+    "--model-dir",
+    "/mnt/c/Users/Public/gvpa-rns-assets-Fbco7b/esm2_t6_8M_UR50D",
+    "--device",
+    "cuda",
+    "--output-dir",
+    "gvpa-sequence-generation/runs/rns_audit_v1"
+  ],
+  "encoder": {
+    "model_id": "facebook/esm2_t6_8M_UR50D",
+    "revision": "c731040fcd8d73dceaa04b0a8e6329b345b0f5df",
+    "weights_sha256": "24c5fa474c48f3b754b86efe752d5f189d2bcd88190fa2270fc92b2ef3034189",
+    "pooling": "last-layer mean, residue tokens only",
+    "normalization": "unit L2; cosine distances",
+    "cache_reused": true,
+    "fingerprint": "c5017d8fa4e58c8d13b6ce877752c120554203285bfcaeba1dfa8499f47f84e5",
+    "original_runtime": {
+      "cache_reused": false,
+      "fingerprint": "c5017d8fa4e58c8d13b6ce877752c120554203285bfcaeba1dfa8499f47f84e5",
+      "device": "cuda",
+      "torch": "2.1.2+cu121",
+      "transformers": "4.30.2",
+      "dtype": "float32"
+    }
+  },
+  "previous_embedding_verification": {
+    "path": "gvpa-sequence-generation/runs/rq3_esm2_seed_retest/esm2_embeddings.npz",
+    "rows": 1065,
+    "maximum_absolute_component_error": 3.847347100037479e-07,
+    "tolerance": 0.0001
+  },
+  "n_query_sequences": 1577,
+  "n_background_sequences": 2085,
+  "n_train": 139,
+  "n_valid": 13,
+  "n_test": 13,
+  "primary": {
+    "k": 10,
+    "background_seed": 17,
+    "random_to_natural_ratio": 1
+  },
+  "sensitivity": {
+    "ks": [
+      5,
+      10,
+      20
+    ],
+    "background_seeds": [
+      17,
+      29,
+      43
+    ],
+    "random_to_natural_ratios": [
+      1,
+      5
+    ]
+  },
+  "controls": {
+    "seeds": [
+      101,
+      211,
+      307
+    ],
+    "mutations": 4,
+    "core_occupancy": 0.9,
+    "core_modal_fraction": 0.95,
+    "mutation_site_selection": "disjoint top/bottom entropy quartiles on train-occupied alignment columns"
+  },
+  "calibration": {
+    "n_valid": 13,
+    "quantile": 0.95,
+    "comparison": "strictly greater than threshold",
+    "rns_threshold": 0.5799999999999997,
+    "distance_cosine_threshold": 0.016908962408736832,
+    "distance_unit_l2_threshold": 0.1838965057239361,
+    "coverage_guarantee": false
+  },
+  "profile_scan": {
+    "pyhmmer": "0.11.4",
+    "profile": "PF00741.24",
+    "Z": 100,
+    "evalue_cutoff": 0.001,
+    "filter_mode": "max sensitivity; not identical to historical default-filter CLI"
+  },
+  "bootstrap": {
+    "unit": "source parent sequence",
+    "repeats": 1000
+  },
+  "python": "3.9.25 (main, Nov  3 2025, 22:33:05) \n[GCC 11.2.0]",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.31",
+  "numpy": "1.21.0",
+  "elapsed_seconds": 7.472066164016724
+}

@@ -1,0 +1,9 @@
+pool,comparison,same_set,jaccard
+all_seeds,train_ref_no_rns_vs_rns,True,1.0
+all_seeds,dual_ref_no_rns_vs_rns,False,0.5873015873015873
+sample_seed_42,train_ref_no_rns_vs_rns,True,1.0
+sample_seed_42,dual_ref_no_rns_vs_rns,False,0.35135135135135137
+sample_seed_7,train_ref_no_rns_vs_rns,True,1.0
+sample_seed_7,dual_ref_no_rns_vs_rns,False,0.3698630136986301
+sample_seed_123,train_ref_no_rns_vs_rns,True,1.0
+sample_seed_123,dual_ref_no_rns_vs_rns,False,0.3888888888888889

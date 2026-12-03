@@ -1,0 +1,32 @@
+{
+  "epochs": 50,
+  "training_seeds": [
+    42,
+    7,
+    123
+  ],
+  "batch_size": 32,
+  "lr": 0.001,
+  "beta": 0.01,
+  "weight_decay": 0.01,
+  "checkpoint_selection": "final",
+  "embedding_dim": 64,
+  "hidden_dim": 128,
+  "latent_dim": 32,
+  "sampling_seeds": [
+    42,
+    7,
+    123
+  ],
+  "n_generated_per_sampling_seed": 100,
+  "latent_scale": 0.75,
+  "temperature": 0.6,
+  "primary_length_mode": "empirical",
+  "free_length_sampling_seed": 42,
+  "free_min_len": 1,
+  "latent_diagnostic_count": 32,
+  "decoder_replicates": 4,
+  "active_unit_variance_threshold": 0.01,
+  "selection": "fixed protocol, no test-based tuning; no KL annealing or extra regularizer",
+  "scope": "controlled retraining, not bitwise reproduction of historical run"
+}

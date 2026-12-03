@@ -37,6 +37,9 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--latent-dim", type=int, default=32)
     parser.add_argument("--init-checkpoint", default=None, help="Optional compatible checkpoint for pretraining/fine-tuning.")
     parser.add_argument("--patience", type=int, default=0, help="Stop after this many non-improving validation epochs; 0 disables early stopping.")
+    parser.add_argument("--encoder-mode", choices=["packed", "legacy_padded"], default="packed")
+    parser.add_argument("--checkpoint-selection", choices=["final", "best_valid"], default="best_valid",
+                        help="Use the main training policy by default; set final explicitly for controlled final-epoch comparisons.")
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")
     return parser.parse_args()
@@ -44,6 +47,8 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> None:
     args = parse_args()
+    if (Path(args.output_dir)/"checkpoint.pt").exists() or (Path(args.output_dir)/"train_log.json").exists():
+        raise SystemExit("Output contains historical results; choose a new --output-dir")
     torch.manual_seed(args.seed)
     tokenizer = ProteinTokenizer.from_json(args.tokenizer)
     train_ds = FastaSequenceDataset(args.train, tokenizer)
@@ -65,6 +70,7 @@ def main() -> None:
         embedding_dim=args.embedding_dim,
         hidden_dim=args.hidden_dim,
         latent_dim=args.latent_dim,
+        encoder_mode=args.encoder_mode,
     ).to(args.device)
     if args.init_checkpoint:
         init_checkpoint = torch.load(args.init_checkpoint, map_location=args.device)
@@ -97,14 +103,17 @@ def main() -> None:
                 break
     output_dir = Path(args.output_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
+    selected_state = best_state if args.checkpoint_selection == "best_valid" else model.state_dict()
     torch.save(
         {
-            "model_state": best_state or model.state_dict(),
+            "model_state": selected_state,
             "tokenizer": args.tokenizer,
             "args": vars(args),
             "history": history,
             "best_epoch": best_epoch or len(history),
             "best_valid_total": best_valid,
+            "selected_epoch": best_epoch if args.checkpoint_selection == "best_valid" else len(history),
+            "vae_schema_version": "padding_v2",
         },
         output_dir / "checkpoint.pt",
     )

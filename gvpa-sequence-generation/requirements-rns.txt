@@ -1,0 +1,8 @@
+# Use a Python 3.9--3.11 environment. The measured run used Python 3.9.25.
+# Install an appropriate CPU/CUDA PyTorch build for the host before this file.
+numpy>=1.21,<2
+torch>=2.1,<2.4
+transformers==4.30.2
+safetensors>=0.3,<1
+pyhmmer==0.11.4
+psutil>=5.9,<6

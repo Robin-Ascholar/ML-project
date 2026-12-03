@@ -1,0 +1,72 @@
+group,n_raw,n_known_natural,n_auxiliary_only,exact_auxiliary_copy_rate,strict_novel_all165,strict_novel_all_known,faithful_novel_yield_all_known
+historical|LSTM / sample seed 42,100,467,302,0.0,0.42,0.42,0.4
+historical|LSTM / sample seed 7,100,467,302,0.0,0.47,0.47,0.47
+historical|LSTM / sample seed 123,100,467,302,0.0,0.55,0.55,0.54
+historical|VAE / sample seed 42,100,467,302,0.0,0.62,0.62,0.59
+historical|VAE / sample seed 7,100,467,302,0.0,0.63,0.63,0.6
+historical|VAE / sample seed 123,100,467,302,0.0,0.68,0.68,0.64
+historical|GAN / sample seed 42,100,467,302,0.0,1.0,1.0,1.0
+historical|GAN / sample seed 7,100,467,302,0.0,1.0,1.0,1.0
+historical|GAN / sample seed 123,100,467,302,0.0,1.0,1.0,1.0
+historical|AA-frequency baseline,100,467,302,0.0,1.0,1.0,0.0
+historical|3-mer baseline,100,467,302,0.0,1.0,1.0,0.56
+padding|legacy_padded/train42/empirical/sample42,100,467,302,0.0,0.62,0.62,0.59
+padding|legacy_padded/train42/empirical/sample7,100,467,302,0.0,0.63,0.63,0.6
+padding|legacy_padded/train42/empirical/sample123,100,467,302,0.0,0.69,0.69,0.65
+padding|packed/train42/empirical/sample42,100,467,302,0.0,0.73,0.73,0.68
+padding|packed/train42/empirical/sample7,100,467,302,0.0,0.65,0.65,0.6
+padding|packed/train42/empirical/sample123,100,467,302,0.0,0.69,0.69,0.65
+padding|legacy_padded/train7/empirical/sample42,100,467,302,0.0,0.5,0.5,0.29
+padding|legacy_padded/train7/empirical/sample7,100,467,302,0.0,0.5,0.5,0.32
+padding|legacy_padded/train7/empirical/sample123,100,467,302,0.0,0.47,0.47,0.3
+padding|packed/train7/empirical/sample42,100,467,302,0.0,0.58,0.58,0.5
+padding|packed/train7/empirical/sample7,100,467,302,0.0,0.57,0.57,0.45
+padding|packed/train7/empirical/sample123,100,467,302,0.0,0.46,0.46,0.35
+padding|legacy_padded/train123/empirical/sample42,100,467,302,0.0,0.26,0.26,0.19
+padding|legacy_padded/train123/empirical/sample7,100,467,302,0.0,0.26,0.26,0.24
+padding|legacy_padded/train123/empirical/sample123,100,467,302,0.0,0.14,0.14,0.1
+padding|packed/train123/empirical/sample42,100,467,302,0.0,0.43,0.43,0.39
+padding|packed/train123/empirical/sample7,100,467,302,0.0,0.45,0.45,0.38
+padding|packed/train123/empirical/sample123,100,467,302,0.0,0.44,0.44,0.43
+lstm_ablation|aux_pretrain|train123,100,467,302,0.0,0.44,0.44,0.43
+lstm_ablation|aux_pretrain|train42,100,467,302,0.0,0.54,0.54,0.53
+lstm_ablation|aux_pretrain|train7,100,467,302,0.0,0.18,0.18,0.18
+lstm_ablation|blue_compute_control|train123,100,467,302,0.0,0.06,0.06,0.05
+lstm_ablation|blue_compute_control|train42,100,467,302,0.0,0.11,0.11,0.11
+lstm_ablation|blue_compute_control|train7,100,467,302,0.0,0.12,0.12,0.12
+lstm_ablation|no_pretrain|train123,100,467,302,0.0,1.0,1.0,0.0
+lstm_ablation|no_pretrain|train42,100,467,302,0.0,1.0,1.0,0.0
+lstm_ablation|no_pretrain|train7,100,467,302,0.0,1.0,1.0,0.0
+vae_sweep|packed_train123_scale0.5_temp0.4,100,467,302,0.0,0.19,0.19,0.17
+vae_sweep|packed_train123_scale0.5_temp0.6,100,467,302,0.0,0.37,0.37,0.35
+vae_sweep|packed_train123_scale0.5_temp0.8,100,467,302,0.0,0.62,0.62,0.53
+vae_sweep|packed_train123_scale0.75_temp0.4,100,467,302,0.0,0.28,0.28,0.25
+vae_sweep|packed_train123_scale0.75_temp0.6,100,467,302,0.0,0.43,0.43,0.39
+vae_sweep|packed_train123_scale0.75_temp0.8,100,467,302,0.0,0.68,0.68,0.59
+vae_sweep|packed_train123_scale1_temp0.4,100,467,302,0.0,0.35,0.35,0.32
+vae_sweep|packed_train123_scale1_temp0.6,100,467,302,0.0,0.53,0.53,0.51
+vae_sweep|packed_train123_scale1_temp0.8,100,467,302,0.0,0.7,0.7,0.63
+vae_sweep|packed_train42_scale0.5_temp0.4,100,467,302,0.0,0.67,0.67,0.66
+vae_sweep|packed_train42_scale0.5_temp0.6,100,467,302,0.0,0.78,0.78,0.73
+vae_sweep|packed_train42_scale0.5_temp0.8,100,467,302,0.0,0.89,0.89,0.83
+vae_sweep|packed_train42_scale0.75_temp0.4,100,467,302,0.0,0.62,0.62,0.61
+vae_sweep|packed_train42_scale0.75_temp0.6,100,467,302,0.0,0.73,0.73,0.68
+vae_sweep|packed_train42_scale0.75_temp0.8,100,467,302,0.0,0.87,0.87,0.73
+vae_sweep|packed_train42_scale1_temp0.4,100,467,302,0.0,0.59,0.59,0.57
+vae_sweep|packed_train42_scale1_temp0.6,100,467,302,0.0,0.69,0.69,0.61
+vae_sweep|packed_train42_scale1_temp0.8,100,467,302,0.0,0.82,0.82,0.7
+vae_sweep|packed_train7_scale0.5_temp0.4,100,467,302,0.0,0.38,0.38,0.22
+vae_sweep|packed_train7_scale0.5_temp0.6,100,467,302,0.0,0.56,0.56,0.41
+vae_sweep|packed_train7_scale0.5_temp0.8,100,467,302,0.0,0.76,0.76,0.57
+vae_sweep|packed_train7_scale0.75_temp0.4,100,467,302,0.0,0.42,0.42,0.24
+vae_sweep|packed_train7_scale0.75_temp0.6,100,467,302,0.0,0.58,0.58,0.5
+vae_sweep|packed_train7_scale0.75_temp0.8,100,467,302,0.0,0.76,0.76,0.55
+vae_sweep|packed_train7_scale1_temp0.4,100,467,302,0.0,0.43,0.43,0.31
+vae_sweep|packed_train7_scale1_temp0.6,100,467,302,0.0,0.62,0.62,0.44
+vae_sweep|packed_train7_scale1_temp0.8,100,467,302,0.0,0.8,0.8,0.56
+gan_filter|accepted100_s123,100,467,302,0.0,1.0,1.0,1.0
+gan_filter|accepted100_s42,100,467,302,0.0,1.0,1.0,1.0
+gan_filter|accepted100_s7,100,467,302,0.0,1.0,1.0,1.0
+gan_filter|raw_first100_s123,100,467,302,0.0,1.0,1.0,1.0
+gan_filter|raw_first100_s42,100,467,302,0.0,1.0,1.0,1.0
+gan_filter|raw_first100_s7,100,467,302,0.0,1.0,1.0,1.0

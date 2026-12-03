@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-03",
+  "scope": "local main branch integration; remote push not included",
+  "status": "passed",
+  "fetched_main_commit": "e8fb5e3522ce1a917fa87719f633bbf06d1c53e8",
+  "tests": {
+    "project_suite": {"run": 175, "failures": 0, "errors": 0, "skipped": 0},
+    "novelty_suite": {"run": 3, "failures": 0, "errors": 0, "skipped": 0},
+    "new_cross_branch_tests_in_project_suite": 12
+  },
+  "runtime": {
+    "python_executable": "/home/simpleedu/miniconda3/envs/linearrag/bin/python",
+    "python_bytecode_writes": false,
+    "omp_num_threads": 1,
+    "openblas_num_threads": 1,
+    "cublas_workspace_config": ":4096:8"
+  },
+  "frozen_data": {
+    "dataset_v1_sha256_files_verified": 25,
+    "aux_pan_gvpa_v1_sha256_files_verified": 20,
+    "changed_from_fetched_main": false
+  },
+  "historical_closure_validation": {
+    "details": "closure_validation.json",
+    "training_and_generation_steps_verified": 45,
+    "generated_sequence_count": 2000,
+    "reviewed_unique_candidates": 139,
+    "python_sources_verified_from_explicit_historical_commit": true,
+    "current_frozen_data_and_checkpoints_checked": true
+  },
+  "unchanged_artifact_directories_from_fetched_main": [
+    "runs/closure_20261125",
+    "runs/conditional_generation_20261201",
+    "runs/conditional_refinement_20261202",
+    "runs/optional7_proteinfer_20261203"
+  ],
+  "unchanged_artifact_directories_from_trusted_diversity": [
+    "runs/rns_audit_v1",
+    "runs/soft_qd_v1",
+    "runs/vae_padding_v1",
+    "runs/core_closure_v1"
+  ],
+  "vae_model_byte_identical_to_trusted_diversity": true,
+  "not_performed": [
+    "scientific model retraining or new protein inference",
+    "remote push",
+    "clean-environment installation or bitwise end-to-end reproduction"
+  ]
+}

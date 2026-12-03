@@ -1,4 +1,6 @@
 # Preserve byte-level checksums of frozen data and recorded experiment artifacts.
+# The imported course specification uses CRLF; preserve the original document.
+ML任务.txt -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 gvpa-sequence-generation/data/processed/dataset_v1/** -text
 gvpa-sequence-generation/data/processed/aux_pan_gvpa_v1/** -text
 gvpa-sequence-generation/runs/** -text

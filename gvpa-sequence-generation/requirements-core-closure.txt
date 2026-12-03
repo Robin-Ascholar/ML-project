@@ -1,0 +1,6 @@
+# Verified runtime: Python 3.9.25; install the appropriate PyTorch CPU/CUDA build first.
+# Existing frozen RNS / repaired VAE artifacts and pinned Git source are required.
+-r requirements-vae-padding.txt
+-r requirements-rns.txt
+scikit-learn==1.3.2
+# Scientific figures are portable SVG; no matplotlib / online image service needed.

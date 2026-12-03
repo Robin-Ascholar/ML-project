@@ -1,0 +1,11 @@
+case,uid,group,profile_hit,rns,nearest_train_cosine,diagnostic_zone
+known_real_rns_alert_not_a_rejection,real::WP_015224598.1,real_valid,True,0.7,0.02445965621300139,distance_and_rns_alert
+profile_pass_but_both_alert,LSTM / sample seed 7::lstm_temp1_seed7_0063,LSTM / sample seed 7,True,1.0,0.024004400747240306,distance_and_rns_alert
+profile_pass_but_both_alert,LSTM / sample seed 7::lstm_temp1_seed7_0067,LSTM / sample seed 7,True,1.0,0.038422725399072655,distance_and_rns_alert
+profile_pass_but_both_alert,LSTM / sample seed 123::lstm_temp1_seed123_0012,LSTM / sample seed 123,True,1.0,0.05517593579259317,distance_and_rns_alert
+distance_only_do_not_call_nonfunctional,VAE / sample seed 7::vae_empirical_scale0.75_temp0.6_seed7_0018,VAE / sample seed 7,True,0.5,0.05561268124440555,distance_only_unresolved
+distance_only_do_not_call_nonfunctional,VAE / sample seed 123::vae_empirical_scale0.75_temp0.6_seed123_0055,VAE / sample seed 123,True,0.5,0.04581916038702216,distance_only_unresolved
+distance_only_do_not_call_nonfunctional,VAE / sample seed 42::vae_empirical_scale0.75_temp0.6_seed42_0060,VAE / sample seed 42,True,0.1,0.03941812632253505,distance_only_unresolved
+rns_only_proxy_conflict,LSTM / sample seed 42::lstm_temp1_seed42_0027,LSTM / sample seed 42,True,1.0,0.016216276041008504,rns_only_conflict
+rns_only_proxy_conflict,VAE / sample seed 42::vae_empirical_scale0.75_temp0.6_seed42_0096,VAE / sample seed 42,True,1.0,0.016057943329889857,rns_only_conflict
+rns_only_proxy_conflict,VAE / sample seed 7::vae_empirical_scale0.75_temp0.6_seed7_0020,VAE / sample seed 7,True,1.0,0.013829782657283851,rns_only_conflict

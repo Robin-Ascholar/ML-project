@@ -1,0 +1,30 @@
+{
+  "source_commit": "968be848330b05ce9f993697de2f045577048287",
+  "source_files_sha256": {
+    "gvpa-sequence-generation/data/processed/dataset_v1/train.fasta": "fa6a7020c48efc93f3896adadfb816813860fabe03ebfeeeaaedf5a3a60f59b0",
+    "gvpa-sequence-generation/data/processed/dataset_v1/valid.fasta": "c5be3292e5c5933c1595d434a00990ff2bdffee88d7620e91db047b6ef31a1fe",
+    "gvpa-sequence-generation/data/processed/dataset_v1/test.fasta": "65a84757f9276b9313f79c739a81f543df39100b77575177f784f9e25b8a9b21",
+    "gvpa-sequence-generation/data/processed/dataset_v1/all.fasta": "55d54c5ad900c423884b3d7086af2f6088a64057121f0971e9c500fdfbfd90a8",
+    "gvpa-sequence-generation/data/processed/aux_pan_gvpa_v1/pretrain_plus_blue_train.fasta": "bdb321da03e06366de4f0b36d29f7b0d6933f5c950afc51bfd280790f4970b05",
+    "gvpa-sequence-generation/configs/tokenizer.json": "c72c52901570457076812eb5b69cf2b538da80faa38018a9ac5ebf53b1708601",
+    "gvpa-sequence-generation/src/models/lstm.py": "c38c711bac92c0262e904afb1be5e085dabfc0a3ecc47940c83e8d2ce266d109",
+    "gvpa-sequence-generation/src/models/gan.py": "a8242cf534b7332bdf85c6a7c07f379af803450b13712b5b471a7bcd257b9669",
+    "gvpa-sequence-generation/runs/opt_gan_composition_hydro_seed42/checkpoint.pt": "f0e80e7da0e8a5dfdb937b687ccdb6675201fdc85d7a0b9789776762dc83d6ed"
+  },
+  "implementation_sha256": {
+    "experiments/run_core_closure.py": "b441386648a4e3d191df91306aa8213a0c92513669eb197df908f96b048d25f1"
+  },
+  "torch": "2.1.2+cu121",
+  "numpy": "1.21.0",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "command": [
+    "gvpa-sequence-generation/experiments/run_core_closure.py",
+    "--stage",
+    "train",
+    "--device",
+    "cuda",
+    "--model-dir",
+    "/mnt/c/Users/Public/gvpa-rns-assets-Fbco7b/esm2_t6_8M_UR50D"
+  ]
+}

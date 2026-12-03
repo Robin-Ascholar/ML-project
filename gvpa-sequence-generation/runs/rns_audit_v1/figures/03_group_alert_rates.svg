@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="785" viewBox="0 0 1150 785">
+<style>text{font-family:Arial,"Microsoft YaHei",sans-serif;fill:#23313e} .small{font-size:12px}</style>
+<rect width="1150" height="785" fill="white"/>
+<text x="28.00" y="32.00" font-size="22" font-weight="bold" fill="#23313e" text-anchor="start">Profile agreement does not replace an embedding audit</text>
+<text x="28.00" y="54.00" font-size="12" font-weight="normal" fill="#627382" text-anchor="start">Rates use empirical valid-only 95th-percentile thresholds. Actual real-test rates are shown, not forced to zero.</text>
+<line x1="460.00" y1="78.00" x2="460.00" y2="767.00" stroke="#d9e2e8" stroke-dasharray=""/>
+<text x="460.00" y="75.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="middle">0%</text>
+<line x1="607.50" y1="78.00" x2="607.50" y2="767.00" stroke="#d9e2e8" stroke-dasharray=""/>
+<text x="607.50" y="75.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="middle">25%</text>
+<line x1="755.00" y1="78.00" x2="755.00" y2="767.00" stroke="#d9e2e8" stroke-dasharray=""/>
+<text x="755.00" y="75.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="middle">50%</text>
+<line x1="902.50" y1="78.00" x2="902.50" y2="767.00" stroke="#d9e2e8" stroke-dasharray=""/>
+<text x="902.50" y="75.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="middle">75%</text>
+<line x1="1050.00" y1="78.00" x2="1050.00" y2="767.00" stroke="#d9e2e8" stroke-dasharray=""/>
+<text x="1050.00" y="75.00" font-size="11" font-weight="normal" fill="#23313e" text-anchor="middle">100%</text>
+<text x="20.00" y="106.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">real_train</text>
+<rect x="460.00" y="93.00" width="0.00" height="8.00" fill="#e58c21" stroke="none" opacity="0.8"/>
+<rect x="460.00" y="103.00" width="0.00" height="8.00" fill="#2374ab" stroke="none" opacity="0.8"/>
+<text x="1065.00" y="106.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">100%</text>
+<text x="20.00" y="137.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">real_valid</text>
+<rect x="460.00" y="124.00" width="45.38" height="8.00" fill="#e58c21" stroke="none" opacity="0.8"/>
+<rect x="460.00" y="134.00" width="45.38" height="8.00" fill="#2374ab" stroke="none" opacity="0.8"/>
+<text x="1065.00" y="137.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">100%</text>
+<text x="20.00" y="168.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">real_test</text>
+<rect x="460.00" y="155.00" width="0.00" height="8.00" fill="#e58c21" stroke="none" opacity="0.8"/>
+<rect x="460.00" y="165.00" width="0.00" height="8.00" fill="#2374ab" stroke="none" opacity="0.8"/>
+<text x="1065.00" y="168.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">100%</text>
+<text x="20.00" y="199.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">LSTM / s42</text>
+<rect x="460.00" y="186.00" width="17.70" height="8.00" fill="#e58c21" stroke="none" opacity="0.8"/>
+<rect x="460.00" y="196.00" width="23.60" height="8.00" fill="#2374ab" stroke="none" opacity="0.8"/>
+<text x="1065.00" y="199.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">98%</text>
+<text x="20.00" y="230.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">LSTM / s7</text>
+<rect x="460.00" y="217.00" width="17.70" height="8.00" fill="#e58c21" stroke="none" opacity="0.8"/>
+<rect x="460.00" y="227.00" width="23.60" height="8.00" fill="#2374ab" stroke="none" opacity="0.8"/>
+<text x="1065.00" y="230.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">100%</text>
+<text x="20.00" y="261.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">LSTM / s123</text>
+<rect x="460.00" y="248.00" width="29.50" height="8.00" fill="#e58c21" stroke="none" opacity="0.8"/>
+<rect x="460.00" y="258.00" width="17.70" height="8.00" fill="#2374ab" stroke="none" opacity="0.8"/>
+<text x="1065.00" y="261.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">99%</text>
+<text x="20.00" y="292.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">VAE / s42</text>
+<rect x="460.00" y="279.00" width="336.30" height="8.00" fill="#e58c21" stroke="none" opacity="0.8"/>
+<rect x="460.00" y="289.00" width="324.50" height="8.00" fill="#2374ab" stroke="none" opacity="0.8"/>
+<text x="1065.00" y="292.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">97%</text>
+<text x="20.00" y="323.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">VAE / s7</text>
+<rect x="460.00" y="310.00" width="348.10" height="8.00" fill="#e58c21" stroke="none" opacity="0.8"/>
+<rect x="460.00" y="320.00" width="312.70" height="8.00" fill="#2374ab" stroke="none" opacity="0.8"/>
+<text x="1065.00" y="323.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">97%</text>
+<text x="20.00" y="354.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">VAE / s123</text>
+<rect x="460.00" y="341.00" width="365.80" height="8.00" fill="#e58c21" stroke="none" opacity="0.8"/>
+<rect x="460.00" y="351.00" width="306.80" height="8.00" fill="#2374ab" stroke="none" opacity="0.8"/>
+<text x="1065.00" y="354.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">96%</text>
+<text x="20.00" y="385.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">GAN / s42</text>
+<rect x="460.00" y="372.00" width="477.90" height="8.00" fill="#e58c21" stroke="none" opacity="0.8"/>
+<rect x="460.00" y="382.00" width="401.20" height="8.00" fill="#2374ab" stroke="none" opacity="0.8"/>
+<text x="1065.00" y="385.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">100%</text>
+<text x="20.00" y="416.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">GAN / s7</text>
+<rect x="460.00" y="403.00" width="507.40" height="8.00" fill="#e58c21" stroke="none" opacity="0.8"/>
+<rect x="460.00" y="413.00" width="477.90" height="8.00" fill="#2374ab" stroke="none" opacity="0.8"/>
+<text x="1065.00" y="416.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">100%</text>
+<text x="20.00" y="447.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">GAN / s123</text>
+<rect x="460.00" y="434.00" width="489.70" height="8.00" fill="#e58c21" stroke="none" opacity="0.8"/>
+<rect x="460.00" y="444.00" width="448.40" height="8.00" fill="#2374ab" stroke="none" opacity="0.8"/>
+<text x="1065.00" y="447.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">100%</text>
+<text x="20.00" y="478.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">AA baseline</text>
+<rect x="460.00" y="465.00" width="536.90" height="8.00" fill="#e58c21" stroke="none" opacity="0.8"/>
+<rect x="460.00" y="475.00" width="548.70" height="8.00" fill="#2374ab" stroke="none" opacity="0.8"/>
+<text x="1065.00" y="478.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0%</text>
+<text x="20.00" y="509.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">3-mer</text>
+<rect x="460.00" y="496.00" width="590.00" height="8.00" fill="#e58c21" stroke="none" opacity="0.8"/>
+<rect x="460.00" y="506.00" width="578.20" height="8.00" fill="#2374ab" stroke="none" opacity="0.8"/>
+<text x="1065.00" y="509.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">56%</text>
+<text x="20.00" y="540.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">shuffle / valid</text>
+<rect x="460.00" y="527.00" width="468.97" height="8.00" fill="#e58c21" stroke="none" opacity="0.8"/>
+<rect x="460.00" y="537.00" width="574.87" height="8.00" fill="#2374ab" stroke="none" opacity="0.8"/>
+<text x="1065.00" y="540.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0%</text>
+<text x="20.00" y="571.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">core_preserved_shuffle / valid</text>
+<rect x="460.00" y="558.00" width="105.90" height="8.00" fill="#e58c21" stroke="none" opacity="0.8"/>
+<rect x="460.00" y="568.00" width="166.41" height="8.00" fill="#2374ab" stroke="none" opacity="0.8"/>
+<text x="1065.00" y="571.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">100%</text>
+<text x="20.00" y="602.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">mutate_conserved / valid</text>
+<rect x="460.00" y="589.00" width="105.90" height="8.00" fill="#e58c21" stroke="none" opacity="0.8"/>
+<rect x="460.00" y="599.00" width="121.03" height="8.00" fill="#2374ab" stroke="none" opacity="0.8"/>
+<text x="1065.00" y="602.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">100%</text>
+<text x="20.00" y="633.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">mutate_variable / valid</text>
+<rect x="460.00" y="620.00" width="15.13" height="8.00" fill="#e58c21" stroke="none" opacity="0.8"/>
+<rect x="460.00" y="630.00" width="45.38" height="8.00" fill="#2374ab" stroke="none" opacity="0.8"/>
+<text x="1065.00" y="633.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">100%</text>
+<text x="20.00" y="664.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">shuffle / test</text>
+<rect x="460.00" y="651.00" width="378.21" height="8.00" fill="#e58c21" stroke="none" opacity="0.8"/>
+<rect x="460.00" y="661.00" width="559.74" height="8.00" fill="#2374ab" stroke="none" opacity="0.8"/>
+<text x="1065.00" y="664.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">0%</text>
+<text x="20.00" y="695.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">core_preserved_shuffle / test</text>
+<rect x="460.00" y="682.00" width="136.15" height="8.00" fill="#e58c21" stroke="none" opacity="0.8"/>
+<rect x="460.00" y="692.00" width="226.92" height="8.00" fill="#2374ab" stroke="none" opacity="0.8"/>
+<text x="1065.00" y="695.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">100%</text>
+<text x="20.00" y="726.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">mutate_conserved / test</text>
+<rect x="460.00" y="713.00" width="121.03" height="8.00" fill="#e58c21" stroke="none" opacity="0.8"/>
+<rect x="460.00" y="723.00" width="242.05" height="8.00" fill="#2374ab" stroke="none" opacity="0.8"/>
+<text x="1065.00" y="726.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">100%</text>
+<text x="20.00" y="757.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">mutate_variable / test</text>
+<rect x="460.00" y="744.00" width="0.00" height="8.00" fill="#e58c21" stroke="none" opacity="0.8"/>
+<rect x="460.00" y="754.00" width="30.26" height="8.00" fill="#2374ab" stroke="none" opacity="0.8"/>
+<text x="1065.00" y="757.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">100%</text>
+<text x="20.00" y="78.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Orange: distance alert   Blue: RNS alert</text>
+<text x="1065.00" y="75.00" font-size="12" font-weight="normal" fill="#23313e" text-anchor="start">Profile</text>
+</svg>

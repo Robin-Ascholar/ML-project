@@ -1,0 +1,59 @@
+{
+  "source_commit": "968be848330b05ce9f993697de2f045577048287",
+  "training_seeds": [
+    42,
+    7,
+    123
+  ],
+  "lstm_arms": [
+    "no_pretrain",
+    "blue_compute_control",
+    "aux_pretrain"
+  ],
+  "pretrain_epochs": 40,
+  "finetune_epochs": 30,
+  "pretrain_lr": 0.001,
+  "finetune_lr": 0.0003,
+  "batch_size": 32,
+  "dropout": 0.3,
+  "weight_decay": 0.0001,
+  "checkpoint_selection": "minimum valid token NLL after fine-tuning",
+  "pretrain_checkpoint": "final; no early stopping",
+  "embedding_dim": 64,
+  "hidden_dim": 128,
+  "num_layers": 2,
+  "lstm_temperature": 1.0,
+  "lstm_min_len": 59,
+  "lstm_max_len": 91,
+  "n_generated": 100,
+  "sampling_seed": 42,
+  "vae_temperatures": [
+    0.4,
+    0.6,
+    0.8
+  ],
+  "vae_scales": [
+    0.5,
+    0.75,
+    1.0
+  ],
+  "vae_length_mode": "empirical train distribution; externally constrained",
+  "gan_sampling_seeds": [
+    42,
+    7,
+    123
+  ],
+  "gan_temperature": 0.1,
+  "gan_filter_max_run": 7,
+  "gan_target": 100,
+  "gan_max_attempts": 10000,
+  "library_budget": 50,
+  "selection_repeats": 30,
+  "rns_floor": 0.25,
+  "dual_train_weight": 0.5,
+  "mmd_repeats": 200,
+  "tsne_seed": 42,
+  "selection_rule": "All settings reported. No test-based checkpoint, temperature or library parameter selection.",
+  "historical_boundary": "Previously inspected heldout data; not an external blind test.",
+  "isolation": "Read pinned modules with git show; do not replace current branch model entrypoints."
+}
