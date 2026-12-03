@@ -1,0 +1,33 @@
+group,kind,training_seed,sampling_seed,n,shell_mean_score,shell_median_score,shell_fraction_ge_0_5,shell_fraction_ge_0_9
+3-mer baseline,baseline,42,42,100,0.32212992656743006,0.0006539483147207648,0.32,0.28
+AA-frequency baseline,baseline,42,42,100,0.0017391327584045844,1.1206666844509883e-10,0.0,0.0
+GAN,deep,123,42,100,0.863753762908758,0.9978712499141693,0.88,0.79
+GAN,deep,42,42,100,0.8212046857675241,0.9972657859325409,0.83,0.73
+GAN,deep,7,42,100,0.8856086608022451,0.9993216097354889,0.9,0.81
+LSTM,deep,123,42,100,0.9875882112979893,1.0,0.99,0.98
+LSTM,deep,42,42,100,0.9722538435459137,1.0,0.97,0.96
+LSTM,deep,7,42,100,0.9902296335995198,1.0,0.99,0.99
+VAE,deep,123,42,100,0.8474042372509808,1.0,0.85,0.84
+VAE,deep,42,42,100,0.7134290914051931,1.0,0.71,0.68
+VAE,deep,7,42,100,0.6819053877784164,1.0,0.68,0.67
+conditional_scale2_Nostocales,conditional,123,17,100,0.9999355238676071,1.0,1.0,1.0
+conditional_scale2_Nostocales,conditional,123,29,100,0.999505763053894,1.0,1.0,1.0
+conditional_scale2_Nostocales,conditional,123,42,100,0.9804311619658,1.0,0.98,0.98
+conditional_scale2_Nostocales,conditional,42,17,100,0.9901561520993709,1.0,0.99,0.99
+conditional_scale2_Nostocales,conditional,42,29,100,0.9999992197751999,1.0,1.0,1.0
+conditional_scale2_Nostocales,conditional,42,42,100,0.9899892556667328,1.0,0.99,0.99
+conditional_scale2_Nostocales,conditional,7,17,100,0.9899958688035484,1.0,0.99,0.99
+conditional_scale2_Nostocales,conditional,7,29,100,0.9999999982118607,1.0,1.0,1.0
+conditional_scale2_Nostocales,conditional,7,42,100,0.9912045405060053,1.0,0.99,0.99
+conditional_scale2_Oscillatoriales,conditional,123,17,100,0.9904241411760449,1.0,0.99,0.99
+conditional_scale2_Oscillatoriales,conditional,123,29,100,0.9904210118949414,1.0,0.99,0.99
+conditional_scale2_Oscillatoriales,conditional,123,42,100,0.9897079104185116,1.0,0.99,0.99
+conditional_scale2_Oscillatoriales,conditional,42,17,100,0.9993922686576844,1.0,1.0,1.0
+conditional_scale2_Oscillatoriales,conditional,42,29,100,0.9998466938734054,1.0,1.0,1.0
+conditional_scale2_Oscillatoriales,conditional,42,42,100,0.9899984413385391,1.0,0.99,0.99
+conditional_scale2_Oscillatoriales,conditional,7,17,100,0.9896642285585416,1.0,0.99,0.99
+conditional_scale2_Oscillatoriales,conditional,7,29,100,0.999999989271164,1.0,1.0,1.0
+conditional_scale2_Oscillatoriales,conditional,7,42,100,0.999973983168602,1.0,1.0,1.0
+real_test,real,,,13,1.0,1.0,1.0,1.0
+real_train,real,,,139,0.9925158924173615,1.0,0.9928057553956835,0.9928057553956835
+real_valid,real,,,13,1.0,1.0,1.0,1.0

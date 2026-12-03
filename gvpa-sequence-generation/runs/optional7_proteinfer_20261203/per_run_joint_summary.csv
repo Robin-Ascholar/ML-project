@@ -1,0 +1,33 @@
+group,training_seed,sampling_seed,n,shell_fraction_ge_0_5,structural_activity_fraction_ge_0_5,both_terms_fraction_ge_0_5
+3-mer baseline,42,42,100,0.32,0.14,0.11
+AA-frequency baseline,42,42,100,0.0,0.02,0.0
+GAN,123,42,100,0.88,0.94,0.87
+GAN,42,42,100,0.83,0.86,0.77
+GAN,7,42,100,0.9,0.92,0.88
+LSTM,123,42,100,0.99,0.97,0.97
+LSTM,42,42,100,0.97,0.98,0.97
+LSTM,7,42,100,0.99,1.0,0.99
+VAE,123,42,100,0.85,0.81,0.81
+VAE,42,42,100,0.71,0.52,0.5
+VAE,7,42,100,0.68,0.56,0.55
+conditional_scale2_Nostocales,123,17,100,1.0,0.98,0.98
+conditional_scale2_Nostocales,123,29,100,1.0,1.0,1.0
+conditional_scale2_Nostocales,123,42,100,0.98,0.99,0.98
+conditional_scale2_Nostocales,42,17,100,0.99,0.99,0.98
+conditional_scale2_Nostocales,42,29,100,1.0,1.0,1.0
+conditional_scale2_Nostocales,42,42,100,0.99,0.98,0.98
+conditional_scale2_Nostocales,7,17,100,0.99,0.97,0.97
+conditional_scale2_Nostocales,7,29,100,1.0,1.0,1.0
+conditional_scale2_Nostocales,7,42,100,0.99,0.99,0.98
+conditional_scale2_Oscillatoriales,123,17,100,0.99,0.98,0.97
+conditional_scale2_Oscillatoriales,123,29,100,0.99,0.98,0.97
+conditional_scale2_Oscillatoriales,123,42,100,0.99,0.99,0.99
+conditional_scale2_Oscillatoriales,42,17,100,1.0,1.0,1.0
+conditional_scale2_Oscillatoriales,42,29,100,1.0,0.99,0.99
+conditional_scale2_Oscillatoriales,42,42,100,0.99,0.99,0.99
+conditional_scale2_Oscillatoriales,7,17,100,0.99,0.97,0.97
+conditional_scale2_Oscillatoriales,7,29,100,1.0,1.0,1.0
+conditional_scale2_Oscillatoriales,7,42,100,1.0,0.99,0.99
+real_test,,,13,1.0,1.0,1.0
+real_train,,,139,0.9928057553956835,0.9784172661870504,0.9784172661870504
+real_valid,,,13,1.0,1.0,1.0
